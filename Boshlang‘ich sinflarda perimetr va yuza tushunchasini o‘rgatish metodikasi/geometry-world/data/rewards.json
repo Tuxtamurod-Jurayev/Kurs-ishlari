@@ -1,0 +1,9 @@
+[
+  { "id": "shape_master", "name": "Shakllar bilimdoni", "desc": "Barcha asosiy geometrik shakllarni tanish", "icon": "fa-solid fa-shapes", "condition": "shapes >= 5" },
+  { "id": "fence_master", "name": "Panjara ustasi", "desc": "10 ta perimetr topshirig‘ini to‘g‘ri bajarish", "icon": "fa-solid fa-draw-polygon", "condition": "perimeter >= 10" },
+  { "id": "area_master", "name": "Yuza ustasi", "desc": "10 ta yuza topshirig‘ini to‘g‘ri bajarish", "icon": "fa-solid fa-border-all", "condition": "area >= 10" },
+  { "id": "measure_master", "name": "O‘lchov ustasi", "desc": "O‘lchash bosqichlarini muvaffaqiyatli tugatish", "icon": "fa-solid fa-ruler", "condition": "measurement >= 5" },
+  { "id": "geo_builder", "name": "Geometrik quruvchi", "desc": "5 ta mustaqil shakl yaratish", "icon": "fa-solid fa-pen-ruler", "condition": "constructed >= 5" },
+  { "id": "accurate_calc", "name": "Aniq hisobchi", "desc": "Ketma-ket 10 ta to‘g‘ri javob berish", "icon": "fa-solid fa-calculator", "condition": "streak >= 10" },
+  { "id": "geo_champion", "name": "Geometriya chempioni", "desc": "Yakuniy chempionat sinovini muvaffaqiyatli bajarish", "icon": "fa-solid fa-trophy", "condition": "championship >= 1" }
+]

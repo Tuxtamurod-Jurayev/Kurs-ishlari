@@ -1,0 +1,40 @@
+{
+  "templates": [
+    {
+      "id": "two_col_basic",
+      "name": "Oddiy ikki ustunli jadval",
+      "columns": ["Obyekt", "Miqdori"],
+      "description": "Ikki obyekt yoki holatni ko'rsatish uchun"
+    },
+    {
+      "id": "three_col_compare",
+      "name": "Uch ustunli taqqoslash jadvali",
+      "columns": ["Obyekt", "Miqdori", "Izoh / Farqi"],
+      "description": "Ko'proq yoki kamroq miqdorlarni taqqoslash uchun"
+    },
+    {
+      "id": "price_qty_total",
+      "name": "Narx, miqdor va qiymat jadvali",
+      "columns": ["1 dona narxi", "Miqdori", "Umumiy qiymati"],
+      "description": "Xarid va narx masalalari uchun"
+    },
+    {
+      "id": "speed_time_dist",
+      "name": "Vaqt, tezlik va masofa jadvali",
+      "columns": ["Vaqt", "Tezlik", "Masofa"],
+      "description": "Harakatga doir masalalar uchun"
+    },
+    {
+      "id": "multi_object",
+      "name": "Bir nechta obyektli jadval",
+      "columns": ["Ishtirokchi / Quti", "1-holat", "Natija"],
+      "description": "Bir nechta quti, savat yoki ishtirokchilar uchun"
+    },
+    {
+      "id": "mul_div_table",
+      "name": "Ko'paytirish va bo'lish jadvali",
+      "columns": ["Bir guruhda", "Guruhlar soni", "Jami"],
+      "description": "Teng taqsimlash va guruhlash masalalari uchun"
+    }
+  ]
+}

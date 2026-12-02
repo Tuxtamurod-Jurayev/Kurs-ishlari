@@ -1,0 +1,61 @@
+{
+  "grades": {
+    "1": {
+      "label": "1-sinf",
+      "maxNumber": 20,
+      "allowedOperators": ["+", "-"],
+      "allowParentheses": false,
+      "allowVariables": false,
+      "topics": [
+        "Sonlar va sodda amallar",
+        "Bo‘sh katakli sodda tengliklar",
+        "Qo‘shish va ayirish komponentlari",
+        "=, >, < belgilari",
+        "Sodda sonli ifodalar"
+      ]
+    },
+    "2": {
+      "label": "2-sinf",
+      "maxNumber": 100,
+      "allowedOperators": ["+", "-", "*"],
+      "allowParentheses": true,
+      "allowVariables": true,
+      "topics": [
+        "Ikki va undan ortiq amalli ifodalar",
+        "Noma’lum qo‘shiluvchi",
+        "Noma’lum kamayuvchi va ayriluvchi",
+        "Sodda tenglamalar",
+        "Amallar orasidagi bog‘lanish"
+      ]
+    },
+    "3": {
+      "label": "3-sinf",
+      "maxNumber": 100,
+      "allowedOperators": ["+", "-", "*", "/"],
+      "allowParentheses": true,
+      "allowVariables": true,
+      "topics": [
+        "Ko‘paytirish va bo‘lish komponentlari",
+        "Murakkabroq sonli ifodalar",
+        "Harfli ifodalarning dastlabki ko‘rinishlari",
+        "Sodda tenglamalar",
+        "Amallar xossalari"
+      ]
+    },
+    "4": {
+      "label": "4-sinf",
+      "maxNumber": 1000,
+      "allowedOperators": ["+", "-", "*", "/"],
+      "allowParentheses": true,
+      "allowVariables": true,
+      "topics": [
+        "Murakkab sonli ifodalar",
+        "Harfli ifodalar va ularning qiymatlari",
+        "Bir necha bosqichli tenglamalar",
+        "Tengsizliklar",
+        "Matematik qonuniyatlar",
+        "Matnli masalalardan tenglama tuzish"
+      ]
+    }
+  }
+}

@@ -1,0 +1,174 @@
+/* ==========================================================================
+   Geometrik olam — O‘yin jarayoni interfeysi (Gameplay)
+   ========================================================================== */
+
+.gameplay-shell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.gameplay-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.gameplay-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.gameplay-stage {
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.question-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.question-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  font-weight: 800;
+  color: var(--color-text-dark);
+}
+
+.interactive-board {
+  position: relative;
+  width: 100%;
+  min-height: 260px;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-muted);
+  border: 2px dashed var(--color-border);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  overflow: hidden;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.option-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 52px;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  font-family: var(--font-ui);
+  font-weight: 600;
+  text-align: left;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.option-btn:hover {
+  border-color: var(--color-blue);
+  background: var(--color-blue-soft);
+}
+
+.option-btn.is-selected {
+  border-color: var(--color-blue);
+  background: var(--color-blue-soft);
+  color: var(--color-blue-dark);
+}
+
+.option-btn.is-correct {
+  border-color: var(--color-green);
+  background: var(--color-green-soft);
+  color: var(--color-green-dark);
+}
+
+.option-btn.is-wrong {
+  border-color: var(--color-red);
+  background: var(--color-red-soft);
+  color: var(--color-red-dark);
+}
+
+.answer-input-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.answer-input {
+  width: 140px;
+  min-height: 48px;
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background: var(--color-surface);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  text-align: center;
+}
+
+.answer-input:focus {
+  border-color: var(--color-blue);
+  outline: none;
+}
+
+.feedback-banner {
+  display: none;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.feedback-banner.is-visible { display: flex; }
+.feedback-banner.is-success { background: var(--color-green-soft); color: var(--color-green-dark); border: 2px solid var(--color-green); }
+.feedback-banner.is-error { background: var(--color-red-soft); color: var(--color-red-dark); border: 2px solid var(--color-red); }
+.feedback-banner.is-hint { background: var(--color-yellow-soft); color: var(--color-text-dark); border: 2px solid var(--color-yellow); }
+
+.gameplay-bottombar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+
+.gameplay-actions-left,
+.gameplay-actions-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

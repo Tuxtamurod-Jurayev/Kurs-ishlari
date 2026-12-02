@@ -1,0 +1,68 @@
+/* Responsive Design (TZ Section 21) */
+/* Tablet: 768px - 1023px */
+@media (max-width: 1023px) {
+  .menu-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .menu-character-stage {
+    order: -1;
+  }
+
+  .detective-svg-wrap {
+    width: 210px;
+  }
+
+  .gameplay-shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile: 320px - 767px */
+@media (max-width: 767px) {
+  .page-wrapper {
+    padding: 10px 12px 86px;
+  }
+
+  .menu-screen {
+    padding: 12px;
+  }
+
+  .menu-brand-card {
+    padding: 20px 16px;
+  }
+
+  .menu-buttons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .top-hud {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .hud-center {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .problem-card,
+  .workspace-panel {
+    padding: 16px;
+    border-radius: var(--radius-lg);
+  }
+
+  .match-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .avatar-picker-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bottom-nav-item {
+    font-size: 0.72rem;
+    padding: 4px;
+  }
+}

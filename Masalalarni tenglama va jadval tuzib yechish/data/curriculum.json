@@ -1,0 +1,33 @@
+{
+  "grades": [
+    {
+      "grade": 1,
+      "title": "1-sinf",
+      "focus": "Sodda qo'shish-ayirish va qisqa shart",
+      "targetCount": 40
+    },
+    {
+      "grade": 2,
+      "title": "2-sinf",
+      "focus": "Noma'lum komponent va sodda jadval",
+      "targetCount": 45
+    },
+    {
+      "grade": 3,
+      "title": "3-sinf",
+      "focus": "Ko'paytirish, bo'lish va tenglama",
+      "targetCount": 45
+    },
+    {
+      "grade": 4,
+      "title": "4-sinf",
+      "focus": "Murakkab masalalar va ikki usulda yechish",
+      "targetCount": 50
+    }
+  ],
+  "difficulties": [
+    { "id": "easy", "label": "Oson" },
+    { "id": "medium", "label": "O'rta" },
+    { "id": "hard", "label": "Murakkab" }
+  ]
+}

@@ -1,0 +1,64 @@
+:root {
+  /* Primary Brand Palette (Section 11) */
+  --color-primary: #4361EE;
+  --color-primary-dark: #2F49C8;
+  --color-primary-light: #6B83F2;
+  --color-purple: #7B2CBF;
+  --color-purple-dark: #5A1E91;
+  --color-green: #2ECC71;
+  --color-green-dark: #23A95B;
+  --color-yellow: #FFD166;
+  --color-yellow-dark: #E6B43E;
+  --color-orange: #FF9F1C;
+  --color-orange-dark: #D97E07;
+  --color-red: #EF476F;
+  --color-red-dark: #C82B52;
+  --color-white: #FFFFFF;
+  --color-bg: #F5F7FF;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #EEF2FF;
+  --color-text: #20243A;
+  --color-text-muted: #5C627D;
+  --color-border: #DCE2F5;
+
+  /* 7 Worlds Theme Colors */
+  --world-numbers: #4361EE;
+  --world-letters: #2ECC71;
+  --world-equality: #FF9F1C;
+  --world-unknown: #7B2CBF;
+  --world-equations: #EF476F;
+  --world-patterns: #00B4D8;
+  --world-palace: #F59E0B;
+
+  /* Typography */
+  --font-display: 'Nunito', 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Poppins', 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-math: 'Nunito', 'Poppins', monospace, sans-serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 4px 12px rgba(32, 36, 58, 0.08);
+  --shadow-md: 0 10px 26px rgba(67, 97, 238, 0.14);
+  --shadow-lg: 0 18px 42px rgba(32, 36, 58, 0.16);
+  --shadow-card: 0 8px 20px rgba(32, 36, 58, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+
+  /* Spacing */
+  --space-xs: 6px;
+  --space-sm: 12px;
+  --space-md: 18px;
+  --space-lg: 24px;
+  --space-xl: 36px;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 40;
+  --z-modal: 100;
+  --z-toast: 200;
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "brainstorming",
+    "title": "Aqliy hujum",
+    "icon": "fa-solid fa-brain",
+    "color": "#4361EE",
+    "goal": "O'quvchilarning mavjud bilimlarini faollashtirish va yangi g'oyalarni shakllantirish",
+    "stage": "O'tgan mavzuni takrorlash / Yangi mavzuni ochish"
+  },
+  {
+    "id": "cluster",
+    "title": "Klaster",
+    "icon": "fa-solid fa-diagram-project",
+    "color": "#7C3AED",
+    "goal": "Mavzuni qismlarga ajratish va tushunchalar orasidagi bog'lanishni aniqlash",
+    "stage": "Yangi mavzuni tushuntirish"
+  },
+  {
+    "id": "bbb",
+    "title": "BBB (Bilaman — Bilishni xohlayman — Bilib oldim)",
+    "icon": "fa-solid fa-table-cells",
+    "color": "#16A34A",
+    "goal": "Avvalgi va yangi bilimlarni solishtirish hamda refleksiya qilish",
+    "stage": "Mustahkamlash"
+  },
+  {
+    "id": "insert",
+    "title": "INSERT",
+    "icon": "fa-solid fa-highlighter",
+    "color": "#F59E0B",
+    "goal": "Matn yoki qoidalarni V, +, −, ? belgilari yordamida tahlil qilish",
+    "stage": "Mustahkamlash"
+  },
+  {
+    "id": "fishbone",
+    "title": "Baliq skeleti",
+    "icon": "fa-solid fa-fish",
+    "color": "#EF4444",
+    "goal": "Muammoning sabablarini va amaliy yechimlarini aniqlash",
+    "stage": "Muammoni tahlil qilish"
+  },
+  {
+    "id": "pair-work",
+    "title": "Juftlikda ishlash",
+    "icon": "fa-solid fa-user-group",
+    "color": "#0EA5E9",
+    "goal": "Ikki o'quvchining o'zaro javoblarini taqqoslashi va hamkorlik qilishi",
+    "stage": "Amaliy faoliyat"
+  },
+  {
+    "id": "group-work",
+    "title": "Kichik guruhlarda ishlash",
+    "icon": "fa-solid fa-people-group",
+    "color": "#8B5CF6",
+    "goal": "Sinfni 3-5 ta guruhga ajratib, jamoaviy topshiriqlarni bajarish",
+    "stage": "Amaliy faoliyat"
+  },
+  {
+    "id": "problem-solving",
+    "title": "Muammoli vaziyat",
+    "icon": "fa-solid fa-lightbulb",
+    "color": "#F97316",
+    "goal": "Hayotiy masalalarni bosqichma-bosqich tahlil qilish va yechish",
+    "stage": "Yangi mavzu / Amaliy faoliyat"
+  },
+  {
+    "id": "games",
+    "title": "Didaktik matematik o'yinlar",
+    "icon": "fa-solid fa-gamepad",
+    "color": "#10B981",
+    "goal": "O'yin orqali tezkor fikrlash va matematik ko'nikmalarni mustahkamlash",
+    "stage": "Amaliy faoliyat / Mustahkamlash"
+  }
+]

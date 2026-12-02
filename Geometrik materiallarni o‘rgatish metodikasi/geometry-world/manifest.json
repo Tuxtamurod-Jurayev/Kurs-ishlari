@@ -1,0 +1,10 @@
+{
+  "name": "Geometrik olam",
+  "short_name": "Geometrik olam",
+  "description": "1–4-sinf o‘quvchilari uchun interaktiv geometriya ta’limiy o‘yini",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F3F6FF",
+  "theme_color": "#4361EE",
+  "lang": "uz"
+}

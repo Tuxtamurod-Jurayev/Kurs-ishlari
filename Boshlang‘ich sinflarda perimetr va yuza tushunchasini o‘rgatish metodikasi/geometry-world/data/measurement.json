@@ -1,0 +1,402 @@
+[
+  {
+    "id": "Q075",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "1 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      10
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 1 dm = 10 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "1 ni 10 ga ko‘paytiring.",
+      "1 × 10 = 10 sm."
+    ]
+  },
+  {
+    "id": "Q076",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "20 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      2
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 2,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 20 mm = 2 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "20 ni 10 ga bo‘ling.",
+      "20 : 10 = 2 sm."
+    ]
+  },
+  {
+    "id": "Q077",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "3 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      30
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 30,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 3 dm = 30 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "3 ni 10 ga ko‘paytiring.",
+      "3 × 10 = 30 sm."
+    ]
+  },
+  {
+    "id": "Q078",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "40 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 40 mm = 4 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "40 ni 10 ga bo‘ling.",
+      "40 : 10 = 4 sm."
+    ]
+  },
+  {
+    "id": "Q079",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "5 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      50
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 50,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 5 dm = 50 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "5 ni 10 ga ko‘paytiring.",
+      "5 × 10 = 50 sm."
+    ]
+  },
+  {
+    "id": "Q080",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "60 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      6
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 60 mm = 6 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "60 ni 10 ga bo‘ling.",
+      "60 : 10 = 6 sm."
+    ]
+  },
+  {
+    "id": "Q081",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "7 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      70
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 70,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 7 dm = 70 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "7 ni 10 ga ko‘paytiring.",
+      "7 × 10 = 70 sm."
+    ]
+  },
+  {
+    "id": "Q082",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "20 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      2
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 2,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 20 mm = 2 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "20 ni 10 ga bo‘ling.",
+      "20 : 10 = 2 sm."
+    ]
+  },
+  {
+    "id": "Q083",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "9 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      90
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 90,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 9 dm = 90 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "9 ni 10 ga ko‘paytiring.",
+      "9 × 10 = 90 sm."
+    ]
+  },
+  {
+    "id": "Q084",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "40 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 40 mm = 4 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "40 ni 10 ga bo‘ling.",
+      "40 : 10 = 4 sm."
+    ]
+  },
+  {
+    "id": "Q085",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "2 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      20
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 20,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 2 dm = 20 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "2 ni 10 ga ko‘paytiring.",
+      "2 × 10 = 20 sm."
+    ]
+  },
+  {
+    "id": "Q086",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "60 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      6
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 60 mm = 6 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "60 ni 10 ga bo‘ling.",
+      "60 : 10 = 6 sm."
+    ]
+  },
+  {
+    "id": "Q087",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "4 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      40
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 40,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 4 dm = 40 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "4 ni 10 ga ko‘paytiring.",
+      "4 × 10 = 40 sm."
+    ]
+  },
+  {
+    "id": "Q088",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "20 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      2
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 2,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 20 mm = 2 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "20 ni 10 ga bo‘ling.",
+      "20 : 10 = 2 sm."
+    ]
+  },
+  {
+    "id": "Q089",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "6 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      60
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 60,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 6 dm = 60 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "6 ni 10 ga ko‘paytiring.",
+      "6 × 10 = 60 sm."
+    ]
+  },
+  {
+    "id": "Q090",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "40 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 40 mm = 4 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "40 ni 10 ga bo‘ling.",
+      "40 : 10 = 4 sm."
+    ]
+  }
+]

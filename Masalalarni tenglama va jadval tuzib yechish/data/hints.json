@@ -1,0 +1,37 @@
+{
+  "stages": [
+    {
+      "level": 1,
+      "title": "1-yordam: Yo'naltiruvchi savol",
+      "templates": {
+        "unknown_addend": "Masalada dastlab nechta ekanligi noma'lum, lekin oxirgi jami son ma'lum. Qaysi sonlar berilgan?",
+        "unknown_minuend": "Masalada qancha olingani va qancha qolgani ma'lum. Dastlabki son kattaroq bo'ladimi yoki kichikroq?",
+        "unknown_subtrahend": "Dastlabki son va qolgan son ma'lum. Oradagi farqni qanday topish mumkin?",
+        "compare": "Ikki miqdor taqqoslanmoqda. «Ko'p» yoki «kam» so'zlariga e'tibor bering.",
+        "mul_div": "Har bir guruhda nechta borligi va jami soniga qarang. Qaysi biri noma'lum?",
+        "motion": "Tezlik, vaqt va masofa orasidagi bog'lanishni eslang: Masofa = Tezlik × Vaqt.",
+        "price": "1 dona narxi, miqdori va umumiy qiymati orasidagi bog'lanishni aniqlang."
+      }
+    },
+    {
+      "level": 2,
+      "title": "2-yordam: Metodik ko'rsatma",
+      "templates": {
+        "unknown_addend": "Noma'lum miqdorni x deb belgilang. x + qo'shilgan = jami ko'rinishida tenglama tuzing.",
+        "unknown_minuend": "Noma'lum dastlabki miqdorni x deb oling: x - olingan = qolgan.",
+        "unknown_subtrahend": "Dastlabki sondan x ni ayiring: dastlabki - x = qolgan.",
+        "compare": "Jadvalga har ikkala obyektni va ularning qiymatlarini joylashtiring. Noma'lum katakka ? qo'ying.",
+        "mul_div": "Teng guruhlar uchun ko'paytirish (×) yoki bo'lish (÷) amalidan foydalaning.",
+        "motion": "Jadvalning «Vaqt», «Tezlik», «Masofa» ustunlarini to'ldiring va ? katagini toping.",
+        "price": "Umumiy qiymatni topish uchun narxni miqdorga ko'paytiring, miqdorni topish uchun esa bo'ling."
+      }
+    },
+    {
+      "level": 3,
+      "title": "3-yordam: Bosqichli namuna",
+      "templates": {
+        "default": "Masalan: x + 8 = 20 bo'lsa, x = 20 - 8, demak x = 12. Endi o'z masalangizdagi sonlar bilan bajaring!"
+      }
+    }
+  ]
+}

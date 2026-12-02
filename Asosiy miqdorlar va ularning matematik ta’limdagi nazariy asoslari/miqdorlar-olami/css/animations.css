@@ -1,0 +1,77 @@
+/* =========================================================
+   MIQDORLAR OLAMI - Animatsiyalar (animations.css)
+   ========================================================= */
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes popStar {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.4) rotate(0deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translate(var(--tx), var(--ty)) scale(1.25) rotate(180deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--tx), calc(var(--ty) - 30px)) scale(0.5) rotate(320deg);
+  }
+}
+
+@keyframes shakeWrong {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
+.island-orb {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+.island-orb:nth-child(2) { animation-delay: 0.4s; }
+.island-orb:nth-child(3) { animation-delay: 0.8s; }
+.island-orb:nth-child(4) { animation-delay: 1.2s; }
+.island-orb:nth-child(5) { animation-delay: 1.6s; }
+.island-orb:nth-child(6) { animation-delay: 2.0s; }
+
+.shake-error {
+  animation: shakeWrong 0.32s ease;
+}
+
+.star-burst-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 200;
+  overflow: hidden;
+}
+
+.burst-star {
+  position: absolute;
+  color: var(--amber);
+  font-size: 1.7rem;
+  animation: popStar 0.9s ease-out forwards;
+}
+
+/* Reduced Motion Mode */
+body.reduce-motion *,
+body.reduce-motion *::before,
+body.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}

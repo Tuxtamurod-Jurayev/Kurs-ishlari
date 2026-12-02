@@ -1,0 +1,683 @@
+[
+  {
+    "id": "Q029",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (2×1)",
+    "shape": "rectangle",
+    "sides": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "cells": 2,
+    "expectedPerimeter": 6,
+    "expectedArea": 2,
+    "unit": "katak",
+    "correctAnswer": 2,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 2 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "2 × 1 = 2 katak."
+    ]
+  },
+  {
+    "id": "Q030",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (3×1)",
+    "shape": "rectangle",
+    "sides": [
+      3,
+      1,
+      3,
+      1
+    ],
+    "cells": 3,
+    "expectedPerimeter": 8,
+    "expectedArea": 3,
+    "unit": "katak",
+    "correctAnswer": 3,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 3 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "3 × 1 = 3 katak."
+    ]
+  },
+  {
+    "id": "Q031",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (4×1)",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      1,
+      4,
+      1
+    ],
+    "cells": 4,
+    "expectedPerimeter": 10,
+    "expectedArea": 4,
+    "unit": "katak",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 4 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "4 × 1 = 4 katak."
+    ]
+  },
+  {
+    "id": "Q032",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (5×1)",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      1,
+      5,
+      1
+    ],
+    "cells": 5,
+    "expectedPerimeter": 12,
+    "expectedArea": 5,
+    "unit": "katak",
+    "correctAnswer": 5,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 5 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "5 × 1 = 5 katak."
+    ]
+  },
+  {
+    "id": "Q033",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (2×2)",
+    "shape": "rectangle",
+    "sides": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "cells": 4,
+    "expectedPerimeter": 8,
+    "expectedArea": 4,
+    "unit": "katak",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 4 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "2 × 2 = 4 katak."
+    ]
+  },
+  {
+    "id": "Q034",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (3×2)",
+    "shape": "rectangle",
+    "sides": [
+      3,
+      2,
+      3,
+      2
+    ],
+    "cells": 6,
+    "expectedPerimeter": 10,
+    "expectedArea": 6,
+    "unit": "katak",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 6 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "3 × 2 = 6 katak."
+    ]
+  },
+  {
+    "id": "Q035",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (4×2)",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      2,
+      4,
+      2
+    ],
+    "cells": 8,
+    "expectedPerimeter": 12,
+    "expectedArea": 8,
+    "unit": "katak",
+    "correctAnswer": 8,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 8 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "4 × 2 = 8 katak."
+    ]
+  },
+  {
+    "id": "Q036",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (5×2)",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      2,
+      5,
+      2
+    ],
+    "cells": 10,
+    "expectedPerimeter": 14,
+    "expectedArea": 10,
+    "unit": "katak",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 10 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "5 × 2 = 10 katak."
+    ]
+  },
+  {
+    "id": "Q037",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (2×3)",
+    "shape": "rectangle",
+    "sides": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "cells": 6,
+    "expectedPerimeter": 10,
+    "expectedArea": 6,
+    "unit": "katak",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 6 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "2 × 3 = 6 katak."
+    ]
+  },
+  {
+    "id": "Q038",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (3×3)",
+    "shape": "rectangle",
+    "sides": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "cells": 9,
+    "expectedPerimeter": 12,
+    "expectedArea": 9,
+    "unit": "katak",
+    "correctAnswer": 9,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 9 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "3 × 3 = 9 katak."
+    ]
+  },
+  {
+    "id": "Q039",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (4×3)",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      3,
+      4,
+      3
+    ],
+    "cells": 12,
+    "expectedPerimeter": 14,
+    "expectedArea": 12,
+    "unit": "katak",
+    "correctAnswer": 12,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 12 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "4 × 3 = 12 katak."
+    ]
+  },
+  {
+    "id": "Q040",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (5×3)",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      3,
+      5,
+      3
+    ],
+    "cells": 15,
+    "expectedPerimeter": 16,
+    "expectedArea": 15,
+    "unit": "katak",
+    "correctAnswer": 15,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 15 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "5 × 3 = 15 katak."
+    ]
+  },
+  {
+    "id": "Q186",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 11,
+    "expectedPerimeter": null,
+    "expectedArea": 11,
+    "unit": "katak",
+    "correctAnswer": 11,
+    "options": null,
+    "explanation": "Umumiy 3×4=12 katakdan 1 ta katak ayiriladi: 12 - 1 = 11.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "12 - 1 = 11 katak."
+    ]
+  },
+  {
+    "id": "Q187",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 10,
+    "expectedPerimeter": null,
+    "expectedArea": 10,
+    "unit": "katak",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Umumiy 4×3=12 katakdan 2 ta katak ayiriladi: 12 - 2 = 10.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "12 - 2 = 10 katak."
+    ]
+  },
+  {
+    "id": "Q188",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 19,
+    "expectedPerimeter": null,
+    "expectedArea": 19,
+    "unit": "katak",
+    "correctAnswer": 19,
+    "options": null,
+    "explanation": "Umumiy 5×4=20 katakdan 1 ta katak ayiriladi: 20 - 1 = 19.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "20 - 1 = 19 katak."
+    ]
+  },
+  {
+    "id": "Q189",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 7,
+    "expectedPerimeter": null,
+    "expectedArea": 7,
+    "unit": "katak",
+    "correctAnswer": 7,
+    "options": null,
+    "explanation": "Umumiy 3×3=9 katakdan 2 ta katak ayiriladi: 9 - 2 = 7.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "9 - 2 = 7 katak."
+    ]
+  },
+  {
+    "id": "Q190",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 15,
+    "expectedPerimeter": null,
+    "expectedArea": 15,
+    "unit": "katak",
+    "correctAnswer": 15,
+    "options": null,
+    "explanation": "Umumiy 4×4=16 katakdan 1 ta katak ayiriladi: 16 - 1 = 15.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "16 - 1 = 15 katak."
+    ]
+  },
+  {
+    "id": "Q191",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 13,
+    "expectedPerimeter": null,
+    "expectedArea": 13,
+    "unit": "katak",
+    "correctAnswer": 13,
+    "options": null,
+    "explanation": "Umumiy 5×3=15 katakdan 2 ta katak ayiriladi: 15 - 2 = 13.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "15 - 2 = 13 katak."
+    ]
+  },
+  {
+    "id": "Q192",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 11,
+    "expectedPerimeter": null,
+    "expectedArea": 11,
+    "unit": "katak",
+    "correctAnswer": 11,
+    "options": null,
+    "explanation": "Umumiy 3×4=12 katakdan 1 ta katak ayiriladi: 12 - 1 = 11.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "12 - 1 = 11 katak."
+    ]
+  },
+  {
+    "id": "Q193",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 10,
+    "expectedPerimeter": null,
+    "expectedArea": 10,
+    "unit": "katak",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Umumiy 4×3=12 katakdan 2 ta katak ayiriladi: 12 - 2 = 10.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "12 - 2 = 10 katak."
+    ]
+  },
+  {
+    "id": "Q194",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 19,
+    "expectedPerimeter": null,
+    "expectedArea": 19,
+    "unit": "katak",
+    "correctAnswer": 19,
+    "options": null,
+    "explanation": "Umumiy 5×4=20 katakdan 1 ta katak ayiriladi: 20 - 1 = 19.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "20 - 1 = 19 katak."
+    ]
+  },
+  {
+    "id": "Q195",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 7,
+    "expectedPerimeter": null,
+    "expectedArea": 7,
+    "unit": "katak",
+    "correctAnswer": 7,
+    "options": null,
+    "explanation": "Umumiy 3×3=9 katakdan 2 ta katak ayiriladi: 9 - 2 = 7.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "9 - 2 = 7 katak."
+    ]
+  },
+  {
+    "id": "Q196",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 15,
+    "expectedPerimeter": null,
+    "expectedArea": 15,
+    "unit": "katak",
+    "correctAnswer": 15,
+    "options": null,
+    "explanation": "Umumiy 4×4=16 katakdan 1 ta katak ayiriladi: 16 - 1 = 15.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "16 - 1 = 15 katak."
+    ]
+  },
+  {
+    "id": "Q197",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 13,
+    "expectedPerimeter": null,
+    "expectedArea": 13,
+    "unit": "katak",
+    "correctAnswer": 13,
+    "options": null,
+    "explanation": "Umumiy 5×3=15 katakdan 2 ta katak ayiriladi: 15 - 2 = 13.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "15 - 2 = 13 katak."
+    ]
+  },
+  {
+    "id": "Q198",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 11,
+    "expectedPerimeter": null,
+    "expectedArea": 11,
+    "unit": "katak",
+    "correctAnswer": 11,
+    "options": null,
+    "explanation": "Umumiy 3×4=12 katakdan 1 ta katak ayiriladi: 12 - 1 = 11.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "12 - 1 = 11 katak."
+    ]
+  },
+  {
+    "id": "Q199",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 10,
+    "expectedPerimeter": null,
+    "expectedArea": 10,
+    "unit": "katak",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Umumiy 4×3=12 katakdan 2 ta katak ayiriladi: 12 - 2 = 10.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "12 - 2 = 10 katak."
+    ]
+  },
+  {
+    "id": "Q200",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 19,
+    "expectedPerimeter": null,
+    "expectedArea": 19,
+    "unit": "katak",
+    "correctAnswer": 19,
+    "options": null,
+    "explanation": "Umumiy 5×4=20 katakdan 1 ta katak ayiriladi: 20 - 1 = 19.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "20 - 1 = 19 katak."
+    ]
+  }
+]

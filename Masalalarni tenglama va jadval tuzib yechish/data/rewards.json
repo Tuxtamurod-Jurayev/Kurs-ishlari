@@ -1,0 +1,44 @@
+[
+  {
+    "id": "first_detective",
+    "title": "Birinchi detektiv",
+    "description": "Birinchi masalani muvaffaqiyatli yechish",
+    "icon": "fa-solid fa-magnifying-glass",
+    "condition": "solvedCount >= 1"
+  },
+  {
+    "id": "table_master",
+    "title": "Jadval ustasi",
+    "description": "10 ta jadvalni to'g'ri tuzish",
+    "icon": "fa-solid fa-table-cells-large",
+    "condition": "tablesSolved >= 10"
+  },
+  {
+    "id": "equation_master",
+    "title": "Tenglama ustasi",
+    "description": "10 ta tenglamani to'g'ri yechish",
+    "icon": "fa-solid fa-equals",
+    "condition": "equationsSolved >= 10"
+  },
+  {
+    "id": "error_hunter",
+    "title": "Xatolar ovchisi",
+    "description": "5 ta xatoni aniqlash",
+    "icon": "fa-solid fa-circle-check",
+    "condition": "errorsFound >= 5"
+  },
+  {
+    "id": "accurate_counter",
+    "title": "Aniq hisobchi",
+    "description": "Ketma-ket 10 ta to'g'ri javob berish",
+    "icon": "fa-solid fa-bullseye",
+    "condition": "bestStreak >= 10"
+  },
+  {
+    "id": "chief_detective",
+    "title": "Bosh detektiv",
+    "description": "Yakuniy sinovni muvaffaqiyatli bajarish",
+    "icon": "fa-solid fa-user-secret",
+    "condition": "finalExamPassed === true"
+  }
+]

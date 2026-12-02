@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tenglama va uni yechishga o'rgatish — Interaktiv darslik</title>
+  <meta name="description" content="Chiziqli tenglamalar va ularni qadam-baqadam yechishni o'rgatuvchi interaktiv, animatsiyali o'quv platformasi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Suzuvchi matematik belgilar foni -->
+  <div class="floating-math-bg" aria-hidden="true">
+    <span class="float-symbol" style="--x:8%;--y:15%;--d:14s;--delay:0s;">x</span>
+    <span class="float-symbol" style="--x:88%;--y:12%;--d:18s;--delay:-3s;">=</span>
+    <span class="float-symbol" style="--x:16%;--y:65%;--d:16s;--delay:-5s;">+</span>
+    <span class="float-symbol" style="--x:82%;--y:58%;--d:20s;--delay:-8s;">−</span>
+    <span class="float-symbol" style="--x:45%;--y:85%;--d:15s;--delay:-2s;">2x</span>
+    <span class="float-symbol" style="--x:72%;--y:32%;--d:17s;--delay:-6s;">÷</span>
+  </div>
+
+  <!-- Yuqori navigatsiya va progress -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-badge">x = ?</span>
+        <span class="brand-text">Tenglama<strong>Ustasi</strong></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Bo'limlar">
+        <a href="#step-1" class="nav-link active" data-step="1">1. Tushuncha</a>
+        <a href="#step-2" class="nav-link" data-step="2">2. Tuzilishi</a>
+        <a href="#step-3" class="nav-link" data-step="3">3. Yechish</a>
+        <a href="#step-4" class="nav-link" data-step="4">4. Mashqlar</a>
+        <a href="#step-5" class="nav-link" data-step="5">5. Test</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyuni ochish" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="reading-progress-track">
+      <div class="reading-progress-bar" id="readingProgressBar"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO QISMI -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="pill-badge">Aniq ketma-ketlikda o'rganamiz</div>
+          <h1>Tenglama va uni <span class="gradient-text">yechish sirlari</span></h1>
+          <p class="hero-desc">
+            Matematikadagi eng muhim mavzulardan biri — tenglamalarni zerikarli qoidalarsiz,
+            jonli tarozi modeli va qadam-baqadam animatsiyalar yordamida oson o'rganing.
+          </p>
+          <div class="hero-actions">
+            <a href="#step-1" class="btn btn-primary btn-lg">
+              <span>1-bosqichdan boshlash</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#step-3" class="btn btn-outline btn-lg">Jonli yechuvchini sinash</a>
+          </div>
+
+          <div class="sequence-roadmap">
+            <div class="roadmap-item"><span class="rm-num">1</span>Tushuncha</div>
+            <div class="roadmap-line"></div>
+            <div class="roadmap-item"><span class="rm-num">2</span>Tarkib</div>
+            <div class="roadmap-line"></div>
+            <div class="roadmap-item"><span class="rm-num">3</span>Algoritm</div>
+            <div class="roadmap-line"></div>
+            <div class="roadmap-item"><span class="rm-num">4</span>Amaliyot</div>
+            <div class="roadmap-line"></div>
+            <div class="roadmap-item"><span class="rm-num">5</span>Test</div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card-demo">
+            <div class="demo-header">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="demo-title">Jonli namuna</span>
+            </div>
+            <div class="demo-equation" id="heroDemoEq">
+              <span class="eq-part var">2x</span>
+              <span class="eq-op">+</span>
+              <span class="eq-part num">4</span>
+              <span class="eq-eq">=</span>
+              <span class="eq-part res">10</span>
+            </div>
+            <div class="demo-steps-mini" id="heroDemoSteps">
+              <div class="mini-step active">1-qadam: 2x = 10 − 4</div>
+              <div class="mini-step">2-qadam: 2x = 6</div>
+              <div class="mini-step">3-qadam: x = 6 ÷ 2 = <strong>3</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1-BOSQICH: TENGLAMA NIMA? (TAROZI MODELI) -->
+    <section id="step-1" class="lesson-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="step-tag">1-bosqich</span>
+          <h2>Tenglama nima? — Tarozi qonuni</h2>
+          <p>
+            <strong>Tenglama</strong> — bu noma'lum harf (odatda <code class="math-inline">x</code>) qatnashgan tenglikdir.
+            Uni ikki pallali <strong>tarozi</strong> deb tasavvur qiling: chap va o'ng tomon har doim teng og'irlikda bo'lishi shart!
+          </p>
+        </div>
+
+        <div class="card scale-lab reveal">
+          <div class="scale-lab-top">
+            <div>
+              <h3>Interaktiv tarozi: <span class="math-badge" id="scaleEqText">x + 3 = 7</span></h3>
+              <p class="muted" id="scaleStatusText">Tarozi muvozanatda! <code class="math-inline">x</code> ni topish uchun ikkala palladan ham 3 tadan tosh oling.</p>
+            </div>
+            <button class="btn btn-sm btn-outline" id="resetScaleBtn">Qayta boshlash</button>
+          </div>
+
+          <!-- Animatsiyali SVG Tarozi -->
+          <div class="scale-stage">
+            <div class="scale-beam-wrapper" id="scaleBeam">
+              <div class="scale-beam"></div>
+              <!-- Chap palla -->
+              <div class="scale-pan left-pan">
+                <div class="pan-items" id="leftPanItems">
+                  <div class="weight-x" title="Noma'lum x">x</div>
+                  <div class="weight-one" data-val="1">1</div>
+                  <div class="weight-one" data-val="1">1</div>
+                  <div class="weight-one" data-val="1">1</div>
+                </div>
+                <div class="pan-plate"></div>
+                <span class="pan-label">Chap tomon</span>
+              </div>
+
+              <!-- O'ng palla -->
+              <div class="scale-pan right-pan">
+                <div class="pan-items" id="rightPanItems"></div>
+                <div class="pan-plate"></div>
+                <span class="pan-label">O'ng tomon</span>
+              </div>
+            </div>
+            <div class="scale-pillar">
+              <div class="scale-fulcrum" id="scaleFulcrum">=</div>
+              <div class="scale-base"></div>
+            </div>
+          </div>
+
+          <div class="scale-controls">
+            <div class="control-group">
+              <span>Chap tomonga:</span>
+              <button class="btn btn-sm btn-soft" data-side="left" data-delta="-1">− 1 olish</button>
+              <button class="btn btn-sm btn-soft" data-side="left" data-delta="1">+ 1 qo'shish</button>
+            </div>
+            <div class="control-group highlight-group">
+              <span>Ikkala tomonga baravar (qoida!):</span>
+              <button class="btn btn-sm btn-primary" data-side="both" data-delta="-1">Ikkisidan −1 olish</button>
+              <button class="btn btn-sm btn-outline" data-side="both" data-delta="1">Ikkisiga +1 qo'shish</button>
+            </div>
+            <div class="control-group">
+              <span>O'ng tomonga:</span>
+              <button class="btn btn-sm btn-soft" data-side="right" data-delta="-1">− 1 olish</button>
+              <button class="btn btn-sm btn-soft" data-side="right" data-delta="1">+ 1 qo'shish</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-BOSQICH: TENGLAMA TUZILISHI -->
+    <section id="step-2" class="lesson-section alt-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="step-tag">2-bosqich</span>
+          <h2>Tenglamaning tarkibiy qismlari</h2>
+          <p>Yechishni boshlashdan oldin har bir elementning nomini va vazifasini bilib olaylik. Quyidagi qismlarga bosing:</p>
+        </div>
+
+        <div class="card anatomy-card reveal">
+          <div class="anatomy-equation" role="group" aria-label="Tenglama qismlari">
+            <button class="anat-token coeff" data-info="coeff">3</button>
+            <button class="anat-token var" data-info="var">x</button>
+            <span class="anat-static">+</span>
+            <button class="anat-token const" data-info="const">5</button>
+            <button class="anat-token eq" data-info="eq">=</button>
+            <button class="anat-token rhs" data-info="rhs">20</button>
+          </div>
+
+          <div class="anatomy-info-box" id="anatomyInfoBox">
+            <h3 id="anatTitle">Koeffitsiyent (3)</h3>
+            <p id="anatDesc">Noma'lum oldida turgan son. Bu <code class="math-inline">3 · x</code> ya'ni 3 ta <code class="math-inline">x</code> degani. Oxirgi qadamda tenglamaning ikkala tomonini aynan shu songa bo'lamiz.</p>
+          </div>
+
+          <div class="anatomy-legend">
+            <div class="legend-item"><span class="dot-c coeff"></span>Koeffitsiyent</div>
+            <div class="legend-item"><span class="dot-c var"></span>Noma'lum (o'zgaruvchi)</div>
+            <div class="legend-item"><span class="dot-c const"></span>Ozod had (son)</div>
+            <div class="legend-item"><span class="dot-c eq"></span>Tenglik belgisi</div>
+            <div class="legend-item"><span class="dot-c rhs"></span>O'ng tomon qiymati</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-BOSQICH: QADAM-BAQADAM YECHISH ALGORITMI VA JONLI YECHUVCHI -->
+    <section id="step-3" class="lesson-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="step-tag">3-bosqich</span>
+          <h2>Qadam-baqadam yechish algoritmi</h2>
+          <p>Har qanday chiziqli tenglamani quyidagi 4 ta aniq ketma-ketlikdagi qadam bilan yechish mumkin:</p>
+        </div>
+
+        <!-- 4 ta qoida kartochkalari -->
+        <div class="algo-grid reveal">
+          <div class="algo-card">
+            <div class="algo-num">1</div>
+            <h4>Qavslarni ochish</h4>
+            <p>Agar tenglamada qavs bo'lsa, tashqaridagi sonni qavs ichidagi har bir hadga ko'paytiring: <code class="math-inline">2(x + 3) = 2x + 6</code>.</p>
+          </div>
+          <div class="algo-card">
+            <div class="algo-num">2</div>
+            <h4>Hadlarni ko'chirish</h4>
+            <p>Noma'lumli hadlarni chapga, oddiy sonlarni o'ngga o'tkazing. <strong>Muhim:</strong> <code class="math-inline">=</code> dan o'tganda ishora teskarisiga o'zgaradi (<code class="math-inline">+</code> ↔ <code class="math-inline">−</code>)!</p>
+          </div>
+          <div class="algo-card">
+            <div class="algo-num">3</div>
+            <h4>Ixchamlash</h4>
+            <p>Chap tomondagi <code class="math-inline">x</code> larni va o'ng tomondagi sonlarni qo'shing yoki ayiring.</p>
+          </div>
+          <div class="algo-card">
+            <div class="algo-num">4</div>
+            <h4>Bo'lish va tekshirish</h4>
+            <p>O'ng tomonni <code class="math-inline">x</code> ning koeffitsiyentiga bo'ling. Chiqqan javobni boshlang'ich tenglamaga qo'yib tekshiring.</p>
+          </div>
+        </div>
+
+        <!-- Interaktiv Qadam-baqadam Yechuvchi -->
+        <div class="card solver-card reveal">
+          <div class="solver-header">
+            <div>
+              <h3>Jonli qadam-baqadam yechuvchi</h3>
+              <p class="muted">Tayyor misolni tanlang yoki o'zingizning chiziqli tenglamangizni kiriting:</p>
+            </div>
+            <div class="preset-chips">
+              <button class="chip active" data-eq="x + 5 = 12">Oson: x + 5 = 12</button>
+              <button class="chip" data-eq="3x - 4 = 11">O'rta: 3x - 4 = 11</button>
+              <button class="chip" data-eq="5x - 6 = 2x + 9">2 tomonli: 5x - 6 = 2x + 9</button>
+              <button class="chip" data-eq="2(x + 3) = 14">Qavsli: 2(x + 3) = 14</button>
+            </div>
+          </div>
+
+          <form class="solver-input-row" id="solverForm">
+            <input type="text" id="solverInput" value="x + 5 = 12" placeholder="Masalan: 4x - 8 = 12 yoki 3(x + 2) = 15" aria-label="Tenglama kiriting" />
+            <button type="submit" class="btn btn-primary">Yechishni boshlash</button>
+          </form>
+          <p class="input-error" id="solverError" role="alert"></p>
+
+          <!-- Animatsiyali sahna -->
+          <div class="solver-stage" id="solverStage">
+            <div class="solver-step-indicator" id="solverStepIndicator">1-qadam / 3</div>
+            <div class="solver-equation-display" id="solverEquationDisplay">
+              <!-- JS orqali to'ldiriladi -->
+            </div>
+            <div class="solver-explanation" id="solverExplanation">
+              <!-- JS orqali to'ldiriladi -->
+            </div>
+          </div>
+
+          <div class="solver-controls">
+            <button class="btn btn-outline" id="prevStepBtn" disabled>← Oldingi qadam</button>
+            <button class="btn btn-soft" id="autoPlayBtn">▶ Avto-animatsiya</button>
+            <button class="btn btn-primary" id="nextStepBtn">Keyingi qadam →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-BOSQICH: AMALIY MASHQLAR TRENAJYORI -->
+    <section id="step-4" class="lesson-section alt-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="step-tag">4-bosqich</span>
+          <h2>Amaliy mashqlar (Trenajyor)</h2>
+          <p>Endi bilimingizni amalda sinab ko'ring. Har bir to'g'ri javob uchun ball olasiz!</p>
+        </div>
+
+        <div class="card practice-card reveal">
+          <div class="practice-top">
+            <div class="level-tabs" role="tablist">
+              <button class="level-tab active" data-level="1">1-daraja (Oson)</button>
+              <button class="level-tab" data-level="2">2-daraja (O'rta)</button>
+              <button class="level-tab" data-level="3">3-daraja (Murakkab)</button>
+              <button class="level-tab" data-level="4">4-daraja (Qavsli)</button>
+            </div>
+            <div class="score-pill">
+              Ball: <strong id="practiceScore">0</strong> | Ketma-ket: <strong id="practiceStreak">0</strong> 🔥
+            </div>
+          </div>
+
+          <div class="practice-body">
+            <div class="practice-eq-box" id="practiceEqBox">x + 7 = 15</div>
+            <form class="practice-answer-row" id="practiceForm">
+              <label for="practiceAnswer" class="eq-x-label">x =</label>
+              <input type="number" step="any" id="practiceAnswer" placeholder="?" required />
+              <button type="submit" class="btn btn-primary">Tekshirish</button>
+              <button type="button" class="btn btn-outline" id="hintBtn">Yordam</button>
+              <button type="button" class="btn btn-soft" id="newTaskBtn">Yangi misol</button>
+            </form>
+            <div class="practice-feedback" id="practiceFeedback" aria-live="polite"></div>
+            <div class="practice-hint" id="practiceHint"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-BOSQICH: YAKUNIY TEST -->
+    <section id="step-5" class="lesson-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="step-tag">5-bosqich</span>
+          <h2>Yakuniy qisqa test</h2>
+          <p>5 ta savoldan iborat testni ishlab, mavzuni qanchalik o'zlashtirganingizni tekshiring.</p>
+        </div>
+
+        <div class="card quiz-card reveal" id="quizCard">
+          <div class="quiz-progress-header">
+            <span id="quizCounter">Savol 1 / 5</span>
+            <div class="quiz-bar-track">
+              <div class="quiz-bar-fill" id="quizBarFill" style="width: 20%;"></div>
+            </div>
+          </div>
+
+          <div id="quizBody">
+            <h3 class="quiz-question" id="quizQuestion">...</h3>
+            <div class="quiz-options" id="quizOptions"></div>
+          </div>
+
+          <div id="quizResult" class="quiz-result hidden">
+            <div class="result-badge" id="quizResultEmoji">🏆</div>
+            <h3 id="quizResultTitle">Barakalla!</h3>
+            <p id="quizResultText"></p>
+            <button class="btn btn-primary" id="restartQuizBtn">Testni qayta ishlash</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Tenglama Ustasi</strong> — Tenglama va uni yechishga o'rgatish bo'yicha interaktiv o'quv platformasi.</p>
+      <p class="muted">Oddiy HTML, CSS va JavaScript asosida yaratildi.</p>
+    </div>
+  </footer>
+
+  <!-- Konfetti animatsiyasi uchun konteyner -->
+  <div id="confettiContainer" aria-hidden="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

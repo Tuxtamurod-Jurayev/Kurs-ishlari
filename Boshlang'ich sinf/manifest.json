@@ -1,0 +1,17 @@
+{
+  "name": "Interaktiv Matematika",
+  "short_name": "Interaktiv Math",
+  "description": "Boshlang'ich sinf matematika darslari uchun interaktiv ta'lim platformasi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4361EE",
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

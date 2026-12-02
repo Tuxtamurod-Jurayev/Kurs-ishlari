@@ -1,0 +1,17 @@
+{
+  "name": "Raqamlar saltanati — Interaktiv Matematik O‘yin",
+  "short_name": "Raqamlar saltanati",
+  "description": "Minglik va ko‘p xonali sonlarni o‘rgatuvchi ta’limiy 2D matematik o‘yin",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4361EE",
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "assets/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

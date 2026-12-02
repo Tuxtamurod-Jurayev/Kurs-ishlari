@@ -1,0 +1,343 @@
+/* ==========================================================================
+   Geometrik olam — Asosiy ilova karkasi va umumiy komponentlar
+   ========================================================================== */
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+/* Yuqori panel */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  height: var(--header-height);
+  padding: 0 var(--space-4);
+  background-color: var(--color-surface);
+  border-bottom: 2px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.brand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--touch-target);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--color-blue);
+}
+
+.brand-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--color-blue), var(--color-purple));
+  color: var(--color-surface);
+  font-size: 1.15rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.header-nav {
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-target);
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-gray);
+  transition: background-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.nav-btn:hover {
+  background-color: var(--color-blue-soft);
+  color: var(--color-blue);
+}
+
+.nav-btn.is-active {
+  background-color: var(--color-blue);
+  color: var(--color-surface);
+}
+
+.header-status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.25rem;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-yellow-soft);
+  color: var(--color-text-dark);
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  border: 2px solid var(--color-yellow);
+}
+
+.stat-pill i {
+  color: var(--color-orange);
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--touch-target);
+  height: var(--touch-target);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-muted);
+  border: 2px solid var(--color-border);
+  color: var(--color-text-dark);
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.icon-btn:hover {
+  background-color: var(--color-blue-soft);
+  color: var(--color-blue);
+}
+
+.icon-btn:active {
+  transform: scale(0.95);
+}
+
+/* Asosiy kontent maydoni */
+.app-main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) calc(var(--mobile-nav-height) + var(--space-6));
+}
+
+/* Yuklanish / karkas kartochkasi */
+.boot-card {
+  max-width: 560px;
+  margin: var(--space-8) auto;
+  padding: var(--space-8) var(--space-6);
+  text-align: center;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+  border: 2px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+}
+
+.boot-card h1 {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-2xl);
+  color: var(--color-blue);
+}
+
+.boot-card p {
+  color: var(--color-text-gray);
+}
+
+.boot-shapes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.shape-dot {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+}
+
+.shape-circle {
+  border-radius: 50%;
+  background-color: var(--color-blue);
+}
+
+.shape-square {
+  border-radius: 6px;
+  background-color: var(--color-green);
+}
+
+.shape-triangle {
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-bottom: 28px solid var(--color-yellow);
+}
+
+/* Umumiy tugma va kartochka sinflari */
+.card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-5);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--touch-target);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-md);
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: var(--text-base);
+  transition: transform var(--transition-fast), filter var(--transition-fast);
+  box-shadow: var(--shadow-btn);
+}
+
+.btn:active {
+  transform: translateY(2px);
+}
+
+.btn-primary {
+  background-color: var(--color-blue);
+  color: var(--color-surface);
+}
+
+.btn-success {
+  background-color: var(--color-green);
+  color: var(--color-surface);
+}
+
+.btn-warning {
+  background-color: var(--color-yellow);
+  color: var(--color-text-dark);
+}
+
+.btn-secondary {
+  background-color: var(--color-surface-muted);
+  color: var(--color-text-dark);
+  border: 2px solid var(--color-border);
+  box-shadow: none;
+}
+
+/* Pastki mobil navigatsiya */
+.mobile-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-mobile-nav);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  height: var(--mobile-nav-height);
+  background-color: var(--color-surface);
+  border-top: 2px solid var(--color-border);
+  box-shadow: 0 -4px 16px rgba(31, 41, 55, 0.06);
+}
+
+.mobile-nav-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-text-gray);
+}
+
+.mobile-nav-btn i {
+  font-size: 1.1rem;
+}
+
+.mobile-nav-btn.is-active {
+  color: var(--color-blue);
+}
+
+/* Modal va Toast qatlamlari */
+.modal-root {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  background-color: rgba(15, 23, 42, 0.55);
+}
+
+.modal-root.is-open {
+  display: flex;
+}
+
+.toast-root {
+  position: fixed;
+  bottom: calc(var(--mobile-nav-height) + var(--space-4));
+  right: var(--space-4);
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  pointer-events: none;
+}
+
+.toast {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--color-text-dark);
+  color: var(--color-surface);
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  box-shadow: var(--shadow-lg);
+}
+
+.noscript-banner {
+  padding: var(--space-4);
+  text-align: center;
+  background-color: var(--color-red);
+  color: var(--color-surface);
+  font-weight: 700;
+}
+
+/* Planshet va katta ekranlar (768px+) */
+@media (min-width: 768px) {
+  .app-header {
+    padding: 0 var(--space-6);
+  }
+
+  .header-nav {
+    display: flex;
+  }
+
+  .mobile-nav {
+    display: none;
+  }
+
+  .app-main {
+    padding: var(--space-6);
+  }
+
+  .toast-root {
+    bottom: var(--space-6);
+  }
+}

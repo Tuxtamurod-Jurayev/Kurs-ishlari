@@ -1,0 +1,8 @@
+{
+  "grades": [
+    { "grade": 1, "title": "1-sinf", "focus": "Shakllar, nuqta, chiziq, sodda shakllar", "targetCount": 50 },
+    { "grade": 2, "title": "2-sinf", "focus": "Kesma, burchak, ko‘pburchaklar", "targetCount": 55 },
+    { "grade": 3, "title": "3-sinf", "focus": "O‘lchash, perimetr, yuzaga kirish", "targetCount": 65 },
+    { "grade": 4, "title": "4-sinf", "focus": "Murakkab shakllar, yuza, fazoviy tasavvur", "targetCount": 70 }
+  ]
+}

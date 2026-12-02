@@ -1,0 +1,101 @@
+/* Interactive Equation Constructor (TZ Section 9) */
+.equation-builder-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.equation-tray {
+  min-height: 76px;
+  padding: 12px 16px;
+  border-radius: var(--radius-lg);
+  background: #F5F3FF;
+  border: 3px dashed var(--color-secondary);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.equation-tray.error-tray {
+  border-color: var(--color-danger);
+  background: var(--color-danger-light);
+}
+
+.equation-placeholder {
+  color: var(--color-text-muted);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.eq-block {
+  min-width: 48px;
+  min-height: 48px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.14);
+  transition: transform 0.14s var(--ease-bounce);
+  user-select: none;
+}
+
+.eq-block:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.eq-block-num {
+  background: #FFFFFF;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+.eq-block-var {
+  background: linear-gradient(135deg, var(--color-secondary), #9670EB);
+  color: #FFFFFF;
+}
+
+.eq-block-op {
+  background: #FFFBEB;
+  color: #B45309;
+  border: 2px solid var(--color-reward);
+}
+
+.eq-block-eq {
+  background: var(--color-success);
+  color: #FFFFFF;
+}
+
+.eq-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px;
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+}
+
+.eq-step-box {
+  background: #F8FAFC;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.eq-preview-text {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--color-secondary-dark);
+  text-align: center;
+}

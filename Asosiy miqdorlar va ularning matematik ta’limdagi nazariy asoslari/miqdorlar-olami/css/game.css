@@ -1,0 +1,700 @@
+/* =========================================================
+   MIQDORLAR OLAMI - O‘yin va 2D modullar (game.css)
+   ========================================================= */
+
+/* Lesson Tabs */
+.lesson-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  min-height: 48px;
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border);
+  background: var(--surface);
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  transition: all var(--transition);
+}
+
+.tab-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+.theory-container {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 20px;
+}
+
+.theory-card {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.theory-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.unit-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.unit-table th, .unit-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-weight: 700;
+}
+.unit-table th { background: var(--surface-2); color: var(--text-muted); }
+
+.theory-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.example-pill {
+  background: var(--primary-soft);
+  border-left: 5px solid var(--primary);
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+/* Lab Container */
+.lab-container {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+/* Gameplay Topbar & Arena */
+.game-topbar {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.game-stage-info h2 { font-size: 1.25rem; margin-bottom: 4px; }
+.game-badges { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.game-progress-wrap {
+  min-width: 190px;
+  text-align: right;
+}
+.game-progress-wrap span {
+  font-weight: 800;
+  font-size: 0.95rem;
+  display: block;
+  margin-bottom: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.question-card {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  box-shadow: var(--shadow-md);
+}
+
+.question-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.q-type-pill {
+  background: var(--purple-soft);
+  color: var(--purple-dark);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.88rem;
+}
+
+.question-prompt {
+  font-size: 1.55rem;
+  margin-bottom: 18px;
+  line-height: 1.35;
+}
+
+.hint-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--amber-soft);
+  border: 2px solid #FCD34D;
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  font-weight: 700;
+  color: #78350F;
+}
+
+.hint-box i { font-size: 1.3rem; color: var(--amber-dark); margin-top: 2px; }
+
+.interactive-stage {
+  background: var(--bg);
+  border: 2px dashed #CBD5E1;
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Answer Controls */
+.answer-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.choices-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.choice-btn {
+  min-height: 58px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border);
+  background: var(--surface);
+  font-size: 1.15rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  cursor: pointer;
+  transition: all var(--transition);
+  text-align: center;
+}
+
+.choice-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  transform: translateY(-2px);
+}
+.choice-btn.selected {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #fff;
+}
+.choice-btn.correct {
+  border-color: var(--green);
+  background: var(--green-soft);
+  color: #14532D;
+}
+.choice-btn.wrong {
+  border-color: var(--red);
+  background: var(--red-soft);
+  color: #7F1D1D;
+}
+
+.numeric-answer-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.numeric-input {
+  flex: 1;
+  min-width: 160px;
+  min-height: 54px;
+  padding: 10px 16px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 1.4rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.unit-badge-box {
+  padding: 12px 18px;
+  background: var(--surface-2);
+  border-radius: var(--radius-md);
+  font-weight: 800;
+  font-size: 1.1rem;
+  min-height: 54px;
+  display: grid;
+  place-items: center;
+}
+
+/* Feedback Banner */
+.feedback-banner {
+  margin-top: 20px;
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.feedback-banner.success {
+  background: var(--green-soft);
+  border: 2px solid var(--green);
+  color: #14532D;
+}
+
+.feedback-banner.error {
+  background: var(--red-soft);
+  border: 2px solid var(--red);
+  color: #7F1D1D;
+}
+
+.feedback-icon { font-size: 2rem; }
+.feedback-body { flex: 1; min-width: 200px; }
+.feedback-body strong { display: block; font-size: 1.1rem; margin-bottom: 2px; }
+.feedback-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* Achievements & Mastery */
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border);
+  background: var(--surface-2);
+  opacity: 0.65;
+}
+
+.achievement-item.unlocked {
+  opacity: 1;
+  background: var(--amber-soft);
+  border-color: var(--amber);
+}
+
+.achievement-item i {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  color: var(--amber-dark);
+}
+
+.mastery-list, .mistakes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mastery-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.mastery-row-head {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+/* =========================================================
+   6 TA INTERAKTIV 2D MODUL STILLARI
+   ========================================================= */
+
+/* 1. MASSA: Ikki pallali tarozi */
+.scale-lab {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.scale-stage {
+  background: linear-gradient(180deg, #EEF2FF 0%, #FFFFFF 100%);
+  border-radius: var(--radius-lg);
+  padding: 20px 16px 14px;
+  border: 2px solid #DBEAFE;
+  text-align: center;
+}
+.scale-readout {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.scale-beam-wrap {
+  position: relative;
+  max-width: 460px;
+  height: 160px;
+  margin: 0 auto;
+}
+.scale-pillar {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 18px;
+  height: 110px;
+  background: #475569;
+  border-radius: 8px 8px 0 0;
+}
+.scale-base {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 16px;
+  background: #334155;
+  border-radius: 8px;
+}
+.scale-beam {
+  position: absolute;
+  top: 38px;
+  left: 50%;
+  width: 340px;
+  height: 10px;
+  margin-left: -170px;
+  background: var(--primary);
+  border-radius: 999px;
+  transform-origin: center center;
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.scale-pan {
+  position: absolute;
+  top: 10px;
+  width: 118px;
+  min-height: 76px;
+  background: #fff;
+  border: 3px solid var(--amber-dark);
+  border-radius: 12px 12px 26px 26px;
+  padding: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  box-shadow: var(--shadow-sm);
+}
+.scale-pan.left { left: -24px; }
+.scale-pan.right { right: -24px; }
+
+.weight-items-tray {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.weight-chip {
+  min-height: 48px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border);
+  background: #fff;
+  font-weight: 800;
+  cursor: grab;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all var(--transition);
+}
+.weight-chip:hover { border-color: var(--primary); background: var(--primary-soft); }
+
+/* 2. SIG‘IM: Suv laboratoriyasi */
+.capacity-lab {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.beakers-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 16px;
+  background: linear-gradient(180deg, #ECFEFF 0%, #FFFFFF 100%);
+  border-radius: var(--radius-lg);
+  border: 2px solid #A5F3FC;
+}
+.beaker-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.beaker-vessel {
+  position: relative;
+  width: 96px;
+  height: 140px;
+  border: 4px solid #0284C7;
+  border-top: none;
+  border-radius: 0 0 18px 18px;
+  background: rgba(255, 255, 255, 0.85);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.beaker-water {
+  width: 100%;
+  background: linear-gradient(180deg, #38BDF8 0%, #0284C7 100%);
+  transition: height 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  position: relative;
+}
+.beaker-label {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.92rem;
+}
+
+/* 3. UZUNLIK: Sehrli chizg‘ich */
+.length-lab {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.ruler-stage {
+  position: relative;
+  background: #FFFFFF;
+  border: 2px solid #BBF7D0;
+  border-radius: var(--radius-lg);
+  padding: 24px 16px;
+  overflow-x: auto;
+}
+.measured-object-bar {
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--green), #10B981);
+  color: #fff;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  transition: width 0.3s ease;
+}
+.ruler-graphic {
+  position: relative;
+  height: 54px;
+  background: #FEF3C7;
+  border: 2px solid #D97706;
+  border-radius: 8px;
+  display: flex;
+  align-items: flex-start;
+  user-select: none;
+  touch-action: none;
+  cursor: ew-resize;
+}
+.ruler-tick {
+  flex: 1;
+  border-left: 2px solid #92400E;
+  height: 22px;
+  position: relative;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #78350F;
+  padding-top: 26px;
+  text-align: left;
+  padding-left: 3px;
+}
+
+/* 4. MASOFA: Sayohatchi xaritasi */
+.distance-map {
+  background: linear-gradient(135deg, #FEFCE8 0%, #DCFCE7 100%);
+  border: 2px solid #BBF7D0;
+  border-radius: var(--radius-lg);
+  padding: 18px;
+}
+.map-nodes-svg {
+  width: 100%;
+  max-width: 560px;
+  height: 230px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* 5. VAQT: Interaktiv soat */
+.clock-lab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+.analog-clock {
+  position: relative;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 8px solid var(--purple);
+  box-shadow: var(--shadow-md);
+}
+.clock-center-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  background: var(--purple-dark);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
+.clock-hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  border-radius: 999px;
+  transition: transform 0.25s ease;
+}
+.hour-hand {
+  width: 7px;
+  height: 54px;
+  margin-left: -3.5px;
+  background: var(--text);
+  z-index: 3;
+}
+.minute-hand {
+  width: 5px;
+  height: 76px;
+  margin-left: -2.5px;
+  background: var(--primary);
+  z-index: 4;
+}
+.clock-num {
+  position: absolute;
+  font-weight: 800;
+  font-size: 0.95rem;
+  transform: translate(-50%, -50%);
+}
+.digital-clock-box {
+  background: #1E293B;
+  color: #38BDF8;
+  font-family: var(--font-head);
+  font-size: 2.3rem;
+  font-variant-numeric: tabular-nums;
+  padding: 14px 26px;
+  border-radius: var(--radius-md);
+  border: 4px solid #334155;
+  text-align: center;
+}
+
+/* 6. YUZA: Katakli geometrik bog‘ */
+.area-grid-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.area-grid {
+  display: grid;
+  gap: 4px;
+  background: #E2E8F0;
+  padding: 8px;
+  border-radius: var(--radius-md);
+}
+.area-cell {
+  width: 36px;
+  height: 36px;
+  background: #FFFFFF;
+  border-radius: 6px;
+  border: 1px solid #CBD5E1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+.area-cell:hover { transform: scale(1.06); }
+.area-cell.filled {
+  background: var(--pink);
+  border-color: #BE185D;
+}
+
+/* Stage Complete Celebration */
+.celebration-card {
+  text-align: center;
+}
+.chest-icon {
+  width: 78px;
+  height: 78px;
+  margin: 0 auto 12px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--amber), var(--amber-dark));
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 2.3rem;
+  box-shadow: 0 10px 24px rgba(217, 119, 6, 0.35);
+}
+.complete-stars {
+  font-size: 2.2rem;
+  margin: 14px 0;
+  color: #CBD5E1;
+}
+.complete-stars .earned { color: var(--amber); }
+.complete-stats {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+  font-weight: 800;
+}
+.earned-badge {
+  background: var(--amber-soft);
+  border: 2px solid var(--amber);
+  color: #92400E;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kasr tushunchasi bilan tanishtirish metodikasi — Interaktiv Kurs Ishi</title>
+  <meta name="description" content="Boshlang'ich sinf o'quvchilariga kasr tushunchasini o'rgatish metodikasi, nazariy asoslar, amaliy mashqlar va interaktiv vizual laboratoriya." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- O'qish jarayoni indikatori -->
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Yuqori navigatsiya paneli -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Bosh sahifaga qaytish">
+        <span class="brand-fraction" aria-hidden="true">
+          <span class="frac-num">1</span>
+          <span class="frac-bar"></span>
+          <span class="frac-den">2</span>
+        </span>
+        <span class="brand-text">
+          <strong>Kasr Metodikasi</strong>
+          <small>Kurs ishi loyihasi</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Asosiy bo'limlar">
+        <a href="#kirish" class="nav-link" data-section="kirish">I. Kirish</a>
+        <a href="#matematik-orni" class="nav-link" data-section="matematik-orni">II.a Matematik o‘rni</a>
+        <a href="#orgatish-metodikasi" class="nav-link" data-section="orgatish-metodikasi">II.b Metodika</a>
+        <a href="#amaliy-mashqlar" class="nav-link" data-section="amaliy-mashqlar">II.c Amaliy mashqlar</a>
+        <a href="#laboratoriya" class="nav-link nav-cta" data-section="laboratoriya">Interaktiv Lab</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="printBtn" type="button" title="Chop etish / PDF" aria-label="Sahifani chop etish">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" title="Mavzuni almashtirish" aria-label="Tungi va kunduzgi rejimni almashtirish">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero bo'limi -->
+    <section class="hero">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <span class="floating-sym sym-1">½</span>
+        <span class="floating-sym sym-2">¾</span>
+        <span class="floating-sym sym-3">⅔</span>
+        <span class="floating-sym sym-4">⅕</span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="badge">
+            <span class="badge-dot"></span>
+            Boshlang‘ich ta’lim va matematika o‘qitish metodikasi • Kurs ishi
+          </span>
+          <h1>Kasr tushunchasi bilan tanishtirish metodikasi</h1>
+          <p class="hero-lead">
+            Boshlang‘ich sinf o‘quvchilarida butunning ulushlari va oddiy kasrlar haqida aniq, ko‘rgazmali hamda mustahkam matematik tasavvurlarni shakllantirishning ilmiy-metodik asoslari va interaktiv amaliyoti.
+          </p>
+          <div class="hero-actions">
+            <a href="#kirish" class="btn btn-primary">
+              Mavzuni o‘rganish
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#laboratoriya" class="btn btn-secondary">
+              Interaktiv laboratoriya
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <strong>4 ta</strong>
+              <span>Asosiy bosqich</span>
+            </div>
+            <div class="meta-item">
+              <strong>3 xil</strong>
+              <span>Vizual model</span>
+            </div>
+            <div class="meta-item">
+              <strong>6 ta</strong>
+              <span>Interaktiv test</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero interaktiv vidjeti -->
+        <div class="hero-widget reveal" data-delay="150">
+          <div class="widget-card">
+            <div class="widget-header">
+              <span class="widget-title">Jonli kasr namunasi</span>
+              <span class="widget-pill" id="heroFracLabel">To‘rtdan uch</span>
+            </div>
+            <div class="hero-svg-wrap">
+              <svg id="heroPieSvg" viewBox="0 0 200 200" class="pie-svg" aria-label="Kasrning doiraviy modeli"></svg>
+              <div class="hero-frac-display">
+                <div class="math-frac large">
+                  <span class="num" id="heroNum">3</span>
+                  <span class="bar"></span>
+                  <span class="den" id="heroDen">4</span>
+                </div>
+                <span class="percent-badge" id="heroPercent">75%</span>
+              </div>
+            </div>
+            <div class="hero-quick-presets" role="group" aria-label="Tezkor kasr namunalari">
+              <button type="button" class="preset-btn" data-num="1" data-den="2">1/2</button>
+              <button type="button" class="preset-btn" data-num="1" data-den="3">1/3</button>
+              <button type="button" class="preset-btn active" data-num="3" data-den="4">3/4</button>
+              <button type="button" class="preset-btn" data-num="2" data-den="5">2/5</button>
+              <button type="button" class="preset-btn" data-num="5" data-den="8">5/8</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reja (Mundarija) kartochkalari -->
+      <div class="container reja-strip reveal" data-delay="250">
+        <div class="reja-label">Kurs ishi rejasi:</div>
+        <div class="reja-cards">
+          <a href="#kirish" class="reja-card">
+            <span class="reja-num">I</span>
+            <div>
+              <strong>Kirish</strong>
+              <small>Dolzarblik, maqsad va vazifalar</small>
+            </div>
+          </a>
+          <a href="#matematik-orni" class="reja-card">
+            <span class="reja-num">II.a</span>
+            <div>
+              <strong>Kasr va uning o‘rni</strong>
+              <small>Tarix, ta’rif va turlari</small>
+            </div>
+          </a>
+          <a href="#orgatish-metodikasi" class="reja-card">
+            <span class="reja-num">II.b</span>
+            <div>
+              <strong>O‘rgatish metodikasi</strong>
+              <small>Bosqichlar va tipik xatolar</small>
+            </div>
+          </a>
+          <a href="#amaliy-mashqlar" class="reja-card">
+            <span class="reja-num">II.c</span>
+            <div>
+              <strong>Amaliy mashqlar</strong>
+              <small>Pedagogik yondashuv va lab</small>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. KIRISH -->
+    <section id="kirish" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">I bo‘lim</span>
+          <h2>Kirish</h2>
+          <p class="section-subtitle">
+            Boshlang‘ich matematika ta’limida kasr tushunchasini shakllantirishning nazariy va amaliy ahamiyati.
+          </p>
+        </div>
+
+        <div class="intro-grid">
+          <article class="card reveal">
+            <div class="card-icon blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+            </div>
+            <h3>Mavzuning dolzarbligi</h3>
+            <p>
+              Matematika boshlang‘ich ta’limining eng muhim va shu bilan birga murakkab bo‘limlaridan biri — <strong>ulush va kasr tushunchasi</strong>dir. O‘quvchilar shu paytgacha faqat butun (natural) sonlar bilan ishlagan bo‘lsalar, kasrlar orqali birinchi marta butunning qismlari, teng bo‘lish va nisbat tushunchalari bilan to‘qnash keladilar.
+            </p>
+            <p>
+              Zamonaviy ta’lim standartlari o‘quvchilardan nafaqat mexanik hisoblashni, balki real hayotiy vaziyatlarda (o‘lchash, taqsimlash, vaqt va pul birliklari) kasrlarni anglab qo‘llashni talab etadi.
+            </p>
+          </article>
+
+          <article class="card reveal" data-delay="100">
+            <div class="card-icon amber">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <h3>Kurs ishining maqsadi</h3>
+            <p>
+              Boshlang‘ich sinf o‘quvchilariga kasr tushunchasini o‘rgatishning samarali pedagogik-metodik tizimini yoritish, ko‘rgazmali va interaktiv vositalar yordamida mavzuni o‘zlashtirish darajasini oshirish yo‘llarini asoslashdan iborat.
+            </p>
+            <ul class="clean-list">
+              <li>Kasr tushunchasining matematik mohiyatini ochib berish;</li>
+              <li>1–4-sinflarda ulushdan kasrga o‘tish ketma-ketligini tahlil qilish;</li>
+              <li>O‘quvchilarda uchraydigan tipik xatolarni aniqlash;</li>
+              <li>Interaktiv va o‘yinli amaliy mashqlar tizimini ishlab chiqish.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal" data-delay="200">
+            <div class="card-icon rose">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            </div>
+            <h3>Obyekti, predmeti va metodlari</h3>
+            <p>
+              <strong>Tadqiqot obyekti:</strong> Boshlang‘ich sinflarda matematika o‘qitish jarayoni.
+            </p>
+            <p>
+              <strong>Tadqiqot predmeti:</strong> O‘quvchilarni ulush va oddiy kasr tushunchalari bilan tanishtirish metodikasi, didaktik o‘yinlar va vizual modellar.
+            </p>
+            <p>
+              <strong>Metodlar:</strong> Ilmiy-metodik adabiyotlarni tahlil qilish, qiyoslash, modellashtirish va interaktiv tajriba-sinov.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- II.a KASR TUSHUNCHASI VA UNING MATEMATIKADAGI O'RNI -->
+    <section id="matematik-orni" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">II bo‘lim • a-band</span>
+          <h2>Kasr tushunchasi va uning matematikadagi o‘rni</h2>
+          <p class="section-subtitle">
+            Kasr sonlarning paydo bo‘lish tarixi, qat’iy matematik ta’rifi va sonlar tizimidagi fundamental roli.
+          </p>
+        </div>
+
+        <div class="two-col-layout">
+          <div class="col-main reveal">
+            <div class="card">
+              <h3>1. Tarixiy ildizlar va zarurat</h3>
+              <p>
+                Kasrlar insoniyatning amaliy ehtiyojlari — yer maydonlarini o‘lchash, hosilni taqsimlash, savdo-sotiq va vaqtni hisoblash natijasida yuzaga kelgan. Natural sonlar faqat sanash uchun yetarli bo‘lgan, ammo biror miqdorni teng qismlarga bo‘lganda butun son chiqmay qolishi yangi sonlar sinfini yaratishni taqozo etdi.
+              </p>
+              <div class="timeline-mini">
+                <div class="tl-item">
+                  <span class="tl-year">Qadimgi Misr</span>
+                  <p>Asosan birlik kasrlardan (suratida 1 bo‘lgan: ½, ⅓, ¼) foydalanilgan. Axmes papirusida kasrlar bilan amallar keltirilgan.</p>
+                </div>
+                <div class="tl-item">
+                  <span class="tl-year">Qadimgi Bobil</span>
+                  <p>60 lik sanoq sistemasiga asoslangan kasrlar qo‘llanilgan (hozirgi soat va minut bo‘linishi shundan meros).</p>
+                </div>
+                <div class="tl-item">
+                  <span class="tl-year">Sharq uyg‘onish davri</span>
+                  <p>Muhammad al-Xorazmiy va G‘iyosiddin Jamshid Koshiy o‘nli kasrlar va kasr chizig‘i nazariyasini rivojlantirib, jahon matematikasiga ulkan hissa qo‘shganlar.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card mt-24">
+              <h3>2. Kasrning matematik tuzilishi</h3>
+              <p>
+                Matematikada <strong>oddiy kasr</strong> — bu <span class="inline-math">a/b</span> ko‘rinishidagi son bo‘lib, bunda <span class="inline-math">a</span> (surat) va <span class="inline-math">b</span> (maxraj) natural sonlardir (<span class="inline-math">b ≠ 0</span>).
+              </p>
+              <div class="anatomy-box">
+                <div class="anatomy-fraction">
+                  <div class="anat-part num-part">
+                    <span class="anat-val">3</span>
+                    <span class="anat-arrow">← <strong>Surat (Numerator):</strong> Nechta teng bo‘lak olinganini bildiradi</span>
+                  </div>
+                  <div class="anat-bar">
+                    <span class="bar-line"></span>
+                    <span class="anat-arrow">← <strong>Kasr chizig‘i:</strong> Bo‘lish amalini (<span class="inline-math">:</span>) anglatadi</span>
+                  </div>
+                  <div class="anat-part den-part">
+                    <span class="anat-val">5</span>
+                    <span class="anat-arrow">← <strong>Maxraj (Denominator):</strong> Butun nechta teng bo‘lakka bo‘linganini bildiradi</span>
+                  </div>
+                </div>
+              </div>
+              <div class="callout info">
+                <strong>Matematikadagi o‘rni:</strong> Kasrlar natural sonlar to‘plamini (<span class="inline-math">ℕ</span>) kengaytirib, <strong>ratsional sonlar to‘plamini (<span class="inline-math">ℚ</span>)</strong> hosil qiladi. Bu esa bo‘lish amalining har doim (noldan tashqari) bajarilishini ta’minlaydi va algebra, geometriya, fizika hamda ehtimollar nazariyasining poydevori bo‘lib xizmat qiladi.
+              </div>
+            </div>
+          </div>
+
+          <!-- O'ng ustun: Kasr turlari interaktiv tablari -->
+          <aside class="col-side reveal" data-delay="150">
+            <div class="card sticky-card">
+              <h3>Kasrlarning asosiy turlari</h3>
+              <p class="muted-sm">Har bir turni tanlab, ta’rifi va misolini ko‘ring:</p>
+
+              <div class="tabs-vertical" role="tablist" aria-label="Kasr turlari">
+                <button class="tab-btn active" role="tab" aria-selected="true" data-tab="t-togri">
+                  <span>To‘g‘ri kasr</span>
+                  <code>a &lt; b</code>
+                </button>
+                <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-notogri">
+                  <span>Noto‘g‘ri kasr</span>
+                  <code>a ≥ b</code>
+                </button>
+                <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-aralash">
+                  <span>Aralash son</span>
+                  <code>c a/b</code>
+                </button>
+                <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-onli">
+                  <span>O‘nli kasr</span>
+                  <code>0.75</code>
+                </button>
+              </div>
+
+              <div class="tab-panels">
+                <div class="tab-panel active" id="t-togri">
+                  <div class="panel-frac">2 / 5</div>
+                  <h4>To‘g‘ri kasr</h4>
+                  <p>Surati maxrajidan kichik bo‘lgan kasr. Bunday kasr har doim <strong>1 dan kichik</strong> bo‘ladi.</p>
+                  <div class="mini-bar-viz">
+                    <div class="seg filled"></div><div class="seg filled"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div>
+                  </div>
+                </div>
+                <div class="tab-panel" id="t-notogri">
+                  <div class="panel-frac">7 / 4</div>
+                  <h4>Noto‘g‘ri kasr</h4>
+                  <p>Surati maxrajidan katta yoki unga teng bo‘lgan kasr. Qiymati <strong>1 ga teng yoki 1 dan katta</strong>.</p>
+                  <div class="mini-bar-viz">
+                    <div class="seg filled"></div><div class="seg filled"></div><div class="seg filled"></div><div class="seg filled"></div>
+                    <span class="plus-gap">+</span>
+                    <div class="seg filled"></div><div class="seg filled"></div><div class="seg filled"></div><div class="seg"></div>
+                  </div>
+                </div>
+                <div class="tab-panel" id="t-aralash">
+                  <div class="panel-frac">1 ¾</div>
+                  <h4>Aralash son</h4>
+                  <p>Butun qism va to‘g‘ri kasr qismdan iborat son. Masalan, 1 butun va to‘rtdan uch.</p>
+                  <div class="mini-bar-viz">
+                    <div class="seg filled full">1 butun</div>
+                    <span class="plus-gap">+</span>
+                    <div class="seg filled"></div><div class="seg filled"></div><div class="seg filled"></div><div class="seg"></div>
+                  </div>
+                </div>
+                <div class="tab-panel" id="t-onli">
+                  <div class="panel-frac">0,75 = ¾</div>
+                  <h4>O‘nli kasr</h4>
+                  <p>Maxraji 10, 100, 1000 kabi 10 ning darajalari bo‘lgan kasrlarning vergul bilan yozilishi.</p>
+                  <div class="mini-bar-viz">
+                    <div class="progress-demo"><span style="width:75%">75 / 100</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- II.b BOSHLANG'ICH SINF O'QUVCHILARIGA KASR TUSHUNCHASINI O'RGATISH METODIKASI -->
+    <section id="orgatish-metodikasi" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">II bo‘lim • b-band</span>
+          <h2>Boshlang‘ich sinf o‘quvchilariga kasr tushunchasini o‘rgatish metodikasi</h2>
+          <p class="section-subtitle">
+            Oddiydan murakkabga tamoyili asosida “ulush” tushunchasidan “kasr” tushunchasiga bosqichma-bosqich o‘tish texnologiyasi.
+          </p>
+        </div>
+
+        <!-- Interaktiv 4 bosqichli metodik yo'l xaritasi -->
+        <div class="stepper-wrapper reveal">
+          <div class="stepper-nav" role="tablist" aria-label="O'rgatish bosqichlari">
+            <button class="step-pill active" role="tab" aria-selected="true" data-step="0">
+              <span class="step-idx">1</span>
+              <span>Hayotiy tasavvur (1–2-sinf)</span>
+            </button>
+            <button class="step-pill" role="tab" aria-selected="false" data-step="1">
+              <span class="step-idx">2</span>
+              <span>Ulush tushunchasi (3-sinf)</span>
+            </button>
+            <button class="step-pill" role="tab" aria-selected="false" data-step="2">
+              <span class="step-idx">3</span>
+              <span>Umumiy kasr (4-sinf)</span>
+            </button>
+            <button class="step-pill" role="tab" aria-selected="false" data-step="3">
+              <span class="step-idx">4</span>
+              <span>Taqqoslash va amallar</span>
+            </button>
+          </div>
+
+          <div class="stepper-content card" id="stepperContent">
+            <!-- JS orqali ham dinamik boshqariladi, boshlang'ich holat HTMLda -->
+          </div>
+        </div>
+
+        <!-- Tipik xatolar va metodik yechimlar -->
+        <div class="misconceptions-block mt-40 reveal">
+          <h3 class="block-title">O‘quvchilar yo‘l qo‘yadigan tipik xatolar va metodik yechimlar</h3>
+          <div class="cards-3">
+            <div class="card error-card">
+              <div class="err-badge">1-xato: Tengsiz bo‘laklar</div>
+              <p class="err-desc">
+                O‘quvchi shaklni ixtiyoriy (teng bo‘lmagan) 3 qismga bo‘lib, bittasini <strong>1/3</strong> deb hisoblaydi.
+              </p>
+              <div class="err-fix">
+                <strong>Metodik yechim:</strong> Qog‘ozni buklash va ustma-ust qo‘yib tekshirish mashqlari orqali <em>“faqat teng bo‘laklargina ulush bo‘ladi”</em> qoidasini mustahkamlash.
+              </div>
+            </div>
+
+            <div class="card error-card">
+              <div class="err-badge">2-xato: Maxrajni katta sanash</div>
+              <p class="err-desc">
+                <span class="inline-math">4 &gt; 2</span> bo‘lgani uchun <span class="inline-math">1/4 &gt; 1/2</span> deb o‘ylash (natural sonlar xossasini kasrga ko‘chirish).
+              </p>
+              <div class="err-fix">
+                <strong>Metodik yechim:</strong> Bir xil pitsa yoki lentani 2 va 4 kishiga bo‘lish misolida: <em>“bo‘luvchi qancha ko‘p bo‘lsa, har bir bo‘lak shuncha kichrayadi”</em> xulosasini chiqarish.
+              </div>
+            </div>
+
+            <div class="card error-card">
+              <div class="err-badge">3-xato: Surat va maxrajni qo‘shish</div>
+              <p class="err-desc">
+                <span class="inline-math">1/3 + 1/3 = 2/6</span> deb yozib qo‘yish (ham suratni, ham maxrajni qo‘shib yuborish).
+              </p>
+              <div class="err-fix">
+                <strong>Metodik yechim:</strong> Maxrajni “o‘lchov birligi” (masalan, <em>“1 ta olma + 1 ta olma = 2 ta olma”</em>) kabi tushuntirish: <em>“uchdan bir + uchdan bir = uchdan ikki”</em>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- II.c KASRNI O'RGATISHDA AMALIY MASHQLAR VA PEDAGOGIK YONDASHUVLAR -->
+    <section id="amaliy-mashqlar" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">II bo‘lim • c-band</span>
+          <h2>Kasrlarni o‘rgatishda amaliy mashqlar va pedagogik yondashuvlar</h2>
+          <p class="section-subtitle">
+            Zamonaviy didaktik tamoyillar, interfaol metodlar va darsda qo‘llaniladigan amaliy topshiriqlar tizimi.
+          </p>
+        </div>
+
+        <div class="approaches-grid">
+          <div class="card approach-card reveal">
+            <span class="app-num">01</span>
+            <h3>Ko‘rgazmalilik va C-P-A yondashuvi</h3>
+            <p>
+              Singapur va zamonaviy metodikada keng qo‘llaniladigan <strong>Konkret → Tasviriy → Abstrakt (CPA)</strong> modeli: avval haqiqiy predmet (meva, qog‘oz), keyin rasm/diagramma, so‘ngra <span class="inline-math">a/b</span> raqamli yozuvga o‘tiladi.
+            </p>
+          </div>
+          <div class="card approach-card reveal" data-delay="80">
+            <span class="app-num">02</span>
+            <h3>O‘yin texnologiyalari (Gamifikatsiya)</h3>
+            <p>
+              “Pitsa oshpazi”, “Kasr dominosi”, “Teng juftini top” kabi didaktik o‘yinlar bolalarda matematik xavotirni kamaytiradi va mavzuga qiziqishni keskin oshiradi.
+            </p>
+          </div>
+          <div class="card approach-card reveal" data-delay="160">
+            <span class="app-num">03</span>
+            <h3>Muammoli ta’lim metodi</h3>
+            <p>
+              “3 ta olmani 4 ta do‘stga qanday teng taqsimlash mumkin?” kabi muammoli vaziyatlar o‘quvchini mustaqil fikrlashga va kasrning zarurligini o‘zi kashf etishga undaydi.
+            </p>
+          </div>
+          <div class="card approach-card reveal" data-delay="240">
+            <span class="app-num">04</span>
+            <h3>Differensial va raqamli yondashuv</h3>
+            <p>
+              Har bir o‘quvchining o‘zlashtirish sur’atiga mos turli darajadagi mashqlar hamda interaktiv raqamli simulyatorlardan foydalanish.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERAKTIV KASR LABORATORIYASI -->
+    <section id="laboratoriya" class="section lab-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Amaliyot • Interaktiv</span>
+          <h2>Interaktiv Kasr Laboratoriyasi</h2>
+          <p class="section-subtitle">
+            Dars jarayonida ko‘rgazmali qurol sifatida foydalanish mumkin bo‘lgan 3 ta jonli modul: konstruktor, taqqoslash va bilimni sinash testi.
+          </p>
+        </div>
+
+        <!-- Lab ichidagi tablar -->
+        <div class="lab-shell card reveal">
+          <div class="lab-tabs" role="tablist" aria-label="Laboratoriya modullari">
+            <button class="lab-tab active" role="tab" aria-selected="true" data-lab="builder">
+              1. Vizual Kasr Konstruktori
+            </button>
+            <button class="lab-tab" role="tab" aria-selected="false" data-lab="compare">
+              2. Kasrlarni Taqqoslash
+            </button>
+            <button class="lab-tab" role="tab" aria-selected="false" data-lab="quiz">
+              3. Amaliy Mini-Test
+            </button>
+          </div>
+
+          <!-- 1-LAB: VIZUAL KASR KONSTRUKTORI -->
+          <div class="lab-panel active" id="lab-builder">
+            <div class="builder-grid">
+              <div class="builder-controls">
+                <div class="control-group">
+                  <div class="control-head">
+                    <label for="numSlider">Surat (olingan bo‘laklar):</label>
+                    <span class="val-badge blue" id="numVal">3</span>
+                  </div>
+                  <input type="range" id="numSlider" min="0" max="12" value="3" />
+                  <div class="stepper-btns">
+                    <button type="button" class="mini-btn" id="numDec">−</button>
+                    <button type="button" class="mini-btn" id="numInc">+</button>
+                  </div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-head">
+                    <label for="denSlider">Maxraj (jami teng bo‘laklar):</label>
+                    <span class="val-badge amber" id="denVal">4</span>
+                  </div>
+                  <input type="range" id="denSlider" min="1" max="12" value="4" />
+                  <div class="stepper-btns">
+                    <button type="button" class="mini-btn" id="denDec">−</button>
+                    <button type="button" class="mini-btn" id="denInc">+</button>
+                  </div>
+                </div>
+
+                <div class="control-group">
+                  <label>Ko‘rgazmali model turi:</label>
+                  <div class="model-switch" role="group" aria-label="Model turi">
+                    <button type="button" class="model-btn active" data-model="circle">Doira (Pitsa)</button>
+                    <button type="button" class="model-btn" data-model="bar">Lenta (Shokolad)</button>
+                    <button type="button" class="model-btn" data-model="line">Sonlar o‘qi</button>
+                  </div>
+                </div>
+
+                <div class="readout-box">
+                  <div class="readout-row">
+                    <span>O‘qilishi:</span>
+                    <strong id="labReading">To‘rtdan uch</strong>
+                  </div>
+                  <div class="readout-row">
+                    <span>Turi:</span>
+                    <strong id="labType">To‘g‘ri kasr</strong>
+                  </div>
+                  <div class="readout-row">
+                    <span>O‘nli va foiz:</span>
+                    <strong id="labDecimal">0.75 (75%)</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="builder-stage">
+                <div class="stage-fraction-badge">
+                  <div class="math-frac">
+                    <span class="num" id="stageNum">3</span>
+                    <span class="bar"></span>
+                    <span class="den" id="stageDen">4</span>
+                  </div>
+                </div>
+                <div id="stageVisual" class="stage-visual" aria-live="polite">
+                  <!-- SVG / HTML vizualizatsiya JS orqali chiziladi -->
+                </div>
+                <p class="stage-hint" id="stageHint">
+                  Butun shakl 4 ta teng bo‘lakka bo‘lingan va shundan 3 tasi bo‘yalgan.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2-LAB: KASRLARNI TAQQOSLASH -->
+          <div class="lab-panel" id="lab-compare">
+            <div class="compare-grid">
+              <div class="comp-side">
+                <h4>1-kasr</h4>
+                <div class="comp-inputs">
+                  <label>Surat: <input type="number" id="c1Num" min="1" max="12" value="1" /></label>
+                  <label>Maxraj: <input type="number" id="c1Den" min="1" max="12" value="2" /></label>
+                </div>
+                <div class="comp-bar" id="compBar1"></div>
+                <div class="comp-val" id="compVal1">1/2 = 0.50</div>
+              </div>
+
+              <div class="comp-operator-box">
+                <div class="comp-symbol" id="compSymbol">&gt;</div>
+                <span class="comp-word" id="compWord">katta</span>
+              </div>
+
+              <div class="comp-side">
+                <h4>2-kasr</h4>
+                <div class="comp-inputs">
+                  <label>Surat: <input type="number" id="c2Num" min="1" max="12" value="1" /></label>
+                  <label>Maxraj: <input type="number" id="c2Den" min="1" max="12" value="4" /></label>
+                </div>
+                <div class="comp-bar" id="compBar2"></div>
+                <div class="comp-val" id="compVal2">1/4 = 0.25</div>
+              </div>
+            </div>
+            <div class="callout info mt-24" id="compExplanation">
+              <strong>Metodik izoh:</strong> Bir xil butunning 2 dan 1 qismi (50%) 4 dan 1 qismidan (25%) katta. Maxraj qancha kichik bo‘lsa, ulush shuncha katta bo‘ladi!
+            </div>
+          </div>
+
+          <!-- 3-LAB: AMALIY MINI-TEST -->
+          <div class="lab-panel" id="lab-quiz">
+            <div class="quiz-container" id="quizContainer">
+              <div class="quiz-header">
+                <span class="quiz-progress-text" id="quizProgressText">Savol 1 / 6</span>
+                <span class="quiz-score-pill" id="quizScorePill">Ball: 0</span>
+              </div>
+              <div class="quiz-progress-bar">
+                <div class="quiz-progress-fill" id="quizProgressFill" style="width: 16.6%"></div>
+              </div>
+              <h3 class="quiz-question" id="quizQuestion">Savol yuklanmoqda...</h3>
+              <div class="quiz-options" id="quizOptions"></div>
+              <div class="quiz-feedback" id="quizFeedback" hidden></div>
+              <div class="quiz-actions">
+                <button type="button" class="btn btn-primary" id="quizNextBtn" hidden>Keyingi savol →</button>
+                <button type="button" class="btn btn-secondary" id="quizRestartBtn" hidden>Qaytadan boshlash</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- XULOSA VA ADABIYOTLAR -->
+    <section id="xulosa" class="section">
+      <div class="container">
+        <div class="conclusion-grid reveal">
+          <div class="card">
+            <span class="section-tag">Yakun</span>
+            <h2>Xulosa</h2>
+            <p>
+              Boshlang‘ich sinf o‘quvchilariga kasr tushunchasini o‘rgatishda eng muhim omil — mavzuni quruq qoidalar bilan emas, balki hayotiy misollar, ko‘rgazmali modellar va amaliy faoliyat orqali tushuntirishdir.
+            </p>
+            <p>
+              “Ulush” tushunchasini puxta o‘zlashtirgan o‘quvchi kasrning surati va maxraji ma’nosini oson anglaydi, tipik xatolarga yo‘l qo‘ymaydi va yuqori sinflarda ratsional sonlar ustida amallarni muvaffaqiyatli bajaradi.
+            </p>
+          </div>
+          <div class="card">
+            <span class="section-tag">Manbalar</span>
+            <h2>Foydalanilgan adabiyotlar</h2>
+            <ul class="clean-list">
+              <li>Bikboyeva N.U., Yangiboyeva E.Ya. <em>Boshlang‘ich sinflarda matematika o‘qitish metodikasi.</em> — Toshkent: O‘qituvchi.</li>
+              <li>Jumaboyev M., Abdullayeva B.S. <em>Matematika o‘qitish metodikasi (boshlang‘ich ta’lim).</em> — Toshkent.</li>
+              <li>O‘zbekiston Respublikasi Xalq ta’limi vazirligi. <em>Umumiy o‘rta ta’limning 1–4-sinf matematika darsliklari.</em></li>
+              <li>Van de Walle J.A. <em>Elementary and Middle School Mathematics: Teaching Developmentally.</em> — Pearson.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Kasr tushunchasi bilan tanishtirish metodikasi</strong>
+        <p>Kurs ishi • HTML5, CSS3, JavaScript (Netlify uchun tayyor)</p>
+      </div>
+      <a href="#top" class="btn btn-secondary btn-sm" id="backToTop">↑ Yuqoriga</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

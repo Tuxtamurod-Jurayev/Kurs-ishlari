@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Geometrik olam — Dizayn o‘zgaruvchilari (CSS Custom Properties)
+   TZ 7.2 (Ranglar palitrasi) va 7.3 (Shriftlar) asosida
+   ========================================================================== */
+
+:root {
+  /* Asosiy ranglar palitrasi */
+  --color-blue: #4361EE;
+  --color-blue-dark: #3449C7;
+  --color-blue-soft: #E8EEFF;
+
+  --color-purple: #7950D8;
+  --color-purple-dark: #5F38BA;
+  --color-purple-soft: #F1EBFF;
+
+  --color-green: #22C55E;
+  --color-green-dark: #16A34A;
+  --color-green-soft: #E7FAEE;
+
+  --color-yellow: #FFC857;
+  --color-yellow-dark: #E0A830;
+  --color-yellow-soft: #FFF7DF;
+
+  --color-orange: #F59E0B;
+  --color-orange-dark: #D97706;
+  --color-orange-soft: #FEF3C7;
+
+  --color-red: #EF476F;
+  --color-red-dark: #D62F57;
+  --color-red-soft: #FFEAF0;
+
+  /* Fon va matn ranglari */
+  --color-bg-light: #F3F6FF;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F8FAFC;
+  --color-border: #E2E8F0;
+  --color-text-dark: #1F2937;
+  --color-text-gray: #64748B;
+
+  /* 9 ta hudud uchun alohida aksent ranglar */
+  --zone-1-color: #4361EE;
+  --zone-2-color: #7950D8;
+  --zone-3-color: #F59E0B;
+  --zone-4-color: #22C55E;
+  --zone-5-color: #0EA5E9;
+  --zone-6-color: #EC4899;
+  --zone-7-color: #10B981;
+  --zone-8-color: #8B5CF6;
+  --zone-9-color: #EF476F;
+
+  /* Shriftlar */
+  --font-display: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-ui: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Shrift o‘lchamlari */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+
+  /* Oraliqlar (Spacing) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Yumaloqlik (Border Radius) */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-pill: 9999px;
+
+  /* Soyalar */
+  --shadow-sm: 0 2px 8px rgba(31, 41, 55, 0.06);
+  --shadow-md: 0 8px 24px rgba(67, 97, 238, 0.10);
+  --shadow-lg: 0 16px 36px rgba(31, 41, 55, 0.14);
+  --shadow-btn: 0 4px 0 rgba(0, 0, 0, 0.15);
+
+  /* O‘lchamlar */
+  --header-height: 4.25rem;
+  --mobile-nav-height: 4.25rem;
+  --container-max: 1200px;
+  --touch-target: 44px;
+
+  /* Qatlamlar (Z-index) */
+  --z-base: 1;
+  --z-header: 100;
+  --z-mobile-nav: 110;
+  --z-modal: 200;
+  --z-toast: 300;
+
+  /* O‘tish tezliklari */
+  --transition-fast: 150ms ease;
+  --transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 400ms cubic-bezier(0.22, 1, 0.36, 1);
+}

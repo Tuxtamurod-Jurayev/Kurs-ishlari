@@ -1,0 +1,101 @@
+{
+  "regions": [
+    {
+      "id": 1,
+      "title": "Minglik qishlog‘i",
+      "subtitle": "100 dan 1 000 gacha sonlar",
+      "description": "Uch xonali sonlarni o‘qish, yozish va yuzlik, o‘nlik, birliklarga ajratish.",
+      "icon": "fa-solid fa-house-chimney",
+      "levels": [1, 2]
+    },
+    {
+      "id": 2,
+      "title": "Katta sonlar shahri",
+      "subtitle": "Ming, o‘n ming, yuz ming va millionlar",
+      "description": "4–9 xonali sonlarning xona birliklari, nol qatnashgan sonlar va taqqoslash.",
+      "icon": "fa-solid fa-city",
+      "levels": [3, 4]
+    },
+    {
+      "id": 3,
+      "title": "Amallar ko‘prigi",
+      "subtitle": "Qo‘shish, ayirish, ko‘paytirish, bo‘lish",
+      "description": "Ustun shaklida qo‘shish va ayirish, ko‘paytirish hamda qoldiqli/qoldiqsiz bo‘lish.",
+      "icon": "fa-solid fa-bridge",
+      "levels": [5]
+    },
+    {
+      "id": 4,
+      "title": "Bilimlar qal’asi",
+      "subtitle": "Matnli masalalar va yakuniy sinov",
+      "description": "Hayotiy masalalarni bosqichma-bosqich yechish va yakuniy matematik sinov.",
+      "icon": "fa-solid fa-chess-rook",
+      "levels": [6, 7]
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "regionId": 1,
+      "title": "Minglik bilan tanishuv",
+      "description": "100–1000 oralig‘idagi sonlarni o‘qish, yozish va labirintdan o‘tish.",
+      "questionCount": 20,
+      "minPassPercent": 70,
+      "modes": ["maze", "place_value", "compare"]
+    },
+    {
+      "id": 2,
+      "regionId": 1,
+      "title": "Xona birliklari",
+      "description": "Yuzlik, o‘nlik va birliklarga ajratish konstruktori (nol qatnashgan sonlar bilan).",
+      "questionCount": 20,
+      "minPassPercent": 70,
+      "modes": ["place_value", "maze"]
+    },
+    {
+      "id": 3,
+      "regionId": 2,
+      "title": "Katta sonlar",
+      "description": "4–6 xonali va 7–9 xonali sonlarni o‘qish, yozish va xonalarga ajratish.",
+      "questionCount": 20,
+      "minPassPercent": 70,
+      "modes": ["place_value", "maze", "build_max"]
+    },
+    {
+      "id": 4,
+      "regionId": 2,
+      "title": "Sonlarni taqqoslash",
+      "description": ">, <, = belgilari, o‘sish/kamayish tartibi va raqamlardan eng katta son yasash.",
+      "questionCount": 20,
+      "minPassPercent": 70,
+      "modes": ["compare", "order", "build_max"]
+    },
+    {
+      "id": 5,
+      "regionId": 3,
+      "title": "Arifmetik amallar",
+      "description": "Ko‘p xonali sonlarni qo‘shish, ayirish, ko‘paytirish va bo‘lish orqali ko‘prik qurish.",
+      "questionCount": 30,
+      "minPassPercent": 70,
+      "modes": ["bridge"]
+    },
+    {
+      "id": 6,
+      "regionId": 4,
+      "title": "Matnli masalalar",
+      "description": "Sirli xazinani ochish uchun amallar ketma-ketligini tanlash va masalani yechish.",
+      "questionCount": 20,
+      "minPassPercent": 70,
+      "modes": ["treasure"]
+    },
+    {
+      "id": 7,
+      "regionId": 4,
+      "title": "Bilimlar sinovi",
+      "description": "Barcha mavzular bo‘yicha aralash yakuniy matematik sinov.",
+      "questionCount": 30,
+      "minPassPercent": 70,
+      "modes": ["place_value", "compare", "order", "bridge", "maze", "treasure", "build_max"]
+    }
+  ]
+}

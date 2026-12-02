@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Geometrik olam — Animatsiyalar (TZ 7.7)
+   ========================================================================== */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes medalPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+}
+
+@keyframes drawStroke {
+  from { stroke-dashoffset: 600; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes starBurst {
+  0% { opacity: 0; transform: scale(0.5) translateY(8px); }
+  50% { opacity: 1; transform: scale(1.15) translateY(-6px); }
+  100% { opacity: 0; transform: scale(0.9) translateY(-20px); }
+}
+
+.anim-fade-in { animation: fadeIn var(--transition-base) both; }
+.anim-pop-in { animation: popIn var(--transition-base) both; }
+.anim-shake { animation: shake 0.36s ease; }
+.anim-draw {
+  stroke-dasharray: 600;
+  animation: drawStroke 0.8s ease forwards;
+}
+
+.star-burst {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  color: var(--color-yellow-dark);
+  font-size: 1.5rem;
+  pointer-events: none;
+  animation: starBurst 0.9s ease forwards;
+}

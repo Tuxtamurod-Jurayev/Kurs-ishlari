@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4361EE">
+  <meta name="description" content="Raqamlar saltanati — 2–4-sinf o‘quvchilari uchun minglik va ko‘p xonali sonlarni o‘rgatuvchi interaktiv matematik o‘yin.">
+  <title>Raqamlar saltanati — Interaktiv Matematik O‘yin</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+
+  <!-- Google Fonts (online bo‘lganda) + CSS da offline zaxira shriftlar -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lokal Font Awesome 6.5.2 (Offline rejim uchun) -->
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+
+  <!-- Ilova CSS fayllari -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <button type="button" class="brand" id="btn-brand-home" aria-label="Bosh sahifaga o‘tish">
+        <img src="assets/images/logo.svg" alt="Raqamlar saltanati logotipi">
+        <div class="brand-text">
+          <span class="brand-title">Raqamlar saltanati</span>
+          <span class="brand-sub">Minglik va ko‘p xonali sonlar</span>
+        </div>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Asosiy menyu">
+        <button type="button" class="nav-btn" data-route="home">
+          <i class="fa-solid fa-house"></i> Bosh sahifa
+        </button>
+        <button type="button" class="nav-btn" data-route="levels">
+          <i class="fa-solid fa-play"></i> O‘ynash
+        </button>
+        <button type="button" class="nav-btn" data-route="learn">
+          <i class="fa-solid fa-book-open"></i> O‘rganish
+        </button>
+        <button type="button" class="nav-btn" data-route="results">
+          <i class="fa-solid fa-chart-column"></i> Natijalar
+        </button>
+        <button type="button" class="nav-btn" data-route="settings">
+          <i class="fa-solid fa-gear"></i> Sozlamalar
+        </button>
+      </nav>
+
+      <div class="header-stats">
+        <div class="stat-pill player">
+          <i class="fa-solid fa-user-graduate"></i>
+          <span id="hdr-player">Yosh Matematik</span>
+        </div>
+        <div class="stat-pill score" title="Umumiy ball">
+          <i class="fa-solid fa-trophy"></i>
+          <span id="hdr-score">0</span>
+        </div>
+        <div class="stat-pill stars" title="Yulduzchalar">
+          <i class="fa-solid fa-star"></i>
+          <span id="hdr-stars">0</span>
+        </div>
+        <button type="button" class="icon-btn" id="btn-sound-toggle" aria-label="Ovozni o‘chirish">
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main" id="app" tabindex="-1"></main>
+
+  <nav class="mobile-nav" aria-label="Mobil menyu">
+    <button type="button" class="mobile-nav-btn" data-route="home">
+      <i class="fa-solid fa-house"></i>
+      <span>Bosh</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-route="levels">
+      <i class="fa-solid fa-play"></i>
+      <span>O‘ynash</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-route="learn">
+      <i class="fa-solid fa-book-open"></i>
+      <span>O‘rganish</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-route="results">
+      <i class="fa-solid fa-chart-column"></i>
+      <span>Natija</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-route="settings">
+      <i class="fa-solid fa-gear"></i>
+      <span>Sozlama</span>
+    </button>
+  </nav>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-container" aria-live="polite"></div>
+
+  <!-- Ilova JavaScript modullari -->
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/scoring.js"></script>
+  <script src="js/validator.js"></script>
+  <script src="js/generator.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

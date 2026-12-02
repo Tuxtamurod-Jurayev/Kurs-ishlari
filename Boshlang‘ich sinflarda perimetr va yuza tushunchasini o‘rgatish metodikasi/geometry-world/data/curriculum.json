@@ -1,0 +1,8 @@
+{
+  "grades": [
+    { "grade": 1, "targetCount": 40, "topics": ["Geometrik shakllar", "Tomon va uchlar", "Chegarani kuzatish", "Oddiy kataklar"] },
+    { "grade": 2, "targetCount": 50, "topics": ["Uzunlikni o‘lchash", "Sodda perimetr", "Katakli yuza"] },
+    { "grade": 3, "targetCount": 55, "topics": ["Kvadrat perimetri va yuzasi", "To‘g‘ri to‘rtburchak perimetri va yuzasi", "O‘lchov birliklari"] },
+    { "grade": 4, "targetCount": 55, "topics": ["Murakkab shakllar", "Bir xil perimetr/yuza taqqoslash", "Hayotiy masalalar"] }
+  ]
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "numbers-town",
+    "order": 1,
+    "name": "Sonlar shaharchasi",
+    "subtitle": "Sonli ifodalar va amallar tartibi",
+    "color": "#4361EE",
+    "icon": "fa-solid fa-city",
+    "difficulty": "Oson – O‘rta",
+    "requiredToUnlockNext": 5,
+    "minGrade": 1,
+    "description": "Bu shaharchada sonli ifodalarni o‘qish, hisoblash, qavslar va amallar tartibini o‘rganasiz.",
+    "objectives": [
+      "Sonli ifodalarni hisoblash",
+      "Qavsli ifodalarni yechish",
+      "Amallar tartibini aniqlash",
+      "Ifodalarni taqqoslash",
+      "Noto‘g‘ri hisoblangan misollarni tuzatish"
+    ]
+  },
+  {
+    "id": "letters-garden",
+    "order": 2,
+    "name": "Harflar bog‘i",
+    "subtitle": "Harfli ifodalar olami",
+    "color": "#2ECC71",
+    "icon": "fa-solid fa-seedling",
+    "difficulty": "Oson – O‘rta",
+    "requiredToUnlockNext": 5,
+    "minGrade": 2,
+    "description": "Harflar bog‘ida noma’lum son o‘rnida keladigan harflar (a, b, x, y) bilan ishlashni o‘rganasiz.",
+    "objectives": [
+      "Harfning noma’lum son o‘rnida ishlatilishi",
+      "Harfli ifodalarni o‘qish",
+      "Berilgan qiymat asosida ifoda qiymatini hisoblash",
+      "Harf va son qatnashgan ifodalarni tuzish",
+      "Mos ifodalarni topish"
+    ]
+  },
+  {
+    "id": "equality-castle",
+    "order": 3,
+    "name": "Tengliklar qal’asi",
+    "subtitle": "Tenglik va tengsizliklar",
+    "color": "#FF9F1C",
+    "icon": "fa-solid fa-chess-rook",
+    "difficulty": "Oson – O‘rta",
+    "requiredToUnlockNext": 5,
+    "minGrade": 1,
+    "description": "Qal’ada =, >, < belgilarini to‘g‘ri tanlash va matematik tarozini muvozanatlashni mashq qilasiz.",
+    "objectives": [
+      "=, >, < belgilarini tanlash",
+      "Ikki ifodani taqqoslash",
+      "Tenglikning to‘g‘riligini tekshirish",
+      "Noto‘g‘ri tenglikni tuzatish",
+      "Matematik tarozi yordamida tenglikni tushunish"
+    ]
+  },
+  {
+    "id": "unknown-maze",
+    "order": 4,
+    "name": "Noma’lum sonlar labirinti",
+    "subtitle": "Bo‘sh katak va teskari amallar",
+    "color": "#7B2CBF",
+    "icon": "fa-solid fa-compass",
+    "difficulty": "O‘rta",
+    "requiredToUnlockNext": 5,
+    "minGrade": 1,
+    "description": "Labirintdan chiqish uchun qo‘shiluvchi, kamayuvchi, ayriluvchi, ko‘paytuvchi va bo‘linuvchini toping.",
+    "objectives": [
+      "Bo‘sh katakdagi sonni topish",
+      "Noma’lum qo‘shiluvchi va kamayuvchini aniqlash",
+      "Noma’lum ayriluvchini topish",
+      "Noma’lum ko‘paytuvchini aniqlash",
+      "Noma’lum bo‘linuvchi va bo‘luvchini topish"
+    ]
+  },
+  {
+    "id": "equations-tower",
+    "order": 5,
+    "name": "Tenglamalar minorasi",
+    "subtitle": "Bosqichma-bosqich tenglama yechish",
+    "color": "#EF476F",
+    "icon": "fa-solid fa-tower-observation",
+    "difficulty": "O‘rta – Murakkab",
+    "requiredToUnlockNext": 5,
+    "minGrade": 2,
+    "description": "Minoraning har bir qavatida tenglamani bosqichma-bosqich yeching va tekshiring.",
+    "objectives": [
+      "Bir bosqichli tenglamalar",
+      "Qo‘shish va ayirish qatnashgan tenglamalar",
+      "Ko‘paytirish va bo‘lish qatnashgan tenglamalar",
+      "Tenglamaning to‘g‘riligini tekshirish",
+      "Matnli masaladan tenglama tuzish"
+    ]
+  },
+  {
+    "id": "patterns-island",
+    "order": 6,
+    "name": "Matematik qonuniyatlar oroli",
+    "subtitle": "Amallar xossalari va ketma-ketliklar",
+    "color": "#00B4D8",
+    "icon": "fa-solid fa-umbrella-beach",
+    "difficulty": "O‘rta – Murakkab",
+    "requiredToUnlockNext": 5,
+    "minGrade": 2,
+    "description": "O‘rin almashtirish, guruhlash va taqsimot xossalarini hamda sonli ketma-ketliklarni kashf eting.",
+    "objectives": [
+      "Qo‘shish va ko‘paytirishning o‘rin almashtirish xossasi",
+      "Qo‘shish va ko‘paytirishning guruhlash xossasi",
+      "Taqsimot xossasi",
+      "Sonli ketma-ketlikni davom ettirish"
+    ]
+  },
+  {
+    "id": "knowledge-palace",
+    "order": 7,
+    "name": "Bilimlar saroyi",
+    "subtitle": "Yakuniy sinov maydoni",
+    "color": "#F59E0B",
+    "icon": "fa-solid fa-crown",
+    "difficulty": "Murakkab",
+    "requiredToUnlockNext": 5,
+    "minGrade": 1,
+    "description": "Barcha hududlardagi bilimlaringizni birlashtiruvchi yakuniy sinov va mantiqiy masalalar saroyi.",
+    "objectives": [
+      "Aralash misollar",
+      "Mantiqiy masalalar",
+      "Murakkab tenglamalar",
+      "Xatolarni aniqlash",
+      "Yakuniy bilim sinovi"
+    ]
+  }
+]

@@ -1,0 +1,133 @@
+/* ==========================================================================
+   Geometrik olam — 10 ta Mini-o‘yinlar tizimi
+   ========================================================================== */
+
+.minigames-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.minigame-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.minigame-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-purple);
+  box-shadow: var(--shadow-md);
+}
+
+.minigame-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.minigame-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  color: var(--color-surface);
+  flex-shrink: 0;
+}
+
+.minigame-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.minigame-arena {
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  box-shadow: var(--shadow-md);
+}
+
+.matching-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+  width: 100%;
+  max-width: 600px;
+}
+
+.match-tile {
+  min-height: 74px;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background: var(--color-surface-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-ui);
+  font-weight: 700;
+  transition: all var(--transition-fast);
+}
+
+.match-tile.is-selected {
+  border-color: var(--color-blue);
+  background: var(--color-blue-soft);
+  transform: scale(1.03);
+}
+
+.match-tile.is-matched {
+  border-color: var(--color-green);
+  background: var(--color-green-soft);
+  color: var(--color-green-dark);
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.maze-grid {
+  display: grid;
+  gap: 3px;
+  background: var(--color-text-dark);
+  padding: 4px;
+  border-radius: var(--radius-md);
+}
+
+.maze-cell {
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.maze-wall { background: #334155; }
+.maze-path { background: #F8FAFC; }
+.maze-gate { background: var(--color-yellow-soft); color: var(--color-orange-dark); border: 2px solid var(--color-orange); }
+.maze-exit { background: var(--color-green-soft); color: var(--color-green-dark); }
+.maze-player { background: var(--color-blue); color: var(--color-surface); }

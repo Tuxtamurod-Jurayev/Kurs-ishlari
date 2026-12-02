@@ -1,0 +1,90 @@
+[
+  {
+    "id": "shapes",
+    "order": 1,
+    "name": "Shakllar qishlog‘i",
+    "description": "Geometrik shakllarni tanish, tomonlar, uchlar va chegara tushunchalarini o‘rganish.",
+    "color": "#4361EE",
+    "icon": "fa-solid fa-shapes",
+    "gradeRange": "1-sinf",
+    "totalStages": 6,
+    "unlockedByDefault": true
+  },
+  {
+    "id": "perimeter",
+    "order": 2,
+    "name": "Chegaralar shahri",
+    "description": "Panjara qurish va chegarani aylanib chiqish orqali perimetr tushunchasini o‘zlashtirish.",
+    "color": "#F59E0B",
+    "icon": "fa-solid fa-draw-polygon",
+    "gradeRange": "1–2-sinf",
+    "totalStages": 6,
+    "unlockedByDefault": false
+  },
+  {
+    "id": "measurement",
+    "order": 3,
+    "name": "O‘lchovlar laboratoriyasi",
+    "description": "Virtual chizg‘ich bilan tomonlarni o‘lchash hamda mm, sm, dm, m birliklarini o‘rganish.",
+    "color": "#7950D8",
+    "icon": "fa-solid fa-ruler",
+    "gradeRange": "2-sinf",
+    "totalStages": 6,
+    "unlockedByDefault": false
+  },
+  {
+    "id": "area",
+    "order": 4,
+    "name": "Kataklar mamlakati",
+    "description": "Birlik kvadratlarni sanash va bo‘yash orqali yuza tushunchasini anglash.",
+    "color": "#22C55E",
+    "icon": "fa-solid fa-table-cells",
+    "gradeRange": "2–3-sinf",
+    "totalStages": 6,
+    "unlockedByDefault": false
+  },
+  {
+    "id": "rectangle",
+    "order": 5,
+    "name": "To‘g‘ri to‘rtburchak qal’asi",
+    "description": "Kvadrat va to‘g‘ri to‘rtburchak konstruktori: perimetr va yuzani birgalikda hisoblash.",
+    "color": "#0D9488",
+    "icon": "fa-regular fa-square",
+    "gradeRange": "3-sinf",
+    "totalStages": 6,
+    "unlockedByDefault": false
+  },
+  {
+    "id": "constructor",
+    "order": 6,
+    "name": "Geometrik konstruktor",
+    "description": "Katakli maydonda mustaqil shakllar chizish va berilgan shartga mos figuralar yaratish.",
+    "color": "#EC4899",
+    "icon": "fa-solid fa-pen-ruler",
+    "gradeRange": "3–4-sinf",
+    "totalStages": 6,
+    "unlockedByDefault": false
+  },
+  {
+    "id": "real-world",
+    "order": 7,
+    "name": "Usta quruvchilar shahri",
+    "description": "Bog‘ panjarasi, gilam, devor bo‘yash va maydonchalarga oid hayotiy masalalar.",
+    "color": "#EAB308",
+    "icon": "fa-solid fa-helmet-safety",
+    "gradeRange": "4-sinf",
+    "totalStages": 6,
+    "unlockedByDefault": false
+  },
+  {
+    "id": "championship",
+    "order": 8,
+    "name": "Geometriya chempionati",
+    "description": "15 ta aralash topshiriqdan iborat yakuniy sinov va «Geometriya ustasi» unvoni.",
+    "color": "#4F46E5",
+    "icon": "fa-solid fa-trophy",
+    "gradeRange": "1–4-sinf",
+    "totalStages": 15,
+    "unlockedByDefault": false
+  }
+]

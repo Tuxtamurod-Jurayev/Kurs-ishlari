@@ -1,0 +1,50 @@
+.ruler-stage {
+  position: relative;
+  background: #FFFFFF;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1rem 5rem;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.virtual-ruler {
+  position: absolute;
+  bottom: 14px;
+  left: 24px;
+  height: 54px;
+  background: linear-gradient(180deg, #FEF08A 0%, #FDE047 100%);
+  border: 2px solid #CA8A04;
+  border-radius: 8px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 2px;
+}
+
+.virtual-ruler:active {
+  cursor: grabbing;
+}
+
+.ruler-tick {
+  position: relative;
+  height: 100%;
+  border-left: 2px solid #854D0E;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #713F12;
+  padding-left: 3px;
+  padding-top: 18px;
+}
+
+.ruler-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}

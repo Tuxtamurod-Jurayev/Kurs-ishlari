@@ -1,0 +1,25 @@
+{
+  "name": "Algebraik materiallar olami — Interaktiv matematik o‘yin",
+  "short_name": "Algebra Olami",
+  "description": "1–4-sinf o‘quvchilari uchun algebraik materiallarni o‘rgatuvchi interaktiv ta’limiy matematik o‘yin.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5F7FF",
+  "theme_color": "#4361EE",
+  "lang": "uz",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

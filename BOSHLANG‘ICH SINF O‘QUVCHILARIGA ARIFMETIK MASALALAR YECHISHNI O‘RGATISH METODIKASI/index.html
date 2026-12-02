@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arifmetika Akademiyasi — O‘yinli Metodika</title>
+  <meta name="description" content="Boshlang‘ich sinf o‘quvchilariga arifmetik masalalar yechishni o‘rgatish metodikasi bo‘yicha interfaol o‘yin-platforma." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Animated Math Background -->
+  <div class="math-bg" aria-hidden="true" id="mathBg"></div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Top Navigation / Player HUD -->
+  <header class="hud-header">
+    <div class="hud-left">
+      <button class="brand-btn" id="homeBtn" title="Bosh sahifaga qaytish">
+        <span class="brand-icon">🧮</span>
+        <div class="brand-text">
+          <span class="brand-title">Arifmetika Akademiyasi</span>
+          <span class="brand-sub">Metodika O‘yini</span>
+        </div>
+      </button>
+    </div>
+
+    <div class="hud-stats">
+      <div class="stat-pill xp-pill" title="Tajriba ballari (XP)">
+        <span class="stat-icon">⚡</span>
+        <div class="xp-info">
+          <span class="stat-val" id="xpDisplay">0 XP</span>
+          <div class="xp-bar-wrap">
+            <div class="xp-bar-fill" id="xpBarFill" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-pill" title="Yig‘ilgan yulduzchalar">
+        <span class="stat-icon">⭐</span>
+        <span class="stat-val" id="starsDisplay">0 / 30</span>
+      </div>
+
+      <div class="stat-pill streak-pill" title="To‘g‘ri javoblar seriyasi">
+        <span class="stat-icon">🔥</span>
+        <span class="stat-val" id="streakDisplay">0</span>
+      </div>
+
+      <div class="stat-pill level-pill" id="rankBadge" title="Sizning darajangiz">
+        🎓 1-daraja
+      </div>
+    </div>
+
+    <div class="hud-actions">
+      <button class="icon-btn" id="badgesBtn" title="Yutuqlar (Nishonlar)">🏆</button>
+      <button class="icon-btn" id="soundBtn" title="Ovozni yoqish/o‘chirish">🔊</button>
+      <button class="icon-btn" id="themeBtn" title="Tungi / Kunduzgi rejim">🌙</button>
+    </div>
+  </header>
+
+  <!-- Main App Container -->
+  <main class="app-main" id="appMain">
+    <!-- VIEW 1: Welcome / Hero & World Map -->
+    <section class="view active" id="mapView">
+      <div class="hero-banner">
+        <div class="hero-content">
+          <div class="hero-tag">📚 Kurs ishi asosida interfaol o‘yin</div>
+          <h1>Boshlang‘ich sinflarda <span class="gradient-text">arifmetik masalalar</span> yechish metodikasi</h1>
+          <p class="hero-desc">
+            Nazariya va amaliyotni o‘yin orqali o‘zlashtiring! Har bir bobni bosib o‘ting,
+            chizmalar tuzing, didaktik o‘yinlarda qatnashing va yakuniy sertifikatga ega bo‘ling.
+          </p>
+          <div class="hero-cta-row">
+            <button class="btn btn-primary btn-lg" id="startJourneyBtn">
+              🚀 Sayohatni boshlash
+            </button>
+            <button class="btn btn-secondary" id="openBibliographyBtn">
+              📖 Adabiyotlar & Xulosa
+            </button>
+            <button class="btn btn-ghost" id="resetProgressBtn" title="Natijalarni noldan boshlash">
+              🔄 Qayta boshlash
+            </button>
+          </div>
+        </div>
+        <div class="hero-mascot">
+          <div class="mascot-card">
+            <div class="mascot-emoji">🦉</div>
+            <div class="mascot-bubble" id="mascotGreeting">
+              Salom, bo‘lajak metodist! Men Dono Boyo‘g‘liman. Birgalikda 11 ta bekatni zabt etamiz!
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overall Progress Bar -->
+      <div class="overall-progress-card">
+        <div class="op-header">
+          <span>Umumiy o‘zlashtirish darajasi</span>
+          <strong id="overallPercent">0%</strong>
+        </div>
+        <div class="op-track">
+          <div class="op-fill" id="overallBar" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Chapters & Stages Grid (Mapped to REJA) -->
+      <div class="chapters-container" id="chaptersContainer">
+        <!-- Dynamically rendered from data.js -->
+      </div>
+    </section>
+
+    <!-- VIEW 2: Stage / Lesson + Game View -->
+    <section class="view" id="stageView">
+      <div class="stage-topbar">
+        <button class="btn btn-ghost" id="backToMapBtn">← Xaritaga qaytish</button>
+        <div class="stage-breadcrumb" id="stageBreadcrumb">I BOB • 1.1</div>
+        <div class="stage-mode-tabs">
+          <button class="tab-btn active" data-tab="theory" id="tabTheory">📘 Qisqa nazariya</button>
+          <button class="tab-btn" data-tab="game" id="tabGame">🎮 Amaliy o‘yin</button>
+        </div>
+      </div>
+
+      <!-- Theory Panel -->
+      <div class="stage-panel active" id="theoryPanel">
+        <div class="theory-card" id="theoryContent">
+          <!-- Dynamically populated -->
+        </div>
+        <div class="theory-footer">
+          <button class="btn btn-primary btn-lg" id="goToGameBtn">
+            🎮 Amaliy o‘yinga o‘tish →
+          </button>
+        </div>
+      </div>
+
+      <!-- Game Panel -->
+      <div class="stage-panel" id="gamePanel">
+        <div class="game-container" id="gameContainer">
+          <!-- Dynamically populated per stage mechanic -->
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: Xulosa, Certificate & Adabiyotlar -->
+    <section class="view" id="finaleView">
+      <div class="stage-topbar">
+        <button class="btn btn-ghost" id="backFromFinaleBtn">← Xaritaga qaytish</button>
+        <div class="stage-breadcrumb">YAKUNIY QISM • Xulosa va Adabiyotlar</div>
+      </div>
+
+      <div class="finale-grid">
+        <!-- Xulosa Card -->
+        <div class="finale-card">
+          <h2>🎓 Xulosa</h2>
+          <p>
+            Boshlang‘ich sinf o‘quvchilariga arifmetik masalalar yechishni o‘rgatish — bu nafaqat
+            hisoblash malakalarini shakllantirish, balki bolalarning mantiqiy, tahliliy va mustaqil
+            fikrlashini rivojlantirishning eng muhim vositasidir.
+          </p>
+          <ul class="summary-list">
+            <li>✅ <strong>Nazariy asos:</strong> Masalaning tarkibiy qismlari (shart, savol, yechim, javob) va 4 bosqichli yechish algoritmini aniq bilish.</li>
+            <li>✅ <strong>Metodik izchillik:</strong> Sodda masalalardan murakkab masalalarga bosqichma-bosqich o‘tish, tahlil va reja tuzishni o‘rgatish.</li>
+            <li>✅ <strong>Ko‘rgazmalilik va o‘yin:</strong> Kesma chizmalar, jadvallar, interfaol metodlar va didaktik o‘yinlar o‘quvchilar qiziqishini oshiradi.</li>
+          </ul>
+        </div>
+
+        <!-- Certificate Generator -->
+        <div class="finale-card certificate-box">
+          <h2>🏅 Yutuq Sertifikati</h2>
+          <p>Ismingizni kiriting va kurs ishi o‘yinini yakunlaganlik sertifikatini yarating:</p>
+          <div class="cert-input-row">
+            <input type="text" id="certNameInput" placeholder="Ism va familiyangizni kiriting..." maxlength="45" />
+            <button class="btn btn-primary" id="generateCertBtn">Sertifikat yaratish</button>
+          </div>
+          <div class="certificate-preview" id="certificatePreview">
+            <div class="cert-border">
+              <div class="cert-ribbon">🏆</div>
+              <div class="cert-heading">SERTIFIKAT</div>
+              <div class="cert-sub">Arifmetika Akademiyasi • Interfaol Metodika</div>
+              <div class="cert-name" id="certNameDisplay">Bo‘lajak Pedagog</div>
+              <div class="cert-body">
+                “Boshlang‘ich sinf o‘quvchilariga arifmetik masalalar yechishni o‘rgatish metodikasi”
+                o‘yin kursini muvaffaqiyatli o‘zlashtirgani uchun taqdim etildi.
+              </div>
+              <div class="cert-stats-row">
+                <span id="certScoreText">0 XP • 0 ⭐</span>
+                <span id="certDateText"></span>
+              </div>
+            </div>
+          </div>
+          <button class="btn btn-secondary" id="printCertBtn" style="margin-top: 12px; width: 100%;">
+            🖨️ Sertifikatni chop etish / PDF saqlash
+          </button>
+        </div>
+      </div>
+
+      <!-- Adabiyotlar -->
+      <div class="finale-card bib-card">
+        <div class="bib-header">
+          <h2>📚 Foydalanilgan adabiyotlar</h2>
+          <input type="search" id="bibSearch" placeholder="Adabiyot qidirish..." />
+        </div>
+        <ol class="bib-list" id="bibList">
+          <!-- Populated from data.js -->
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- Badges Modal -->
+  <div class="modal-overlay" id="badgesModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>🏆 Yutuqlar va Nishonlar</h3>
+        <button class="icon-btn" id="closeBadgesBtn">✕</button>
+      </div>
+      <div class="badges-grid" id="badgesGrid">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

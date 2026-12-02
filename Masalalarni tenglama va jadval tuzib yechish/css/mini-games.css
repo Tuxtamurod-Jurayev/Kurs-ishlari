@@ -1,0 +1,173 @@
+/* Mini-Games Hub & Playfields (TZ Section 13) */
+.minigame-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.minigame-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+  border: 2px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.2s var(--ease-bounce);
+}
+
+.minigame-card:hover {
+  transform: translateY(-4px);
+}
+
+.minigame-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: #FFFFFF;
+}
+
+/* Math Maze */
+.maze-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.maze-cell {
+  aspect-ratio: 1;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background: var(--color-surface-alt);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.95rem;
+  padding: 4px;
+  text-align: center;
+}
+
+.maze-cell.current {
+  background: var(--color-primary);
+  color: #FFFFFF;
+  border-color: var(--color-primary-dark);
+}
+
+.maze-cell.visited {
+  background: var(--color-success-light);
+  border-color: var(--color-success);
+  color: #14532D;
+}
+
+.maze-cell.goal {
+  background: #FFFBEB;
+  border-color: var(--color-reward);
+}
+
+/* Math Race Track */
+.race-track {
+  background: #E2E8F0;
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.race-lane {
+  position: relative;
+  height: 48px;
+  background: #FFFFFF;
+  border-radius: var(--radius-pill);
+  border: 2px solid #CBD5E1;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+}
+
+.race-runner {
+  position: absolute;
+  left: 10px;
+  font-size: 1.5rem;
+  transition: left 0.45s var(--ease-bounce);
+}
+
+.race-finish {
+  margin-left: auto;
+  font-size: 1.3rem;
+  color: var(--color-reward-dark);
+}
+
+/* Matching Cards */
+.match-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.match-card {
+  min-height: 58px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background: #FFFFFF;
+  font-weight: 700;
+  text-align: left;
+  transition: all 0.16s ease;
+}
+
+.match-card.selected {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.match-card.matched {
+  border-color: var(--color-success);
+  background: var(--color-success-light);
+  color: #14532D;
+  opacity: 0.78;
+}
+
+/* Treasure Chest */
+.treasure-stage {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #FFFBEB, #FEF3C7);
+  border-radius: var(--radius-xl);
+  border: 2px solid var(--color-reward);
+}
+
+.treasure-locks {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.lock-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  border: 2px solid var(--color-reward);
+  color: #B45309;
+  font-size: 1.1rem;
+}
+
+.lock-badge.unlocked {
+  background: var(--color-success);
+  border-color: var(--color-success-dark);
+  color: #FFFFFF;
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "first-world",
+    "title": "Ilk qadam",
+    "description": "Birinchi hududni muvaffaqiyatli yakunlash",
+    "icon": "fa-solid fa-flag-checkered",
+    "crystals": 15
+  },
+  {
+    "id": "ten-correct",
+    "title": "Bilimdon o‘quvchi",
+    "description": "10 ta topshiriqni to‘g‘ri bajarish",
+    "icon": "fa-solid fa-star",
+    "crystals": 20
+  },
+  {
+    "id": "five-equations",
+    "title": "Tenglama ustasi",
+    "description": "5 ta tenglamani mustaqil yechish",
+    "icon": "fa-solid fa-equals",
+    "crystals": 25
+  },
+  {
+    "id": "error-fixer",
+    "title": "Diqqatli tahlilchi",
+    "description": "Xatolarni mustaqil tuzatish",
+    "icon": "fa-solid fa-magnifying-glass",
+    "crystals": 20
+  },
+  {
+    "id": "all-worlds",
+    "title": "Olam sayohatchisi",
+    "description": "Barcha 7 ta hududni ochish",
+    "icon": "fa-solid fa-earth-asia",
+    "crystals": 50
+  },
+  {
+    "id": "final-exam",
+    "title": "Bilimlar saroyi g‘olibi",
+    "description": "Yakuniy sinovdan muvaffaqiyatli o‘tish",
+    "icon": "fa-solid fa-crown",
+    "crystals": 60
+  },
+  {
+    "id": "mini-game-master",
+    "title": "O‘yinlar chempioni",
+    "description": "Kamida 3 ta mini-o‘yinda g‘alaba qozonish",
+    "icon": "fa-solid fa-gamepad",
+    "crystals": 30
+  },
+  {
+    "id": "streak-five",
+    "title": "Aniq hisobchi",
+    "description": "Ketma-ket 5 ta topshiriqni xatosiz bajarish",
+    "icon": "fa-solid fa-bolt",
+    "crystals": 25
+  }
+]

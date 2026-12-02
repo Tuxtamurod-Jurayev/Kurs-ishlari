@@ -1,0 +1,124 @@
+{
+  "wordProblems": [
+    {
+      "id": "wp-1",
+      "difficulty": 1,
+      "text": "Kutubxonada 2 450 ta kitob bor edi. Yana 1 375 ta kitob olib kelindi. Keyin 860 ta kitob o‘quvchilarga tarqatildi. Kutubxonada nechta kitob qoldi?",
+      "ops": ["+", "-"],
+      "numbers": [2450, 1375, 860],
+      "answer": 2965,
+      "unit": "ta kitob",
+      "explanation": "Avval jami kitoblarni topamiz: 2 450 + 1 375 = 3 825. So‘ngra tarqatilganini ayiramiz: 3 825 − 860 = 2 965."
+    },
+    {
+      "id": "wp-2",
+      "difficulty": 1,
+      "text": "Bog‘da 450 ta olma daraxti va undan 185 ta ko‘p nok daraxti bor. Bog‘da jami nechta daraxt bor?",
+      "ops": ["+", "+"],
+      "numbers": [450, 185, 450],
+      "answer": 1085,
+      "unit": "ta daraxt",
+      "explanation": "Nok daraxtlari: 450 + 185 = 635 ta. Jami daraxtlar: 450 + 635 = 1 085 ta."
+    },
+    {
+      "id": "wp-3",
+      "difficulty": 1,
+      "text": "Do‘konga 840 kg un olib kelindi. Birinchi kuni 275 kg, ikkinchi kuni 315 kg un sotildi. Do‘konda necha kg un qoldi?",
+      "ops": ["-", "-"],
+      "numbers": [840, 275, 315],
+      "answer": 250,
+      "unit": "kg un",
+      "explanation": "840 − 275 = 565 kg qoldi, keyin 565 − 315 = 250 kg un qoldi."
+    },
+    {
+      "id": "wp-4",
+      "difficulty": 2,
+      "text": "Bir qutida 240 ta qalam bor. Maktabga shunday 4 ta quti olib kelindi va 160 ta qalam o‘quvchilarga berildi. Nechta qalam qoldi?",
+      "ops": ["*", "-"],
+      "numbers": [240, 4, 160],
+      "answer": 800,
+      "unit": "ta qalam",
+      "explanation": "Jami qalamlar: 240 × 4 = 960 ta. Qolgani: 960 − 160 = 800 ta."
+    },
+    {
+      "id": "wp-5",
+      "difficulty": 2,
+      "text": "Fermer 3 600 kg kartoshkani 6 ta bir xil qopga teng taqsimladi va yana 450 kg kartoshka qo‘shib sotdi. Bir qopdagi kartoshka bilan qo‘shilgan kartoshka jami necha kg?",
+      "ops": ["/", "+"],
+      "numbers": [3600, 6, 450],
+      "answer": 1050,
+      "unit": "kg",
+      "explanation": "Bitta qopda: 3 600 ÷ 6 = 600 kg. Qo‘shilgani bilan: 600 + 450 = 1 050 kg."
+    },
+    {
+      "id": "wp-6",
+      "difficulty": 2,
+      "text": "Poyezd soatiga 125 km tezlik bilan 5 soat yurdi, keyin yana 375 km yo‘l bosdi. Poyezd jami necha km yo‘l yurgan?",
+      "ops": ["*", "+"],
+      "numbers": [125, 5, 375],
+      "answer": 1000,
+      "unit": "km",
+      "explanation": "5 soatda: 125 × 5 = 625 km. Jami: 625 + 375 = 1 000 km."
+    },
+    {
+      "id": "wp-7",
+      "difficulty": 2,
+      "text": "Omborda 12 500 ta g‘isht bor edi. Qurilishga 4 750 ta g‘isht olib ketildi, keyin zavoddan 3 200 ta g‘isht keltirildi. Omborda nechta g‘isht bo‘ldi?",
+      "ops": ["-", "+"],
+      "numbers": [12500, 4750, 3200],
+      "answer": 10950,
+      "unit": "ta g‘isht",
+      "explanation": "12 500 − 4 750 = 7 750 ta qoldi. Keyin 7 750 + 3 200 = 10 950 ta bo‘ldi."
+    },
+    {
+      "id": "wp-8",
+      "difficulty": 2,
+      "text": "4 ta sinfda jami 128 nafar o‘quvchi bor. Har bir o‘quvchiga 5 tadan daftar berildi. Jami nechta daftar tarqatildi?",
+      "ops": ["*"],
+      "numbers": [128, 5],
+      "answer": 640,
+      "unit": "ta daftar",
+      "explanation": "128 × 5 = 640 ta daftar tarqatildi."
+    },
+    {
+      "id": "wp-9",
+      "difficulty": 3,
+      "text": "Shahar bog‘iga 1 480 ta lola va undan 3 marta ko‘p atirgul ekildi. Bog‘ga jami nechta gul ekilgan?",
+      "ops": ["*", "+"],
+      "numbers": [1480, 3, 1480],
+      "answer": 5920,
+      "unit": "ta gul",
+      "explanation": "Atirgullar: 1 480 × 3 = 4 440 ta. Jami: 4 440 + 1 480 = 5 920 ta gul."
+    },
+    {
+      "id": "wp-10",
+      "difficulty": 3,
+      "text": "8 400 so‘m pulni 4 ta bolaga teng bo‘lib berishdi. Har bir bola olgan puliga 1 250 so‘mlik qalam sotib oldi. Har bir bolada necha so‘m qoldi?",
+      "ops": ["/", "-"],
+      "numbers": [8400, 4, 1250],
+      "answer": 850,
+      "unit": "so‘m",
+      "explanation": "Har bir bolaga: 8 400 ÷ 4 = 2 100 so‘m. Qolgani: 2 100 − 1 250 = 850 so‘m."
+    },
+    {
+      "id": "wp-11",
+      "difficulty": 3,
+      "text": "Avtobus birinchi kuni 340 km, ikkinchi kuni undan 85 km kam yo‘l yurdi. Avtobus ikki kunda jami necha km yo‘l yurdi?",
+      "ops": ["-", "+"],
+      "numbers": [340, 85, 340],
+      "answer": 595,
+      "unit": "km",
+      "explanation": "Ikkinchi kuni: 340 − 85 = 255 km. Ikki kunda: 255 + 340 = 595 km."
+    },
+    {
+      "id": "wp-12",
+      "difficulty": 3,
+      "text": "Kitob 480 betli. Dilnoza 6 kun davomida har kuni 45 betdan o‘qidi. O‘qilmagan necha bet qoldi?",
+      "ops": ["*", "-"],
+      "numbers": [45, 6, 480],
+      "answer": 210,
+      "unit": "bet",
+      "explanation": "6 kunda o‘qilgani: 45 × 6 = 270 bet. Qolgani: 480 − 270 = 210 bet."
+    }
+  ]
+}

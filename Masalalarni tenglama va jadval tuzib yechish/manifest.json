@@ -1,0 +1,18 @@
+{
+  "name": "Masalalar Detektivi",
+  "short_name": "Detektiv",
+  "description": "1–4-sinf o'quvchilari uchun matnli masalalarni tenglama va jadval tuzib yechish o'yini",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F3F6FF",
+  "theme_color": "#4361EE",
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "assets/icons/detective-badge.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

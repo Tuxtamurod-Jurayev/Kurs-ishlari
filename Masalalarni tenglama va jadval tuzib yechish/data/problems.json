@@ -1,0 +1,8097 @@
+[
+  {
+    "id": "P001",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Alida 4 ta olma bor edi. Unga yana 2 ta olma berishdi. Alida jami nechta olma bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 4 ta",
+      "Qo‘shildi: 2 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta olma bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "4 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "2 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "4 + 2 = x",
+    "answer": 6,
+    "unit": "ta",
+    "explanation": "4 + 2 = 6 ta.",
+    "hints": [
+      "Dastlab 4 ta bor edi, yana 2 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "4 + 2 = 6"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P002",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Savatda bir nechta nok bor edi. Yana 4 ta nok solingach, jami 12 ta bo‘ldi. Dastlab nechta nok bo‘lgan?",
+    "knownValues": [
+      "Solindi: 4 ta",
+      "Jami: 12 ta"
+    ],
+    "unknown": "Dastlabki nok soni",
+    "ask": "Dastlab nechta nok bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "4 ta"
+        ],
+        [
+          "Jami",
+          "12 ta"
+        ]
+      ]
+    },
+    "equation": "x + 4 = 12",
+    "answer": 8,
+    "unit": "ta",
+    "explanation": "x + 4 = 12, demak x = 12 - 4 = 8 ta.",
+    "hints": [
+      "Jami 12 ta bo‘lgan, shundan 4 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "12 - 4 = 8"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "fruit"
+  },
+  {
+    "id": "P003",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "easy",
+    "text": "Stol ustida 13 ta qalam bor edi. Aziza 5 tasini oldi. Stol ustida nechta qalam qoldi?",
+    "knownValues": [
+      "Bor edi: 13 ta",
+      "Olindi: 5 ta"
+    ],
+    "unknown": "Qolgan qalam soni",
+    "ask": "Nechta qalam qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "13 ta"
+        ],
+        [
+          "Olindi",
+          "5 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "13 - 5 = x",
+    "answer": 8,
+    "unit": "ta",
+    "explanation": "13 - 5 = 8 ta.",
+    "hints": [
+      "Dastlab 13 ta bor edi, 5 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "13 - 5 = 8"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P004",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "easy",
+    "text": "Birinchi qutida 7 ta daftar bor. Ikkinchi qutida undan 6 ta ko‘p daftar bor. Ikkinchi qutida nechta daftar bor?",
+    "knownValues": [
+      "1-quti: 7 ta",
+      "Farqi: 6 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi daftar soni",
+    "ask": "Ikkinchi qutida nechta daftar bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "7 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+6 ta"
+        ]
+      ]
+    },
+    "equation": "x = 7 + 6",
+    "answer": 13,
+    "unit": "ta",
+    "explanation": "7 + 6 = 13 ta.",
+    "hints": [
+      "Ikkinchi qutida 6 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "7 + 6 = 13"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P005",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Jasurda 4 ta kitob bor edi. Unga yana 6 ta kitob berishdi. Jasurda jami nechta kitob bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 4 ta",
+      "Qo‘shildi: 6 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta kitob bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "4 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "6 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "4 + 6 = x",
+    "answer": 10,
+    "unit": "ta",
+    "explanation": "4 + 6 = 10 ta.",
+    "hints": [
+      "Dastlab 4 ta bor edi, yana 6 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "4 + 6 = 10"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P006",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Savatda bir nechta shar bor edi. Yana 3 ta shar solingach, jami 13 ta bo‘ldi. Dastlab nechta shar bo‘lgan?",
+    "knownValues": [
+      "Solindi: 3 ta",
+      "Jami: 13 ta"
+    ],
+    "unknown": "Dastlabki shar soni",
+    "ask": "Dastlab nechta shar bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "3 ta"
+        ],
+        [
+          "Jami",
+          "13 ta"
+        ]
+      ]
+    },
+    "equation": "x + 3 = 13",
+    "answer": 10,
+    "unit": "ta",
+    "explanation": "x + 3 = 13, demak x = 13 - 3 = 10 ta.",
+    "hints": [
+      "Jami 13 ta bo‘lgan, shundan 3 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "13 - 3 = 10"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "balloon"
+  },
+  {
+    "id": "P007",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "easy",
+    "text": "Stol ustida 10 ta gul bor edi. Sardor 3 tasini oldi. Stol ustida nechta gul qoldi?",
+    "knownValues": [
+      "Bor edi: 10 ta",
+      "Olindi: 3 ta"
+    ],
+    "unknown": "Qolgan gul soni",
+    "ask": "Nechta gul qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "10 ta"
+        ],
+        [
+          "Olindi",
+          "3 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "10 - 3 = x",
+    "answer": 7,
+    "unit": "ta",
+    "explanation": "10 - 3 = 7 ta.",
+    "hints": [
+      "Dastlab 10 ta bor edi, 3 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "10 - 3 = 7"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "flower"
+  },
+  {
+    "id": "P008",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "easy",
+    "text": "Birinchi qutida 9 ta qush bor. Ikkinchi qutida undan 3 ta ko‘p qush bor. Ikkinchi qutida nechta qush bor?",
+    "knownValues": [
+      "1-quti: 9 ta",
+      "Farqi: 3 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi qush soni",
+    "ask": "Ikkinchi qutida nechta qush bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "9 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+3 ta"
+        ]
+      ]
+    },
+    "equation": "x = 9 + 3",
+    "answer": 12,
+    "unit": "ta",
+    "explanation": "9 + 3 = 12 ta.",
+    "hints": [
+      "Ikkinchi qutida 3 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "9 + 3 = 12"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "bird"
+  },
+  {
+    "id": "P009",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Boburda 11 ta konfet bor edi. Unga yana 6 ta konfet berishdi. Boburda jami nechta konfet bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 11 ta",
+      "Qo‘shildi: 6 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta konfet bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "11 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "6 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "11 + 6 = x",
+    "answer": 17,
+    "unit": "ta",
+    "explanation": "11 + 6 = 17 ta.",
+    "hints": [
+      "Dastlab 11 ta bor edi, yana 6 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "11 + 6 = 17"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P010",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Savatda bir nechta o‘yinchoq bor edi. Yana 7 ta o‘yinchoq solingach, jami 11 ta bo‘ldi. Dastlab nechta o‘yinchoq bo‘lgan?",
+    "knownValues": [
+      "Solindi: 7 ta",
+      "Jami: 11 ta"
+    ],
+    "unknown": "Dastlabki o‘yinchoq soni",
+    "ask": "Dastlab nechta o‘yinchoq bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "7 ta"
+        ],
+        [
+          "Jami",
+          "11 ta"
+        ]
+      ]
+    },
+    "equation": "x + 7 = 11",
+    "answer": 4,
+    "unit": "ta",
+    "explanation": "x + 7 = 11, demak x = 11 - 7 = 4 ta.",
+    "hints": [
+      "Jami 11 ta bo‘lgan, shundan 7 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "11 - 7 = 4"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "toy"
+  },
+  {
+    "id": "P011",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "easy",
+    "text": "Stol ustida 13 ta olma bor edi. Ali 11 tasini oldi. Stol ustida nechta olma qoldi?",
+    "knownValues": [
+      "Bor edi: 13 ta",
+      "Olindi: 11 ta"
+    ],
+    "unknown": "Qolgan olma soni",
+    "ask": "Nechta olma qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "13 ta"
+        ],
+        [
+          "Olindi",
+          "11 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "13 - 11 = x",
+    "answer": 2,
+    "unit": "ta",
+    "explanation": "13 - 11 = 2 ta.",
+    "hints": [
+      "Dastlab 13 ta bor edi, 11 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "13 - 11 = 2"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P012",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "easy",
+    "text": "Birinchi qutida 12 ta nok bor. Ikkinchi qutida undan 3 ta ko‘p nok bor. Ikkinchi qutida nechta nok bor?",
+    "knownValues": [
+      "1-quti: 12 ta",
+      "Farqi: 3 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi nok soni",
+    "ask": "Ikkinchi qutida nechta nok bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "12 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+3 ta"
+        ]
+      ]
+    },
+    "equation": "x = 12 + 3",
+    "answer": 15,
+    "unit": "ta",
+    "explanation": "12 + 3 = 15 ta.",
+    "hints": [
+      "Ikkinchi qutida 3 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "12 + 3 = 15"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "fruit"
+  },
+  {
+    "id": "P013",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Azizada 10 ta qalam bor edi. Unga yana 6 ta qalam berishdi. Azizada jami nechta qalam bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 10 ta",
+      "Qo‘shildi: 6 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta qalam bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "10 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "6 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "10 + 6 = x",
+    "answer": 16,
+    "unit": "ta",
+    "explanation": "10 + 6 = 16 ta.",
+    "hints": [
+      "Dastlab 10 ta bor edi, yana 6 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "10 + 6 = 16"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P014",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Savatda bir nechta daftar bor edi. Yana 9 ta daftar solingach, jami 17 ta bo‘ldi. Dastlab nechta daftar bo‘lgan?",
+    "knownValues": [
+      "Solindi: 9 ta",
+      "Jami: 17 ta"
+    ],
+    "unknown": "Dastlabki daftar soni",
+    "ask": "Dastlab nechta daftar bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "9 ta"
+        ],
+        [
+          "Jami",
+          "17 ta"
+        ]
+      ]
+    },
+    "equation": "x + 9 = 17",
+    "answer": 8,
+    "unit": "ta",
+    "explanation": "x + 9 = 17, demak x = 17 - 9 = 8 ta.",
+    "hints": [
+      "Jami 17 ta bo‘lgan, shundan 9 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "17 - 9 = 8"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P015",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "easy",
+    "text": "Stol ustida 10 ta kitob bor edi. Jasur 4 tasini oldi. Stol ustida nechta kitob qoldi?",
+    "knownValues": [
+      "Bor edi: 10 ta",
+      "Olindi: 4 ta"
+    ],
+    "unknown": "Qolgan kitob soni",
+    "ask": "Nechta kitob qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "10 ta"
+        ],
+        [
+          "Olindi",
+          "4 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "10 - 4 = x",
+    "answer": 6,
+    "unit": "ta",
+    "explanation": "10 - 4 = 6 ta.",
+    "hints": [
+      "Dastlab 10 ta bor edi, 4 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "10 - 4 = 6"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P016",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "easy",
+    "text": "Birinchi qutida 12 ta shar bor. Ikkinchi qutida undan 4 ta ko‘p shar bor. Ikkinchi qutida nechta shar bor?",
+    "knownValues": [
+      "1-quti: 12 ta",
+      "Farqi: 4 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi shar soni",
+    "ask": "Ikkinchi qutida nechta shar bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "12 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+4 ta"
+        ]
+      ]
+    },
+    "equation": "x = 12 + 4",
+    "answer": 16,
+    "unit": "ta",
+    "explanation": "12 + 4 = 16 ta.",
+    "hints": [
+      "Ikkinchi qutida 4 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "12 + 4 = 16"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "balloon"
+  },
+  {
+    "id": "P017",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Sardorda 7 ta gul bor edi. Unga yana 3 ta gul berishdi. Sardorda jami nechta gul bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 7 ta",
+      "Qo‘shildi: 3 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta gul bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "7 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "3 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "7 + 3 = x",
+    "answer": 10,
+    "unit": "ta",
+    "explanation": "7 + 3 = 10 ta.",
+    "hints": [
+      "Dastlab 7 ta bor edi, yana 3 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "7 + 3 = 10"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "flower"
+  },
+  {
+    "id": "P018",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Savatda bir nechta qush bor edi. Yana 9 ta qush solingach, jami 16 ta bo‘ldi. Dastlab nechta qush bo‘lgan?",
+    "knownValues": [
+      "Solindi: 9 ta",
+      "Jami: 16 ta"
+    ],
+    "unknown": "Dastlabki qush soni",
+    "ask": "Dastlab nechta qush bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "9 ta"
+        ],
+        [
+          "Jami",
+          "16 ta"
+        ]
+      ]
+    },
+    "equation": "x + 9 = 16",
+    "answer": 7,
+    "unit": "ta",
+    "explanation": "x + 9 = 16, demak x = 16 - 9 = 7 ta.",
+    "hints": [
+      "Jami 16 ta bo‘lgan, shundan 9 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "16 - 9 = 7"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "bird"
+  },
+  {
+    "id": "P019",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "easy",
+    "text": "Stol ustida 15 ta konfet bor edi. Bobur 4 tasini oldi. Stol ustida nechta konfet qoldi?",
+    "knownValues": [
+      "Bor edi: 15 ta",
+      "Olindi: 4 ta"
+    ],
+    "unknown": "Qolgan konfet soni",
+    "ask": "Nechta konfet qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "15 ta"
+        ],
+        [
+          "Olindi",
+          "4 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "15 - 4 = x",
+    "answer": 11,
+    "unit": "ta",
+    "explanation": "15 - 4 = 11 ta.",
+    "hints": [
+      "Dastlab 15 ta bor edi, 4 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "15 - 4 = 11"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P020",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "easy",
+    "text": "Birinchi qutida 7 ta o‘yinchoq bor. Ikkinchi qutida undan 5 ta ko‘p o‘yinchoq bor. Ikkinchi qutida nechta o‘yinchoq bor?",
+    "knownValues": [
+      "1-quti: 7 ta",
+      "Farqi: 5 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi o‘yinchoq soni",
+    "ask": "Ikkinchi qutida nechta o‘yinchoq bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "7 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+5 ta"
+        ]
+      ]
+    },
+    "equation": "x = 7 + 5",
+    "answer": 12,
+    "unit": "ta",
+    "explanation": "7 + 5 = 12 ta.",
+    "hints": [
+      "Ikkinchi qutida 5 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "7 + 5 = 12"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "toy"
+  },
+  {
+    "id": "P021",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Alida 4 ta olma bor edi. Unga yana 4 ta olma berishdi. Alida jami nechta olma bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 4 ta",
+      "Qo‘shildi: 4 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta olma bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "4 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "4 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "4 + 4 = x",
+    "answer": 8,
+    "unit": "ta",
+    "explanation": "4 + 4 = 8 ta.",
+    "hints": [
+      "Dastlab 4 ta bor edi, yana 4 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "4 + 4 = 8"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P022",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Savatda bir nechta nok bor edi. Yana 7 ta nok solingach, jami 16 ta bo‘ldi. Dastlab nechta nok bo‘lgan?",
+    "knownValues": [
+      "Solindi: 7 ta",
+      "Jami: 16 ta"
+    ],
+    "unknown": "Dastlabki nok soni",
+    "ask": "Dastlab nechta nok bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "7 ta"
+        ],
+        [
+          "Jami",
+          "16 ta"
+        ]
+      ]
+    },
+    "equation": "x + 7 = 16",
+    "answer": 9,
+    "unit": "ta",
+    "explanation": "x + 7 = 16, demak x = 16 - 7 = 9 ta.",
+    "hints": [
+      "Jami 16 ta bo‘lgan, shundan 7 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "16 - 7 = 9"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "fruit"
+  },
+  {
+    "id": "P023",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "medium",
+    "text": "Stol ustida 14 ta qalam bor edi. Aziza 3 tasini oldi. Stol ustida nechta qalam qoldi?",
+    "knownValues": [
+      "Bor edi: 14 ta",
+      "Olindi: 3 ta"
+    ],
+    "unknown": "Qolgan qalam soni",
+    "ask": "Nechta qalam qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "14 ta"
+        ],
+        [
+          "Olindi",
+          "3 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "14 - 3 = x",
+    "answer": 11,
+    "unit": "ta",
+    "explanation": "14 - 3 = 11 ta.",
+    "hints": [
+      "Dastlab 14 ta bor edi, 3 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "14 - 3 = 11"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P024",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "medium",
+    "text": "Birinchi qutida 13 ta daftar bor. Ikkinchi qutida undan 6 ta ko‘p daftar bor. Ikkinchi qutida nechta daftar bor?",
+    "knownValues": [
+      "1-quti: 13 ta",
+      "Farqi: 6 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi daftar soni",
+    "ask": "Ikkinchi qutida nechta daftar bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "13 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+6 ta"
+        ]
+      ]
+    },
+    "equation": "x = 13 + 6",
+    "answer": 19,
+    "unit": "ta",
+    "explanation": "13 + 6 = 19 ta.",
+    "hints": [
+      "Ikkinchi qutida 6 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "13 + 6 = 19"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P025",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Jasurda 4 ta kitob bor edi. Unga yana 5 ta kitob berishdi. Jasurda jami nechta kitob bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 4 ta",
+      "Qo‘shildi: 5 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta kitob bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "4 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "5 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "4 + 5 = x",
+    "answer": 9,
+    "unit": "ta",
+    "explanation": "4 + 5 = 9 ta.",
+    "hints": [
+      "Dastlab 4 ta bor edi, yana 5 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "4 + 5 = 9"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P026",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Savatda bir nechta shar bor edi. Yana 7 ta shar solingach, jami 12 ta bo‘ldi. Dastlab nechta shar bo‘lgan?",
+    "knownValues": [
+      "Solindi: 7 ta",
+      "Jami: 12 ta"
+    ],
+    "unknown": "Dastlabki shar soni",
+    "ask": "Dastlab nechta shar bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "7 ta"
+        ],
+        [
+          "Jami",
+          "12 ta"
+        ]
+      ]
+    },
+    "equation": "x + 7 = 12",
+    "answer": 5,
+    "unit": "ta",
+    "explanation": "x + 7 = 12, demak x = 12 - 7 = 5 ta.",
+    "hints": [
+      "Jami 12 ta bo‘lgan, shundan 7 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "12 - 7 = 5"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "balloon"
+  },
+  {
+    "id": "P027",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "medium",
+    "text": "Stol ustida 14 ta gul bor edi. Sardor 12 tasini oldi. Stol ustida nechta gul qoldi?",
+    "knownValues": [
+      "Bor edi: 14 ta",
+      "Olindi: 12 ta"
+    ],
+    "unknown": "Qolgan gul soni",
+    "ask": "Nechta gul qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "14 ta"
+        ],
+        [
+          "Olindi",
+          "12 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "14 - 12 = x",
+    "answer": 2,
+    "unit": "ta",
+    "explanation": "14 - 12 = 2 ta.",
+    "hints": [
+      "Dastlab 14 ta bor edi, 12 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "14 - 12 = 2"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "flower"
+  },
+  {
+    "id": "P028",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "medium",
+    "text": "Birinchi qutida 11 ta qush bor. Ikkinchi qutida undan 6 ta ko‘p qush bor. Ikkinchi qutida nechta qush bor?",
+    "knownValues": [
+      "1-quti: 11 ta",
+      "Farqi: 6 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi qush soni",
+    "ask": "Ikkinchi qutida nechta qush bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "11 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+6 ta"
+        ]
+      ]
+    },
+    "equation": "x = 11 + 6",
+    "answer": 17,
+    "unit": "ta",
+    "explanation": "11 + 6 = 17 ta.",
+    "hints": [
+      "Ikkinchi qutida 6 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "11 + 6 = 17"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "bird"
+  },
+  {
+    "id": "P029",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Boburda 6 ta konfet bor edi. Unga yana 7 ta konfet berishdi. Boburda jami nechta konfet bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 6 ta",
+      "Qo‘shildi: 7 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta konfet bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "6 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "7 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "6 + 7 = x",
+    "answer": 13,
+    "unit": "ta",
+    "explanation": "6 + 7 = 13 ta.",
+    "hints": [
+      "Dastlab 6 ta bor edi, yana 7 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "6 + 7 = 13"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P030",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Savatda bir nechta o‘yinchoq bor edi. Yana 3 ta o‘yinchoq solingach, jami 8 ta bo‘ldi. Dastlab nechta o‘yinchoq bo‘lgan?",
+    "knownValues": [
+      "Solindi: 3 ta",
+      "Jami: 8 ta"
+    ],
+    "unknown": "Dastlabki o‘yinchoq soni",
+    "ask": "Dastlab nechta o‘yinchoq bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "3 ta"
+        ],
+        [
+          "Jami",
+          "8 ta"
+        ]
+      ]
+    },
+    "equation": "x + 3 = 8",
+    "answer": 5,
+    "unit": "ta",
+    "explanation": "x + 3 = 8, demak x = 8 - 3 = 5 ta.",
+    "hints": [
+      "Jami 8 ta bo‘lgan, shundan 3 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "8 - 3 = 5"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "toy"
+  },
+  {
+    "id": "P031",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "medium",
+    "text": "Stol ustida 13 ta olma bor edi. Ali 7 tasini oldi. Stol ustida nechta olma qoldi?",
+    "knownValues": [
+      "Bor edi: 13 ta",
+      "Olindi: 7 ta"
+    ],
+    "unknown": "Qolgan olma soni",
+    "ask": "Nechta olma qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "13 ta"
+        ],
+        [
+          "Olindi",
+          "7 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "13 - 7 = x",
+    "answer": 6,
+    "unit": "ta",
+    "explanation": "13 - 7 = 6 ta.",
+    "hints": [
+      "Dastlab 13 ta bor edi, 7 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "13 - 7 = 6"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P032",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "medium",
+    "text": "Birinchi qutida 7 ta nok bor. Ikkinchi qutida undan 3 ta ko‘p nok bor. Ikkinchi qutida nechta nok bor?",
+    "knownValues": [
+      "1-quti: 7 ta",
+      "Farqi: 3 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi nok soni",
+    "ask": "Ikkinchi qutida nechta nok bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "7 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+3 ta"
+        ]
+      ]
+    },
+    "equation": "x = 7 + 3",
+    "answer": 10,
+    "unit": "ta",
+    "explanation": "7 + 3 = 10 ta.",
+    "hints": [
+      "Ikkinchi qutida 3 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "7 + 3 = 10"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "fruit"
+  },
+  {
+    "id": "P033",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "hard",
+    "text": "Azizada 4 ta qalam bor edi. Unga yana 5 ta qalam berishdi. Azizada jami nechta qalam bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 4 ta",
+      "Qo‘shildi: 5 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta qalam bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "4 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "5 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "4 + 5 = x",
+    "answer": 9,
+    "unit": "ta",
+    "explanation": "4 + 5 = 9 ta.",
+    "hints": [
+      "Dastlab 4 ta bor edi, yana 5 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "4 + 5 = 9"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P034",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "hard",
+    "text": "Savatda bir nechta daftar bor edi. Yana 6 ta daftar solingach, jami 14 ta bo‘ldi. Dastlab nechta daftar bo‘lgan?",
+    "knownValues": [
+      "Solindi: 6 ta",
+      "Jami: 14 ta"
+    ],
+    "unknown": "Dastlabki daftar soni",
+    "ask": "Dastlab nechta daftar bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "6 ta"
+        ],
+        [
+          "Jami",
+          "14 ta"
+        ]
+      ]
+    },
+    "equation": "x + 6 = 14",
+    "answer": 8,
+    "unit": "ta",
+    "explanation": "x + 6 = 14, demak x = 14 - 6 = 8 ta.",
+    "hints": [
+      "Jami 14 ta bo‘lgan, shundan 6 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "14 - 6 = 8"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P035",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "hard",
+    "text": "Stol ustida 15 ta kitob bor edi. Jasur 5 tasini oldi. Stol ustida nechta kitob qoldi?",
+    "knownValues": [
+      "Bor edi: 15 ta",
+      "Olindi: 5 ta"
+    ],
+    "unknown": "Qolgan kitob soni",
+    "ask": "Nechta kitob qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "15 ta"
+        ],
+        [
+          "Olindi",
+          "5 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "15 - 5 = x",
+    "answer": 10,
+    "unit": "ta",
+    "explanation": "15 - 5 = 10 ta.",
+    "hints": [
+      "Dastlab 15 ta bor edi, 5 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "15 - 5 = 10"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P036",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "hard",
+    "text": "Birinchi qutida 11 ta shar bor. Ikkinchi qutida undan 4 ta ko‘p shar bor. Ikkinchi qutida nechta shar bor?",
+    "knownValues": [
+      "1-quti: 11 ta",
+      "Farqi: 4 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi shar soni",
+    "ask": "Ikkinchi qutida nechta shar bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "11 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+4 ta"
+        ]
+      ]
+    },
+    "equation": "x = 11 + 4",
+    "answer": 15,
+    "unit": "ta",
+    "explanation": "11 + 4 = 15 ta.",
+    "hints": [
+      "Ikkinchi qutida 4 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "11 + 4 = 15"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "balloon"
+  },
+  {
+    "id": "P037",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "hard",
+    "text": "Sardorda 6 ta gul bor edi. Unga yana 7 ta gul berishdi. Sardorda jami nechta gul bo‘ldi?",
+    "knownValues": [
+      "Dastlab: 6 ta",
+      "Qo‘shildi: 7 ta"
+    ],
+    "unknown": "Jami soni",
+    "ask": "Jami nechta gul bo‘ldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "6 ta"
+        ],
+        [
+          "Qo‘shildi",
+          "7 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "6 + 7 = x",
+    "answer": 13,
+    "unit": "ta",
+    "explanation": "6 + 7 = 13 ta.",
+    "hints": [
+      "Dastlab 6 ta bor edi, yana 7 ta qo‘shildi.",
+      "Qo‘shish amalidan foydalaning.",
+      "6 + 7 = 13"
+    ],
+    "distractors": [
+      "Rang: qizil",
+      "Kun: dushanba"
+    ],
+    "illustration": "flower"
+  },
+  {
+    "id": "P038",
+    "grade": 1,
+    "topic": "unknown_addend",
+    "difficulty": "hard",
+    "text": "Savatda bir nechta qush bor edi. Yana 8 ta qush solingach, jami 16 ta bo‘ldi. Dastlab nechta qush bo‘lgan?",
+    "knownValues": [
+      "Solindi: 8 ta",
+      "Jami: 16 ta"
+    ],
+    "unknown": "Dastlabki qush soni",
+    "ask": "Dastlab nechta qush bo‘lgan?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Solindi",
+          "8 ta"
+        ],
+        [
+          "Jami",
+          "16 ta"
+        ]
+      ]
+    },
+    "equation": "x + 8 = 16",
+    "answer": 8,
+    "unit": "ta",
+    "explanation": "x + 8 = 16, demak x = 16 - 8 = 8 ta.",
+    "hints": [
+      "Jami 16 ta bo‘lgan, shundan 8 ta keyin solingan.",
+      "Noma’lum qo‘shiluvchini topish uchun ayiring.",
+      "16 - 8 = 8"
+    ],
+    "distractors": [
+      "Savat: katta",
+      "Vaqt: 10 daqiqa"
+    ],
+    "illustration": "bird"
+  },
+  {
+    "id": "P039",
+    "grade": 1,
+    "topic": "unknown_subtrahend",
+    "difficulty": "hard",
+    "text": "Stol ustida 11 ta konfet bor edi. Bobur 7 tasini oldi. Stol ustida nechta konfet qoldi?",
+    "knownValues": [
+      "Bor edi: 11 ta",
+      "Olindi: 7 ta"
+    ],
+    "unknown": "Qolgan konfet soni",
+    "ask": "Nechta konfet qoldi?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "Bor edi",
+          "11 ta"
+        ],
+        [
+          "Olindi",
+          "7 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "11 - 7 = x",
+    "answer": 4,
+    "unit": "ta",
+    "explanation": "11 - 7 = 4 ta.",
+    "hints": [
+      "Dastlab 11 ta bor edi, 7 ta olindi.",
+      "Ayirish amalini bajaring.",
+      "11 - 7 = 4"
+    ],
+    "distractors": [
+      "Stol: yog‘och",
+      "Sinf: 1-sinf"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P040",
+    "grade": 1,
+    "topic": "compare",
+    "difficulty": "hard",
+    "text": "Birinchi qutida 8 ta o‘yinchoq bor. Ikkinchi qutida undan 6 ta ko‘p o‘yinchoq bor. Ikkinchi qutida nechta o‘yinchoq bor?",
+    "knownValues": [
+      "1-quti: 8 ta",
+      "Farqi: 6 ta ko‘p"
+    ],
+    "unknown": "2-qutidagi o‘yinchoq soni",
+    "ask": "Ikkinchi qutida nechta o‘yinchoq bor?",
+    "expectedTable": {
+      "template": "two_col_basic",
+      "rows": [
+        [
+          "1-quti",
+          "8 ta"
+        ],
+        [
+          "2-quti",
+          "? ta"
+        ],
+        [
+          "Farqi",
+          "+6 ta"
+        ]
+      ]
+    },
+    "equation": "x = 8 + 6",
+    "answer": 14,
+    "unit": "ta",
+    "explanation": "8 + 6 = 14 ta.",
+    "hints": [
+      "Ikkinchi qutida 6 ta ko‘p deyilgan.",
+      "Ko‘p bo‘lsa, qo‘shish kerak.",
+      "8 + 6 = 14"
+    ],
+    "distractors": [
+      "Quti: yashil",
+      "Narxi: 500 so‘m"
+    ],
+    "illustration": "toy"
+  },
+  {
+    "id": "P041",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "easy",
+    "text": "Qutida bir nechta daftar bor edi. 17 ta daftar olingach, qutida 2 ta qoldi. Dastlab qutida nechta daftar bo‘lgan?",
+    "knownValues": [
+      "Olindi: 17 ta",
+      "Qoldi: 2 ta"
+    ],
+    "unknown": "Dastlabki daftar soni",
+    "ask": "Dastlab nechta daftar bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "17 ta"
+        ],
+        [
+          "Qoldi",
+          "2 ta"
+        ]
+      ]
+    },
+    "equation": "x - 17 = 2",
+    "answer": 19,
+    "unit": "ta",
+    "explanation": "x - 17 = 2 => x = 2 + 17 = 19 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "2 + 17 = 19"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P042",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "easy",
+    "text": "Vali 35 ta kitob, Madina esa 17 ta kitob yig‘di. Vali Madinadan nechta ko‘p kitob yig‘gan?",
+    "knownValues": [
+      "Vali: 35 ta",
+      "Madina: 17 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Vali Madinadan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Vali",
+          "35 ta"
+        ],
+        [
+          "Madina",
+          "17 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "17 + x = 35",
+    "answer": 18,
+    "unit": "ta",
+    "explanation": "35 - 17 = 18 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "17 + x = 35 yoki 35 - 17.",
+      "35 - 17 = 18"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P043",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "easy",
+    "text": "Avtobusda 30 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 19 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 30 nafar",
+      "Qoldi: 19 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "30 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "19 nafar"
+        ]
+      ]
+    },
+    "equation": "30 - x = 19",
+    "answer": 11,
+    "unit": "nafar",
+    "explanation": "30 - x = 19 => x = 30 - 19 = 11 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "30 - x = 19",
+      "30 - 19 = 11"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "balloon"
+  },
+  {
+    "id": "P044",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Bog‘da 17 ta gul bor edi. Yana 10 ta keltirildi, keyin 4 ta tarqatildi. Bog‘da nechta gul qoldi?",
+    "knownValues": [
+      "Dastlab: 17 ta",
+      "Keltirildi: 10 ta",
+      "Tarqatildi: 4 ta"
+    ],
+    "unknown": "Qolgan gul soni",
+    "ask": "Bog‘da nechta gul qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "17 ta"
+        ],
+        [
+          "Keltirildi",
+          "+10 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-4 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "17 + 10 - 4 = x",
+    "answer": 23,
+    "unit": "ta",
+    "explanation": "(17 + 10) - 4 = 27 - 4 = 23 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 4 tani ayiring.",
+      "17 + 10 - 4 = 23"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "flower"
+  },
+  {
+    "id": "P045",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "easy",
+    "text": "Qutida bir nechta qush bor edi. 9 ta qush olingach, qutida 4 ta qoldi. Dastlab qutida nechta qush bo‘lgan?",
+    "knownValues": [
+      "Olindi: 9 ta",
+      "Qoldi: 4 ta"
+    ],
+    "unknown": "Dastlabki qush soni",
+    "ask": "Dastlab nechta qush bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "9 ta"
+        ],
+        [
+          "Qoldi",
+          "4 ta"
+        ]
+      ]
+    },
+    "equation": "x - 9 = 4",
+    "answer": 13,
+    "unit": "ta",
+    "explanation": "x - 9 = 4 => x = 4 + 9 = 13 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "4 + 9 = 13"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "bird"
+  },
+  {
+    "id": "P046",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "easy",
+    "text": "Dilnoza 45 ta konfet, Malika esa 16 ta konfet yig‘di. Dilnoza Malikadan nechta ko‘p konfet yig‘gan?",
+    "knownValues": [
+      "Dilnoza: 45 ta",
+      "Malika: 16 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Dilnoza Malikadan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dilnoza",
+          "45 ta"
+        ],
+        [
+          "Malika",
+          "16 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "16 + x = 45",
+    "answer": 29,
+    "unit": "ta",
+    "explanation": "45 - 16 = 29 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "16 + x = 45 yoki 45 - 16.",
+      "45 - 16 = 29"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P047",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "easy",
+    "text": "Avtobusda 26 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 18 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 26 nafar",
+      "Qoldi: 18 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "26 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "18 nafar"
+        ]
+      ]
+    },
+    "equation": "26 - x = 18",
+    "answer": 8,
+    "unit": "nafar",
+    "explanation": "26 - x = 18 => x = 26 - 18 = 8 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "26 - x = 18",
+      "26 - 18 = 8"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "toy"
+  },
+  {
+    "id": "P048",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Bog‘da 16 ta olma bor edi. Yana 14 ta keltirildi, keyin 9 ta tarqatildi. Bog‘da nechta olma qoldi?",
+    "knownValues": [
+      "Dastlab: 16 ta",
+      "Keltirildi: 14 ta",
+      "Tarqatildi: 9 ta"
+    ],
+    "unknown": "Qolgan olma soni",
+    "ask": "Bog‘da nechta olma qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "16 ta"
+        ],
+        [
+          "Keltirildi",
+          "+14 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-9 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "16 + 14 - 9 = x",
+    "answer": 21,
+    "unit": "ta",
+    "explanation": "(16 + 14) - 9 = 30 - 9 = 21 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 9 tani ayiring.",
+      "16 + 14 - 9 = 21"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P049",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "easy",
+    "text": "Qutida bir nechta nok bor edi. 9 ta nok olingach, qutida 23 ta qoldi. Dastlab qutida nechta nok bo‘lgan?",
+    "knownValues": [
+      "Olindi: 9 ta",
+      "Qoldi: 23 ta"
+    ],
+    "unknown": "Dastlabki nok soni",
+    "ask": "Dastlab nechta nok bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "9 ta"
+        ],
+        [
+          "Qoldi",
+          "23 ta"
+        ]
+      ]
+    },
+    "equation": "x - 9 = 23",
+    "answer": 32,
+    "unit": "ta",
+    "explanation": "x - 9 = 23 => x = 23 + 9 = 32 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "23 + 9 = 32"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "fruit"
+  },
+  {
+    "id": "P050",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "easy",
+    "text": "Zarina 56 ta qalam, Vali esa 16 ta qalam yig‘di. Zarina Validan nechta ko‘p qalam yig‘gan?",
+    "knownValues": [
+      "Zarina: 56 ta",
+      "Vali: 16 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Zarina Validan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Zarina",
+          "56 ta"
+        ],
+        [
+          "Vali",
+          "16 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "16 + x = 56",
+    "answer": 40,
+    "unit": "ta",
+    "explanation": "56 - 16 = 40 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "16 + x = 56 yoki 56 - 16.",
+      "56 - 16 = 40"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P051",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "easy",
+    "text": "Avtobusda 38 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 24 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 38 nafar",
+      "Qoldi: 24 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "38 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "24 nafar"
+        ]
+      ]
+    },
+    "equation": "38 - x = 24",
+    "answer": 14,
+    "unit": "nafar",
+    "explanation": "38 - x = 24 => x = 38 - 24 = 14 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "38 - x = 24",
+      "38 - 24 = 14"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P052",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "easy",
+    "text": "Bog‘da 14 ta kitob bor edi. Yana 9 ta keltirildi, keyin 6 ta tarqatildi. Bog‘da nechta kitob qoldi?",
+    "knownValues": [
+      "Dastlab: 14 ta",
+      "Keltirildi: 9 ta",
+      "Tarqatildi: 6 ta"
+    ],
+    "unknown": "Qolgan kitob soni",
+    "ask": "Bog‘da nechta kitob qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "14 ta"
+        ],
+        [
+          "Keltirildi",
+          "+9 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-6 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "14 + 9 - 6 = x",
+    "answer": 17,
+    "unit": "ta",
+    "explanation": "(14 + 9) - 6 = 23 - 6 = 17 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 6 tani ayiring.",
+      "14 + 9 - 6 = 17"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P053",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "easy",
+    "text": "Qutida bir nechta shar bor edi. 9 ta shar olingach, qutida 26 ta qoldi. Dastlab qutida nechta shar bo‘lgan?",
+    "knownValues": [
+      "Olindi: 9 ta",
+      "Qoldi: 26 ta"
+    ],
+    "unknown": "Dastlabki shar soni",
+    "ask": "Dastlab nechta shar bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "9 ta"
+        ],
+        [
+          "Qoldi",
+          "26 ta"
+        ]
+      ]
+    },
+    "equation": "x - 9 = 26",
+    "answer": 35,
+    "unit": "ta",
+    "explanation": "x - 9 = 26 => x = 26 + 9 = 35 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "26 + 9 = 35"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "balloon"
+  },
+  {
+    "id": "P054",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "easy",
+    "text": "Madina 60 ta gul, Dilnoza esa 18 ta gul yig‘di. Madina Dilnozadan nechta ko‘p gul yig‘gan?",
+    "knownValues": [
+      "Madina: 60 ta",
+      "Dilnoza: 18 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Madina Dilnozadan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Madina",
+          "60 ta"
+        ],
+        [
+          "Dilnoza",
+          "18 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "18 + x = 60",
+    "answer": 42,
+    "unit": "ta",
+    "explanation": "60 - 18 = 42 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "18 + x = 60 yoki 60 - 18.",
+      "60 - 18 = 42"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "flower"
+  },
+  {
+    "id": "P055",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "easy",
+    "text": "Avtobusda 26 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 10 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 26 nafar",
+      "Qoldi: 10 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "26 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "10 nafar"
+        ]
+      ]
+    },
+    "equation": "26 - x = 10",
+    "answer": 16,
+    "unit": "nafar",
+    "explanation": "26 - x = 10 => x = 26 - 10 = 16 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "26 - x = 10",
+      "26 - 10 = 16"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "bird"
+  },
+  {
+    "id": "P056",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Bog‘da 23 ta konfet bor edi. Yana 14 ta keltirildi, keyin 10 ta tarqatildi. Bog‘da nechta konfet qoldi?",
+    "knownValues": [
+      "Dastlab: 23 ta",
+      "Keltirildi: 14 ta",
+      "Tarqatildi: 10 ta"
+    ],
+    "unknown": "Qolgan konfet soni",
+    "ask": "Bog‘da nechta konfet qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "23 ta"
+        ],
+        [
+          "Keltirildi",
+          "+14 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-10 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "23 + 14 - 10 = x",
+    "answer": 27,
+    "unit": "ta",
+    "explanation": "(23 + 14) - 10 = 37 - 10 = 27 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 10 tani ayiring.",
+      "23 + 14 - 10 = 27"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P057",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "medium",
+    "text": "Qutida bir nechta o‘yinchoq bor edi. 11 ta o‘yinchoq olingach, qutida 8 ta qoldi. Dastlab qutida nechta o‘yinchoq bo‘lgan?",
+    "knownValues": [
+      "Olindi: 11 ta",
+      "Qoldi: 8 ta"
+    ],
+    "unknown": "Dastlabki o‘yinchoq soni",
+    "ask": "Dastlab nechta o‘yinchoq bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "11 ta"
+        ],
+        [
+          "Qoldi",
+          "8 ta"
+        ]
+      ]
+    },
+    "equation": "x - 11 = 8",
+    "answer": 19,
+    "unit": "ta",
+    "explanation": "x - 11 = 8 => x = 8 + 11 = 19 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "8 + 11 = 19"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "toy"
+  },
+  {
+    "id": "P058",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "medium",
+    "text": "Malika 33 ta olma, Zarina esa 18 ta olma yig‘di. Malika Zarinadan nechta ko‘p olma yig‘gan?",
+    "knownValues": [
+      "Malika: 33 ta",
+      "Zarina: 18 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Malika Zarinadan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Malika",
+          "33 ta"
+        ],
+        [
+          "Zarina",
+          "18 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "18 + x = 33",
+    "answer": 15,
+    "unit": "ta",
+    "explanation": "33 - 18 = 15 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "18 + x = 33 yoki 33 - 18.",
+      "33 - 18 = 15"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P059",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "medium",
+    "text": "Avtobusda 33 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 25 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 33 nafar",
+      "Qoldi: 25 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "33 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "25 nafar"
+        ]
+      ]
+    },
+    "equation": "33 - x = 25",
+    "answer": 8,
+    "unit": "nafar",
+    "explanation": "33 - x = 25 => x = 33 - 25 = 8 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "33 - x = 25",
+      "33 - 25 = 8"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "fruit"
+  },
+  {
+    "id": "P060",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Bog‘da 11 ta qalam bor edi. Yana 6 ta keltirildi, keyin 6 ta tarqatildi. Bog‘da nechta qalam qoldi?",
+    "knownValues": [
+      "Dastlab: 11 ta",
+      "Keltirildi: 6 ta",
+      "Tarqatildi: 6 ta"
+    ],
+    "unknown": "Qolgan qalam soni",
+    "ask": "Bog‘da nechta qalam qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "11 ta"
+        ],
+        [
+          "Keltirildi",
+          "+6 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-6 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "11 + 6 - 6 = x",
+    "answer": 11,
+    "unit": "ta",
+    "explanation": "(11 + 6) - 6 = 17 - 6 = 11 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 6 tani ayiring.",
+      "11 + 6 - 6 = 11"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P061",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "medium",
+    "text": "Qutida bir nechta daftar bor edi. 16 ta daftar olingach, qutida 1 ta qoldi. Dastlab qutida nechta daftar bo‘lgan?",
+    "knownValues": [
+      "Olindi: 16 ta",
+      "Qoldi: 1 ta"
+    ],
+    "unknown": "Dastlabki daftar soni",
+    "ask": "Dastlab nechta daftar bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "16 ta"
+        ],
+        [
+          "Qoldi",
+          "1 ta"
+        ]
+      ]
+    },
+    "equation": "x - 16 = 1",
+    "answer": 17,
+    "unit": "ta",
+    "explanation": "x - 16 = 1 => x = 1 + 16 = 17 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "1 + 16 = 17"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P062",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "medium",
+    "text": "Vali 52 ta kitob, Madina esa 19 ta kitob yig‘di. Vali Madinadan nechta ko‘p kitob yig‘gan?",
+    "knownValues": [
+      "Vali: 52 ta",
+      "Madina: 19 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Vali Madinadan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Vali",
+          "52 ta"
+        ],
+        [
+          "Madina",
+          "19 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "19 + x = 52",
+    "answer": 33,
+    "unit": "ta",
+    "explanation": "52 - 19 = 33 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "19 + x = 52 yoki 52 - 19.",
+      "52 - 19 = 33"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P063",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "medium",
+    "text": "Avtobusda 20 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 7 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 20 nafar",
+      "Qoldi: 7 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "20 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "7 nafar"
+        ]
+      ]
+    },
+    "equation": "20 - x = 7",
+    "answer": 13,
+    "unit": "nafar",
+    "explanation": "20 - x = 7 => x = 20 - 7 = 13 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "20 - x = 7",
+      "20 - 7 = 13"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "balloon"
+  },
+  {
+    "id": "P064",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Bog‘da 22 ta gul bor edi. Yana 14 ta keltirildi, keyin 11 ta tarqatildi. Bog‘da nechta gul qoldi?",
+    "knownValues": [
+      "Dastlab: 22 ta",
+      "Keltirildi: 14 ta",
+      "Tarqatildi: 11 ta"
+    ],
+    "unknown": "Qolgan gul soni",
+    "ask": "Bog‘da nechta gul qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "22 ta"
+        ],
+        [
+          "Keltirildi",
+          "+14 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-11 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "22 + 14 - 11 = x",
+    "answer": 25,
+    "unit": "ta",
+    "explanation": "(22 + 14) - 11 = 36 - 11 = 25 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 11 tani ayiring.",
+      "22 + 14 - 11 = 25"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "flower"
+  },
+  {
+    "id": "P065",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "medium",
+    "text": "Qutida bir nechta qush bor edi. 14 ta qush olingach, qutida 6 ta qoldi. Dastlab qutida nechta qush bo‘lgan?",
+    "knownValues": [
+      "Olindi: 14 ta",
+      "Qoldi: 6 ta"
+    ],
+    "unknown": "Dastlabki qush soni",
+    "ask": "Dastlab nechta qush bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "14 ta"
+        ],
+        [
+          "Qoldi",
+          "6 ta"
+        ]
+      ]
+    },
+    "equation": "x - 14 = 6",
+    "answer": 20,
+    "unit": "ta",
+    "explanation": "x - 14 = 6 => x = 6 + 14 = 20 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "6 + 14 = 20"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "bird"
+  },
+  {
+    "id": "P066",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "medium",
+    "text": "Dilnoza 60 ta konfet, Malika esa 23 ta konfet yig‘di. Dilnoza Malikadan nechta ko‘p konfet yig‘gan?",
+    "knownValues": [
+      "Dilnoza: 60 ta",
+      "Malika: 23 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Dilnoza Malikadan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dilnoza",
+          "60 ta"
+        ],
+        [
+          "Malika",
+          "23 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "23 + x = 60",
+    "answer": 37,
+    "unit": "ta",
+    "explanation": "60 - 23 = 37 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "23 + x = 60 yoki 60 - 23.",
+      "60 - 23 = 37"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P067",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "medium",
+    "text": "Avtobusda 18 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 10 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 18 nafar",
+      "Qoldi: 10 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "18 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "10 nafar"
+        ]
+      ]
+    },
+    "equation": "18 - x = 10",
+    "answer": 8,
+    "unit": "nafar",
+    "explanation": "18 - x = 10 => x = 18 - 10 = 8 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "18 - x = 10",
+      "18 - 10 = 8"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "toy"
+  },
+  {
+    "id": "P068",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Bog‘da 18 ta olma bor edi. Yana 10 ta keltirildi, keyin 5 ta tarqatildi. Bog‘da nechta olma qoldi?",
+    "knownValues": [
+      "Dastlab: 18 ta",
+      "Keltirildi: 10 ta",
+      "Tarqatildi: 5 ta"
+    ],
+    "unknown": "Qolgan olma soni",
+    "ask": "Bog‘da nechta olma qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "18 ta"
+        ],
+        [
+          "Keltirildi",
+          "+10 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-5 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "18 + 10 - 5 = x",
+    "answer": 23,
+    "unit": "ta",
+    "explanation": "(18 + 10) - 5 = 28 - 5 = 23 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 5 tani ayiring.",
+      "18 + 10 - 5 = 23"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P069",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "medium",
+    "text": "Qutida bir nechta nok bor edi. 10 ta nok olingach, qutida 15 ta qoldi. Dastlab qutida nechta nok bo‘lgan?",
+    "knownValues": [
+      "Olindi: 10 ta",
+      "Qoldi: 15 ta"
+    ],
+    "unknown": "Dastlabki nok soni",
+    "ask": "Dastlab nechta nok bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "10 ta"
+        ],
+        [
+          "Qoldi",
+          "15 ta"
+        ]
+      ]
+    },
+    "equation": "x - 10 = 15",
+    "answer": 25,
+    "unit": "ta",
+    "explanation": "x - 10 = 15 => x = 15 + 10 = 25 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "15 + 10 = 25"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "fruit"
+  },
+  {
+    "id": "P070",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "medium",
+    "text": "Zarina 35 ta qalam, Vali esa 17 ta qalam yig‘di. Zarina Validan nechta ko‘p qalam yig‘gan?",
+    "knownValues": [
+      "Zarina: 35 ta",
+      "Vali: 17 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Zarina Validan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Zarina",
+          "35 ta"
+        ],
+        [
+          "Vali",
+          "17 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "17 + x = 35",
+    "answer": 18,
+    "unit": "ta",
+    "explanation": "35 - 17 = 18 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "17 + x = 35 yoki 35 - 17.",
+      "35 - 17 = 18"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P071",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "medium",
+    "text": "Avtobusda 18 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 7 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 18 nafar",
+      "Qoldi: 7 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "18 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "7 nafar"
+        ]
+      ]
+    },
+    "equation": "18 - x = 7",
+    "answer": 11,
+    "unit": "nafar",
+    "explanation": "18 - x = 7 => x = 18 - 7 = 11 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "18 - x = 7",
+      "18 - 7 = 11"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P072",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "medium",
+    "text": "Bog‘da 15 ta kitob bor edi. Yana 13 ta keltirildi, keyin 5 ta tarqatildi. Bog‘da nechta kitob qoldi?",
+    "knownValues": [
+      "Dastlab: 15 ta",
+      "Keltirildi: 13 ta",
+      "Tarqatildi: 5 ta"
+    ],
+    "unknown": "Qolgan kitob soni",
+    "ask": "Bog‘da nechta kitob qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "15 ta"
+        ],
+        [
+          "Keltirildi",
+          "+13 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-5 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "15 + 13 - 5 = x",
+    "answer": 23,
+    "unit": "ta",
+    "explanation": "(15 + 13) - 5 = 28 - 5 = 23 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 5 tani ayiring.",
+      "15 + 13 - 5 = 23"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P073",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "hard",
+    "text": "Qutida bir nechta shar bor edi. 16 ta shar olingach, qutida 5 ta qoldi. Dastlab qutida nechta shar bo‘lgan?",
+    "knownValues": [
+      "Olindi: 16 ta",
+      "Qoldi: 5 ta"
+    ],
+    "unknown": "Dastlabki shar soni",
+    "ask": "Dastlab nechta shar bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "16 ta"
+        ],
+        [
+          "Qoldi",
+          "5 ta"
+        ]
+      ]
+    },
+    "equation": "x - 16 = 5",
+    "answer": 21,
+    "unit": "ta",
+    "explanation": "x - 16 = 5 => x = 5 + 16 = 21 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "5 + 16 = 21"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "balloon"
+  },
+  {
+    "id": "P074",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "hard",
+    "text": "Madina 57 ta gul, Dilnoza esa 19 ta gul yig‘di. Madina Dilnozadan nechta ko‘p gul yig‘gan?",
+    "knownValues": [
+      "Madina: 57 ta",
+      "Dilnoza: 19 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Madina Dilnozadan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Madina",
+          "57 ta"
+        ],
+        [
+          "Dilnoza",
+          "19 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "19 + x = 57",
+    "answer": 38,
+    "unit": "ta",
+    "explanation": "57 - 19 = 38 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "19 + x = 57 yoki 57 - 19.",
+      "57 - 19 = 38"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "flower"
+  },
+  {
+    "id": "P075",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "hard",
+    "text": "Avtobusda 24 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 15 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 24 nafar",
+      "Qoldi: 15 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "24 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "15 nafar"
+        ]
+      ]
+    },
+    "equation": "24 - x = 15",
+    "answer": 9,
+    "unit": "nafar",
+    "explanation": "24 - x = 15 => x = 24 - 15 = 9 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "24 - x = 15",
+      "24 - 15 = 9"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "bird"
+  },
+  {
+    "id": "P076",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "hard",
+    "text": "Bog‘da 21 ta konfet bor edi. Yana 7 ta keltirildi, keyin 12 ta tarqatildi. Bog‘da nechta konfet qoldi?",
+    "knownValues": [
+      "Dastlab: 21 ta",
+      "Keltirildi: 7 ta",
+      "Tarqatildi: 12 ta"
+    ],
+    "unknown": "Qolgan konfet soni",
+    "ask": "Bog‘da nechta konfet qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "21 ta"
+        ],
+        [
+          "Keltirildi",
+          "+7 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-12 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "21 + 7 - 12 = x",
+    "answer": 16,
+    "unit": "ta",
+    "explanation": "(21 + 7) - 12 = 28 - 12 = 16 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 12 tani ayiring.",
+      "21 + 7 - 12 = 16"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P077",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "hard",
+    "text": "Qutida bir nechta o‘yinchoq bor edi. 18 ta o‘yinchoq olingach, qutida 10 ta qoldi. Dastlab qutida nechta o‘yinchoq bo‘lgan?",
+    "knownValues": [
+      "Olindi: 18 ta",
+      "Qoldi: 10 ta"
+    ],
+    "unknown": "Dastlabki o‘yinchoq soni",
+    "ask": "Dastlab nechta o‘yinchoq bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "18 ta"
+        ],
+        [
+          "Qoldi",
+          "10 ta"
+        ]
+      ]
+    },
+    "equation": "x - 18 = 10",
+    "answer": 28,
+    "unit": "ta",
+    "explanation": "x - 18 = 10 => x = 10 + 18 = 28 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "10 + 18 = 28"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "toy"
+  },
+  {
+    "id": "P078",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "hard",
+    "text": "Malika 25 ta olma, Zarina esa 19 ta olma yig‘di. Malika Zarinadan nechta ko‘p olma yig‘gan?",
+    "knownValues": [
+      "Malika: 25 ta",
+      "Zarina: 19 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Malika Zarinadan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Malika",
+          "25 ta"
+        ],
+        [
+          "Zarina",
+          "19 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "19 + x = 25",
+    "answer": 6,
+    "unit": "ta",
+    "explanation": "25 - 19 = 6 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "19 + x = 25 yoki 25 - 19.",
+      "25 - 19 = 6"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P079",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "hard",
+    "text": "Avtobusda 28 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 14 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 28 nafar",
+      "Qoldi: 14 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "28 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "14 nafar"
+        ]
+      ]
+    },
+    "equation": "28 - x = 14",
+    "answer": 14,
+    "unit": "nafar",
+    "explanation": "28 - x = 14 => x = 28 - 14 = 14 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "28 - x = 14",
+      "28 - 14 = 14"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "fruit"
+  },
+  {
+    "id": "P080",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "hard",
+    "text": "Bog‘da 10 ta qalam bor edi. Yana 6 ta keltirildi, keyin 9 ta tarqatildi. Bog‘da nechta qalam qoldi?",
+    "knownValues": [
+      "Dastlab: 10 ta",
+      "Keltirildi: 6 ta",
+      "Tarqatildi: 9 ta"
+    ],
+    "unknown": "Qolgan qalam soni",
+    "ask": "Bog‘da nechta qalam qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "10 ta"
+        ],
+        [
+          "Keltirildi",
+          "+6 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-9 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "10 + 6 - 9 = x",
+    "answer": 7,
+    "unit": "ta",
+    "explanation": "(10 + 6) - 9 = 16 - 9 = 7 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 9 tani ayiring.",
+      "10 + 6 - 9 = 7"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P081",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "hard",
+    "text": "Qutida bir nechta daftar bor edi. 18 ta daftar olingach, qutida 3 ta qoldi. Dastlab qutida nechta daftar bo‘lgan?",
+    "knownValues": [
+      "Olindi: 18 ta",
+      "Qoldi: 3 ta"
+    ],
+    "unknown": "Dastlabki daftar soni",
+    "ask": "Dastlab nechta daftar bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "18 ta"
+        ],
+        [
+          "Qoldi",
+          "3 ta"
+        ]
+      ]
+    },
+    "equation": "x - 18 = 3",
+    "answer": 21,
+    "unit": "ta",
+    "explanation": "x - 18 = 3 => x = 3 + 18 = 21 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "3 + 18 = 21"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P082",
+    "grade": 2,
+    "topic": "compare",
+    "difficulty": "hard",
+    "text": "Vali 40 ta kitob, Madina esa 10 ta kitob yig‘di. Vali Madinadan nechta ko‘p kitob yig‘gan?",
+    "knownValues": [
+      "Vali: 40 ta",
+      "Madina: 10 ta"
+    ],
+    "unknown": "Orasidagi farq",
+    "ask": "Vali Madinadan nechta ko‘p yig‘gan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Vali",
+          "40 ta"
+        ],
+        [
+          "Madina",
+          "10 ta"
+        ],
+        [
+          "Farqi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "10 + x = 40",
+    "answer": 30,
+    "unit": "ta",
+    "explanation": "40 - 10 = 30 ta.",
+    "hints": [
+      "Farqni topish uchun kattasidan kichigini ayiring.",
+      "10 + x = 40 yoki 40 - 10.",
+      "40 - 10 = 30"
+    ],
+    "distractors": [
+      "Kun: shanba",
+      "Masofa: 2 km"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P083",
+    "grade": 2,
+    "topic": "unknown_subtrahend",
+    "difficulty": "hard",
+    "text": "Avtobusda 25 nafar yo‘lovchi bor edi. Bekatda bir nechta yo‘lovchi tushgach, 9 nafar yo‘lovchi qoldi. Nechta yo‘lovchi tushgan?",
+    "knownValues": [
+      "Bor edi: 25 nafar",
+      "Qoldi: 9 nafar"
+    ],
+    "unknown": "Tushgan yo‘lovchilar soni",
+    "ask": "Nechta yo‘lovchi tushgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Bor edi",
+          "25 nafar"
+        ],
+        [
+          "Tushdi",
+          "? nafar"
+        ],
+        [
+          "Qoldi",
+          "9 nafar"
+        ]
+      ]
+    },
+    "equation": "25 - x = 9",
+    "answer": 16,
+    "unit": "nafar",
+    "explanation": "25 - x = 9 => x = 25 - 9 = 16 nafar.",
+    "hints": [
+      "Noma’lum ayriluvchini topish uchun kamayuvchidan ayirmani ayiring.",
+      "25 - x = 9",
+      "25 - 9 = 16"
+    ],
+    "distractors": [
+      "Avtobus raqami: 14",
+      "Chipta: 2000 so‘m"
+    ],
+    "illustration": "balloon"
+  },
+  {
+    "id": "P084",
+    "grade": 2,
+    "topic": "unknown_addend",
+    "difficulty": "hard",
+    "text": "Bog‘da 12 ta gul bor edi. Yana 6 ta keltirildi, keyin 11 ta tarqatildi. Bog‘da nechta gul qoldi?",
+    "knownValues": [
+      "Dastlab: 12 ta",
+      "Keltirildi: 6 ta",
+      "Tarqatildi: 11 ta"
+    ],
+    "unknown": "Qolgan gul soni",
+    "ask": "Bog‘da nechta gul qoldi?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "12 ta"
+        ],
+        [
+          "Keltirildi",
+          "+6 ta"
+        ],
+        [
+          "Tarqatildi",
+          "-11 ta"
+        ],
+        [
+          "Qoldi",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "12 + 6 - 11 = x",
+    "answer": 7,
+    "unit": "ta",
+    "explanation": "(12 + 6) - 11 = 18 - 11 = 7 ta.",
+    "hints": [
+      "Avval jami nechta bo‘lganini toping.",
+      "Keyin 11 tani ayiring.",
+      "12 + 6 - 11 = 7"
+    ],
+    "distractors": [
+      "Ob-havo: iliq",
+      "Soat: 11:00"
+    ],
+    "illustration": "flower"
+  },
+  {
+    "id": "P085",
+    "grade": 2,
+    "topic": "unknown_minuend",
+    "difficulty": "hard",
+    "text": "Qutida bir nechta qush bor edi. 7 ta qush olingach, qutida 22 ta qoldi. Dastlab qutida nechta qush bo‘lgan?",
+    "knownValues": [
+      "Olindi: 7 ta",
+      "Qoldi: 22 ta"
+    ],
+    "unknown": "Dastlabki qush soni",
+    "ask": "Dastlab nechta qush bo‘lgan?",
+    "expectedTable": {
+      "template": "three_col_compare",
+      "rows": [
+        [
+          "Dastlab",
+          "? ta"
+        ],
+        [
+          "Olindi",
+          "7 ta"
+        ],
+        [
+          "Qoldi",
+          "22 ta"
+        ]
+      ]
+    },
+    "equation": "x - 7 = 22",
+    "answer": 29,
+    "unit": "ta",
+    "explanation": "x - 7 = 22 => x = 22 + 7 = 29 ta.",
+    "hints": [
+      "Dastlabki son olingan va qolganlar yig‘indisiga teng.",
+      "x - olingan = qolgan tenglamasini tuzing.",
+      "22 + 7 = 29"
+    ],
+    "distractors": [
+      "Do‘kon: markaziy",
+      "Hafta: 7 kun"
+    ],
+    "illustration": "bird"
+  },
+  {
+    "id": "P086",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "Har bir qutida 5 tadan daftar bor. Bir nechta qutida jami 20 ta daftar mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 5 ta",
+      "Jami: 20 ta"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "5 ta"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "20 ta"
+        ]
+      ]
+    },
+    "equation": "5 × x = 20",
+    "answer": 4,
+    "unit": "ta",
+    "explanation": "5 × x = 20 => x = 20 ÷ 5 = 4 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "5 × x = 20",
+      "20 ÷ 5 = 4"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P087",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "easy",
+    "text": "1 dona qalam 900 so‘m turadi. 7 dona qalam uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 900 so‘m",
+      "Miqdori: 7 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "900 so‘m"
+        ],
+        [
+          "Miqdori",
+          "7 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "900 × 7 = x",
+    "answer": 6300,
+    "unit": "so‘m",
+    "explanation": "900 × 7 = 6300 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "900 × 7 = 6300"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P088",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "24 kg olma bir nechta o‘quvchiga 4 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 24 kg",
+      "Har biriga: 4 kg"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "24 kg"
+        ],
+        [
+          "Har biriga",
+          "4 kg"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "24 ÷ x = 4",
+    "answer": 6,
+    "unit": "nafar",
+    "explanation": "24 ÷ x = 4 => x = 24 ÷ 4 = 6 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "24 ÷ x = 4",
+      "24 ÷ 4 = 6"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P089",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "Maktab kutubxonasida 7 ta javonda 8 tadan konfet va stol ustida yana 11 ta konfet bor. Jami nechta konfet bor?",
+    "knownValues": [
+      "Javonlar: 7 ta × 8 ta",
+      "Stolda: 11 ta"
+    ],
+    "unknown": "Jami konfet soni",
+    "ask": "Jami nechta konfet bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "7 × 8"
+        ],
+        [
+          "Stolda",
+          "11 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "7 × 8 + 11 = x",
+    "answer": 67,
+    "unit": "ta",
+    "explanation": "7 × 8 + 11 = 56 + 11 = 67 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "7 × 8 natijasiga 11 ni qo‘shing.",
+      "56 + 11 = 67"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P090",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "Har bir qutida 5 tadan kitob bor. Bir nechta qutida jami 35 ta kitob mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 5 ta",
+      "Jami: 35 ta"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "5 ta"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "35 ta"
+        ]
+      ]
+    },
+    "equation": "5 × x = 35",
+    "answer": 7,
+    "unit": "ta",
+    "explanation": "5 × x = 35 => x = 35 ÷ 5 = 7 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "5 × x = 35",
+      "35 ÷ 5 = 7"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P091",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "easy",
+    "text": "1 dona stul 500 so‘m turadi. 8 dona stul uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 500 so‘m",
+      "Miqdori: 8 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "500 so‘m"
+        ],
+        [
+          "Miqdori",
+          "8 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "500 × 8 = x",
+    "answer": 4000,
+    "unit": "so‘m",
+    "explanation": "500 × 8 = 4000 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "500 × 8 = 4000"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "chair"
+  },
+  {
+    "id": "P092",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "35 ta daftar bir nechta o‘quvchiga 5 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 35 ta",
+      "Har biriga: 5 ta"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "35 ta"
+        ],
+        [
+          "Har biriga",
+          "5 ta"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "35 ÷ x = 5",
+    "answer": 7,
+    "unit": "nafar",
+    "explanation": "35 ÷ x = 5 => x = 35 ÷ 5 = 7 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "35 ÷ x = 5",
+      "35 ÷ 5 = 7"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P093",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "Maktab kutubxonasida 8 ta javonda 9 tadan qalam va stol ustida yana 10 ta qalam bor. Jami nechta qalam bor?",
+    "knownValues": [
+      "Javonlar: 8 ta × 9 ta",
+      "Stolda: 10 ta"
+    ],
+    "unknown": "Jami qalam soni",
+    "ask": "Jami nechta qalam bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "8 × 9"
+        ],
+        [
+          "Stolda",
+          "10 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "8 × 9 + 10 = x",
+    "answer": 82,
+    "unit": "ta",
+    "explanation": "8 × 9 + 10 = 72 + 10 = 82 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "8 × 9 natijasiga 10 ni qo‘shing.",
+      "72 + 10 = 82"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P094",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "Har bir qutida 7 tadan olma bor. Bir nechta qutida jami 49 kg olma mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 7 kg",
+      "Jami: 49 kg"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "7 kg"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "49 kg"
+        ]
+      ]
+    },
+    "equation": "7 × x = 49",
+    "answer": 7,
+    "unit": "ta",
+    "explanation": "7 × x = 49 => x = 49 ÷ 7 = 7 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "7 × x = 49",
+      "49 ÷ 7 = 7"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P095",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "easy",
+    "text": "1 dona konfet 900 so‘m turadi. 3 dona konfet uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 900 so‘m",
+      "Miqdori: 3 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "900 so‘m"
+        ],
+        [
+          "Miqdori",
+          "3 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "900 × 3 = x",
+    "answer": 2700,
+    "unit": "so‘m",
+    "explanation": "900 × 3 = 2700 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "900 × 3 = 2700"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P096",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "20 ta kitob bir nechta o‘quvchiga 4 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 20 ta",
+      "Har biriga: 4 ta"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "20 ta"
+        ],
+        [
+          "Har biriga",
+          "4 ta"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "20 ÷ x = 4",
+    "answer": 5,
+    "unit": "nafar",
+    "explanation": "20 ÷ x = 4 => x = 20 ÷ 4 = 5 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "20 ÷ x = 4",
+      "20 ÷ 4 = 5"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P097",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "Maktab kutubxonasida 3 ta javonda 6 tadan stul va stol ustida yana 5 ta stul bor. Jami nechta stul bor?",
+    "knownValues": [
+      "Javonlar: 3 ta × 6 ta",
+      "Stolda: 5 ta"
+    ],
+    "unknown": "Jami stul soni",
+    "ask": "Jami nechta stul bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "3 × 6"
+        ],
+        [
+          "Stolda",
+          "5 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "3 × 6 + 5 = x",
+    "answer": 23,
+    "unit": "ta",
+    "explanation": "3 × 6 + 5 = 18 + 5 = 23 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "3 × 6 natijasiga 5 ni qo‘shing.",
+      "18 + 5 = 23"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "chair"
+  },
+  {
+    "id": "P098",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "easy",
+    "text": "Har bir qutida 8 tadan daftar bor. Bir nechta qutida jami 56 ta daftar mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 8 ta",
+      "Jami: 56 ta"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "8 ta"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "56 ta"
+        ]
+      ]
+    },
+    "equation": "8 × x = 56",
+    "answer": 7,
+    "unit": "ta",
+    "explanation": "8 × x = 56 => x = 56 ÷ 8 = 7 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "8 × x = 56",
+      "56 ÷ 8 = 7"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P099",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "easy",
+    "text": "1 dona qalam 500 so‘m turadi. 7 dona qalam uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 500 so‘m",
+      "Miqdori: 7 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "500 so‘m"
+        ],
+        [
+          "Miqdori",
+          "7 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "500 × 7 = x",
+    "answer": 3500,
+    "unit": "so‘m",
+    "explanation": "500 × 7 = 3500 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "500 × 7 = 3500"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P100",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "16 kg olma bir nechta o‘quvchiga 4 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 16 kg",
+      "Har biriga: 4 kg"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "16 kg"
+        ],
+        [
+          "Har biriga",
+          "4 kg"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "16 ÷ x = 4",
+    "answer": 4,
+    "unit": "nafar",
+    "explanation": "16 ÷ x = 4 => x = 16 ÷ 4 = 4 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "16 ÷ x = 4",
+      "16 ÷ 4 = 4"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P101",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "Maktab kutubxonasida 3 ta javonda 9 tadan konfet va stol ustida yana 15 ta konfet bor. Jami nechta konfet bor?",
+    "knownValues": [
+      "Javonlar: 3 ta × 9 ta",
+      "Stolda: 15 ta"
+    ],
+    "unknown": "Jami konfet soni",
+    "ask": "Jami nechta konfet bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "3 × 9"
+        ],
+        [
+          "Stolda",
+          "15 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "3 × 9 + 15 = x",
+    "answer": 42,
+    "unit": "ta",
+    "explanation": "3 × 9 + 15 = 27 + 15 = 42 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "3 × 9 natijasiga 15 ni qo‘shing.",
+      "27 + 15 = 42"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P102",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "Har bir qutida 4 tadan kitob bor. Bir nechta qutida jami 16 ta kitob mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 4 ta",
+      "Jami: 16 ta"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "4 ta"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "16 ta"
+        ]
+      ]
+    },
+    "equation": "4 × x = 16",
+    "answer": 4,
+    "unit": "ta",
+    "explanation": "4 × x = 16 => x = 16 ÷ 4 = 4 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "4 × x = 16",
+      "16 ÷ 4 = 4"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P103",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "medium",
+    "text": "1 dona stul 300 so‘m turadi. 3 dona stul uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 300 so‘m",
+      "Miqdori: 3 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "300 so‘m"
+        ],
+        [
+          "Miqdori",
+          "3 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "300 × 3 = x",
+    "answer": 900,
+    "unit": "so‘m",
+    "explanation": "300 × 3 = 900 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "300 × 3 = 900"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "chair"
+  },
+  {
+    "id": "P104",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "20 ta daftar bir nechta o‘quvchiga 5 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 20 ta",
+      "Har biriga: 5 ta"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "20 ta"
+        ],
+        [
+          "Har biriga",
+          "5 ta"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "20 ÷ x = 5",
+    "answer": 4,
+    "unit": "nafar",
+    "explanation": "20 ÷ x = 5 => x = 20 ÷ 5 = 4 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "20 ÷ x = 5",
+      "20 ÷ 5 = 4"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P105",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "Maktab kutubxonasida 7 ta javonda 5 tadan qalam va stol ustida yana 9 ta qalam bor. Jami nechta qalam bor?",
+    "knownValues": [
+      "Javonlar: 7 ta × 5 ta",
+      "Stolda: 9 ta"
+    ],
+    "unknown": "Jami qalam soni",
+    "ask": "Jami nechta qalam bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "7 × 5"
+        ],
+        [
+          "Stolda",
+          "9 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "7 × 5 + 9 = x",
+    "answer": 44,
+    "unit": "ta",
+    "explanation": "7 × 5 + 9 = 35 + 9 = 44 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "7 × 5 natijasiga 9 ni qo‘shing.",
+      "35 + 9 = 44"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P106",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "Har bir qutida 9 tadan olma bor. Bir nechta qutida jami 54 kg olma mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 9 kg",
+      "Jami: 54 kg"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "9 kg"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "54 kg"
+        ]
+      ]
+    },
+    "equation": "9 × x = 54",
+    "answer": 6,
+    "unit": "ta",
+    "explanation": "9 × x = 54 => x = 54 ÷ 9 = 6 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "9 × x = 54",
+      "54 ÷ 9 = 6"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P107",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "medium",
+    "text": "1 dona konfet 500 so‘m turadi. 7 dona konfet uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 500 so‘m",
+      "Miqdori: 7 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "500 so‘m"
+        ],
+        [
+          "Miqdori",
+          "7 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "500 × 7 = x",
+    "answer": 3500,
+    "unit": "so‘m",
+    "explanation": "500 × 7 = 3500 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "500 × 7 = 3500"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P108",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "36 ta kitob bir nechta o‘quvchiga 4 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 36 ta",
+      "Har biriga: 4 ta"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "36 ta"
+        ],
+        [
+          "Har biriga",
+          "4 ta"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "36 ÷ x = 4",
+    "answer": 9,
+    "unit": "nafar",
+    "explanation": "36 ÷ x = 4 => x = 36 ÷ 4 = 9 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "36 ÷ x = 4",
+      "36 ÷ 4 = 9"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P109",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "Maktab kutubxonasida 7 ta javonda 8 tadan stul va stol ustida yana 12 ta stul bor. Jami nechta stul bor?",
+    "knownValues": [
+      "Javonlar: 7 ta × 8 ta",
+      "Stolda: 12 ta"
+    ],
+    "unknown": "Jami stul soni",
+    "ask": "Jami nechta stul bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "7 × 8"
+        ],
+        [
+          "Stolda",
+          "12 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "7 × 8 + 12 = x",
+    "answer": 68,
+    "unit": "ta",
+    "explanation": "7 × 8 + 12 = 56 + 12 = 68 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "7 × 8 natijasiga 12 ni qo‘shing.",
+      "56 + 12 = 68"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "chair"
+  },
+  {
+    "id": "P110",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "Har bir qutida 5 tadan daftar bor. Bir nechta qutida jami 45 ta daftar mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 5 ta",
+      "Jami: 45 ta"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "5 ta"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "45 ta"
+        ]
+      ]
+    },
+    "equation": "5 × x = 45",
+    "answer": 9,
+    "unit": "ta",
+    "explanation": "5 × x = 45 => x = 45 ÷ 5 = 9 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "5 × x = 45",
+      "45 ÷ 5 = 9"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P111",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "medium",
+    "text": "1 dona qalam 900 so‘m turadi. 6 dona qalam uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 900 so‘m",
+      "Miqdori: 6 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "900 so‘m"
+        ],
+        [
+          "Miqdori",
+          "6 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "900 × 6 = x",
+    "answer": 5400,
+    "unit": "so‘m",
+    "explanation": "900 × 6 = 5400 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "900 × 6 = 5400"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P112",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "16 kg olma bir nechta o‘quvchiga 4 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 16 kg",
+      "Har biriga: 4 kg"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "16 kg"
+        ],
+        [
+          "Har biriga",
+          "4 kg"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "16 ÷ x = 4",
+    "answer": 4,
+    "unit": "nafar",
+    "explanation": "16 ÷ x = 4 => x = 16 ÷ 4 = 4 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "16 ÷ x = 4",
+      "16 ÷ 4 = 4"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P113",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "Maktab kutubxonasida 3 ta javonda 9 tadan konfet va stol ustida yana 11 ta konfet bor. Jami nechta konfet bor?",
+    "knownValues": [
+      "Javonlar: 3 ta × 9 ta",
+      "Stolda: 11 ta"
+    ],
+    "unknown": "Jami konfet soni",
+    "ask": "Jami nechta konfet bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "3 × 9"
+        ],
+        [
+          "Stolda",
+          "11 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "3 × 9 + 11 = x",
+    "answer": 38,
+    "unit": "ta",
+    "explanation": "3 × 9 + 11 = 27 + 11 = 38 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "3 × 9 natijasiga 11 ni qo‘shing.",
+      "27 + 11 = 38"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P114",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "Har bir qutida 6 tadan kitob bor. Bir nechta qutida jami 36 ta kitob mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 6 ta",
+      "Jami: 36 ta"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "6 ta"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "36 ta"
+        ]
+      ]
+    },
+    "equation": "6 × x = 36",
+    "answer": 6,
+    "unit": "ta",
+    "explanation": "6 × x = 36 => x = 36 ÷ 6 = 6 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "6 × x = 36",
+      "36 ÷ 6 = 6"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P115",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "medium",
+    "text": "1 dona stul 800 so‘m turadi. 6 dona stul uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 800 so‘m",
+      "Miqdori: 6 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "800 so‘m"
+        ],
+        [
+          "Miqdori",
+          "6 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "800 × 6 = x",
+    "answer": 4800,
+    "unit": "so‘m",
+    "explanation": "800 × 6 = 4800 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "800 × 6 = 4800"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "chair"
+  },
+  {
+    "id": "P116",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "32 ta daftar bir nechta o‘quvchiga 8 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 32 ta",
+      "Har biriga: 8 ta"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "32 ta"
+        ],
+        [
+          "Har biriga",
+          "8 ta"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "32 ÷ x = 8",
+    "answer": 4,
+    "unit": "nafar",
+    "explanation": "32 ÷ x = 8 => x = 32 ÷ 8 = 4 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "32 ÷ x = 8",
+      "32 ÷ 8 = 4"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P117",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "medium",
+    "text": "Maktab kutubxonasida 8 ta javonda 9 tadan qalam va stol ustida yana 15 ta qalam bor. Jami nechta qalam bor?",
+    "knownValues": [
+      "Javonlar: 8 ta × 9 ta",
+      "Stolda: 15 ta"
+    ],
+    "unknown": "Jami qalam soni",
+    "ask": "Jami nechta qalam bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "8 × 9"
+        ],
+        [
+          "Stolda",
+          "15 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "8 × 9 + 15 = x",
+    "answer": 87,
+    "unit": "ta",
+    "explanation": "8 × 9 + 15 = 72 + 15 = 87 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "8 × 9 natijasiga 15 ni qo‘shing.",
+      "72 + 15 = 87"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P118",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "Har bir qutida 4 tadan olma bor. Bir nechta qutida jami 12 kg olma mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 4 kg",
+      "Jami: 12 kg"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "4 kg"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "12 kg"
+        ]
+      ]
+    },
+    "equation": "4 × x = 12",
+    "answer": 3,
+    "unit": "ta",
+    "explanation": "4 × x = 12 => x = 12 ÷ 4 = 3 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "4 × x = 12",
+      "12 ÷ 4 = 3"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P119",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "hard",
+    "text": "1 dona konfet 800 so‘m turadi. 8 dona konfet uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 800 so‘m",
+      "Miqdori: 8 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "800 so‘m"
+        ],
+        [
+          "Miqdori",
+          "8 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "800 × 8 = x",
+    "answer": 6400,
+    "unit": "so‘m",
+    "explanation": "800 × 8 = 6400 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "800 × 8 = 6400"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P120",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "20 ta kitob bir nechta o‘quvchiga 5 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 20 ta",
+      "Har biriga: 5 ta"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "20 ta"
+        ],
+        [
+          "Har biriga",
+          "5 ta"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "20 ÷ x = 5",
+    "answer": 4,
+    "unit": "nafar",
+    "explanation": "20 ÷ x = 5 => x = 20 ÷ 5 = 4 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "20 ÷ x = 5",
+      "20 ÷ 5 = 4"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P121",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "Maktab kutubxonasida 4 ta javonda 5 tadan stul va stol ustida yana 8 ta stul bor. Jami nechta stul bor?",
+    "knownValues": [
+      "Javonlar: 4 ta × 5 ta",
+      "Stolda: 8 ta"
+    ],
+    "unknown": "Jami stul soni",
+    "ask": "Jami nechta stul bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "4 × 5"
+        ],
+        [
+          "Stolda",
+          "8 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "4 × 5 + 8 = x",
+    "answer": 28,
+    "unit": "ta",
+    "explanation": "4 × 5 + 8 = 20 + 8 = 28 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "4 × 5 natijasiga 8 ni qo‘shing.",
+      "20 + 8 = 28"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "chair"
+  },
+  {
+    "id": "P122",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "Har bir qutida 8 tadan daftar bor. Bir nechta qutida jami 48 ta daftar mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 8 ta",
+      "Jami: 48 ta"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "8 ta"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "48 ta"
+        ]
+      ]
+    },
+    "equation": "8 × x = 48",
+    "answer": 6,
+    "unit": "ta",
+    "explanation": "8 × x = 48 => x = 48 ÷ 8 = 6 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "8 × x = 48",
+      "48 ÷ 8 = 6"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P123",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "hard",
+    "text": "1 dona qalam 400 so‘m turadi. 6 dona qalam uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 400 so‘m",
+      "Miqdori: 6 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "400 so‘m"
+        ],
+        [
+          "Miqdori",
+          "6 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "400 × 6 = x",
+    "answer": 2400,
+    "unit": "so‘m",
+    "explanation": "400 × 6 = 2400 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "400 × 6 = 2400"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P124",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "24 kg olma bir nechta o‘quvchiga 4 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 24 kg",
+      "Har biriga: 4 kg"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "24 kg"
+        ],
+        [
+          "Har biriga",
+          "4 kg"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "24 ÷ x = 4",
+    "answer": 6,
+    "unit": "nafar",
+    "explanation": "24 ÷ x = 4 => x = 24 ÷ 4 = 6 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "24 ÷ x = 4",
+      "24 ÷ 4 = 6"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P125",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "Maktab kutubxonasida 6 ta javonda 5 tadan konfet va stol ustida yana 6 ta konfet bor. Jami nechta konfet bor?",
+    "knownValues": [
+      "Javonlar: 6 ta × 5 ta",
+      "Stolda: 6 ta"
+    ],
+    "unknown": "Jami konfet soni",
+    "ask": "Jami nechta konfet bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "6 × 5"
+        ],
+        [
+          "Stolda",
+          "6 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "6 × 5 + 6 = x",
+    "answer": 36,
+    "unit": "ta",
+    "explanation": "6 × 5 + 6 = 30 + 6 = 36 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "6 × 5 natijasiga 6 ni qo‘shing.",
+      "30 + 6 = 36"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "candy"
+  },
+  {
+    "id": "P126",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "Har bir qutida 7 tadan kitob bor. Bir nechta qutida jami 63 ta kitob mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 7 ta",
+      "Jami: 63 ta"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "7 ta"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "63 ta"
+        ]
+      ]
+    },
+    "equation": "7 × x = 63",
+    "answer": 9,
+    "unit": "ta",
+    "explanation": "7 × x = 63 => x = 63 ÷ 7 = 9 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "7 × x = 63",
+      "63 ÷ 7 = 9"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P127",
+    "grade": 3,
+    "topic": "price",
+    "difficulty": "hard",
+    "text": "1 dona stul 300 so‘m turadi. 3 dona stul uchun qancha pul to‘lash kerak?",
+    "knownValues": [
+      "Narxi: 300 so‘m",
+      "Miqdori: 3 dona"
+    ],
+    "unknown": "Umumiy qiymat",
+    "ask": "Qancha pul to‘lash kerak?",
+    "expectedTable": {
+      "template": "price_qty_total",
+      "rows": [
+        [
+          "1 dona narxi",
+          "300 so‘m"
+        ],
+        [
+          "Miqdori",
+          "3 dona"
+        ],
+        [
+          "Umumiy qiymat",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "300 × 3 = x",
+    "answer": 900,
+    "unit": "so‘m",
+    "explanation": "300 × 3 = 900 so‘m.",
+    "hints": [
+      "Narx × Miqdor = Umumiy qiymat.",
+      "Jadvalga narx va miqdorni yozing.",
+      "300 × 3 = 900"
+    ],
+    "distractors": [
+      "Do‘kon: Maktab bozori",
+      "Chegirma: yo‘q"
+    ],
+    "illustration": "chair"
+  },
+  {
+    "id": "P128",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "64 ta daftar bir nechta o‘quvchiga 8 tadan teng bo‘lib berildi. Nechta o‘quvchiga berilgan?",
+    "knownValues": [
+      "Jami: 64 ta",
+      "Har biriga: 8 ta"
+    ],
+    "unknown": "O‘quvchilar soni",
+    "ask": "Nechta o‘quvchiga berilgan?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Jami",
+          "64 ta"
+        ],
+        [
+          "Har biriga",
+          "8 ta"
+        ],
+        [
+          "O‘quvchilar",
+          "? nafar"
+        ]
+      ]
+    },
+    "equation": "64 ÷ x = 8",
+    "answer": 8,
+    "unit": "nafar",
+    "explanation": "64 ÷ x = 8 => x = 64 ÷ 8 = 8 nafar.",
+    "hints": [
+      "Jami sonni har biriga tushadigan miqdorga bo‘ling.",
+      "64 ÷ x = 8",
+      "64 ÷ 8 = 8"
+    ],
+    "distractors": [
+      "Sinf: 3-B",
+      "Ustoz: Dildora opa"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P129",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "Maktab kutubxonasida 3 ta javonda 4 tadan qalam va stol ustida yana 8 ta qalam bor. Jami nechta qalam bor?",
+    "knownValues": [
+      "Javonlar: 3 ta × 4 ta",
+      "Stolda: 8 ta"
+    ],
+    "unknown": "Jami qalam soni",
+    "ask": "Jami nechta qalam bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "Javonlarda",
+          "3 × 4"
+        ],
+        [
+          "Stolda",
+          "8 ta"
+        ],
+        [
+          "Jami",
+          "? ta"
+        ]
+      ]
+    },
+    "equation": "3 × 4 + 8 = x",
+    "answer": 20,
+    "unit": "ta",
+    "explanation": "3 × 4 + 8 = 12 + 8 = 20 ta.",
+    "hints": [
+      "Avval ko‘paytirishni bajaring.",
+      "3 × 4 natijasiga 8 ni qo‘shing.",
+      "12 + 8 = 20"
+    ],
+    "distractors": [
+      "Kutubxona: 2-qavat",
+      "Soat: 14:00"
+    ],
+    "illustration": "pencil"
+  },
+  {
+    "id": "P130",
+    "grade": 3,
+    "topic": "mul_div",
+    "difficulty": "hard",
+    "text": "Har bir qutida 5 tadan olma bor. Bir nechta qutida jami 30 kg olma mavjud. Nechta quti bor?",
+    "knownValues": [
+      "1 qutida: 5 kg",
+      "Jami: 30 kg"
+    ],
+    "unknown": "Qutilar soni",
+    "ask": "Nechta quti bor?",
+    "expectedTable": {
+      "template": "mul_div_table",
+      "rows": [
+        [
+          "1 qutida",
+          "5 kg"
+        ],
+        [
+          "Qutilar soni",
+          "? ta"
+        ],
+        [
+          "Jami",
+          "30 kg"
+        ]
+      ]
+    },
+    "equation": "5 × x = 30",
+    "answer": 6,
+    "unit": "ta",
+    "explanation": "5 × x = 30 => x = 30 ÷ 5 = 6 ta.",
+    "hints": [
+      "Noma’lum ko‘paytuvchini topish uchun bo‘lish kerak.",
+      "5 × x = 30",
+      "30 ÷ 5 = 6"
+    ],
+    "distractors": [
+      "Quti rangi: ko‘k",
+      "Og‘irligi: 1 kg"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P131",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "easy",
+    "text": "Avtomobil 1 soatda 60 km yo‘l bosadi. Shu tezlik bilan 5 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 60 km/soat",
+      "Vaqt: 5 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "5 soat"
+        ],
+        [
+          "Tezlik",
+          "60 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "60 × 5 = x",
+    "answer": 300,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 60 × 5 = 300 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "60 × 5 = 300"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "car"
+  },
+  {
+    "id": "P132",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "easy",
+    "text": "Poyezd 300 km masofani 50 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 300 km",
+      "Tezlik: 50 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "50 km/soat"
+        ],
+        [
+          "Masofa",
+          "300 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "50 × x = 300",
+    "answer": 6,
+    "unit": "soat",
+    "explanation": "50 × x = 300 => x = 300 ÷ 50 = 6 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "50 × x = 300",
+      "300 ÷ 50 = 6"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "train"
+  },
+  {
+    "id": "P133",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "easy",
+    "text": "Bir nechta savatning har birida 3 kg dan olma bor edi. Yana 10 kg olma qo‘shilgach, jami 25 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 3 kg",
+      "Qo‘shildi: 10 kg",
+      "Jami: 25 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "3 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "10 kg"
+        ],
+        [
+          "Jami",
+          "25 kg"
+        ]
+      ]
+    },
+    "equation": "3 × x + 10 = 25",
+    "answer": 5,
+    "unit": "ta",
+    "explanation": "3 × x + 10 = 25 => 3 × x = 15 => x = 5 ta.",
+    "hints": [
+      "Avval jami 25 kg dan 10 kg ni ayiring.",
+      "Keyin natijani 3 ga bo‘ling.",
+      "(25 - 10) ÷ 3 = 5"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P134",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "easy",
+    "text": "1 dona daftar 400 so‘m turadi. Aziza 5 ta, Madina esa 4 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 400 so‘m",
+      "Aziza: 5 ta",
+      "Madina: 4 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "5 ta"
+        ],
+        [
+          "Madina",
+          "4 ta"
+        ],
+        [
+          "1 dona narxi",
+          "400 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "400 × (5 + 4) = x",
+    "answer": 3600,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 5 + 4 = 9 ta. Jami to‘lov: 400 × 9 = 3600 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 400 so‘mga ko‘paytiring.",
+      "400 × (5 + 4) = 3600"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P135",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "easy",
+    "text": "Poyezd 1 soatda 90 km yo‘l bosadi. Shu tezlik bilan 5 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 90 km/soat",
+      "Vaqt: 5 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "5 soat"
+        ],
+        [
+          "Tezlik",
+          "90 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "90 × 5 = x",
+    "answer": 450,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 90 × 5 = 450 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "90 × 5 = 450"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "train"
+  },
+  {
+    "id": "P136",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "easy",
+    "text": "Velosipedchi 360 km masofani 60 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 360 km",
+      "Tezlik: 60 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "60 km/soat"
+        ],
+        [
+          "Masofa",
+          "360 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "60 × x = 360",
+    "answer": 6,
+    "unit": "soat",
+    "explanation": "60 × x = 360 => x = 360 ÷ 60 = 6 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "60 × x = 360",
+      "360 ÷ 60 = 6"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "bike"
+  },
+  {
+    "id": "P137",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "easy",
+    "text": "Bir nechta savatning har birida 5 kg dan olma bor edi. Yana 6 kg olma qo‘shilgach, jami 86 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 5 kg",
+      "Qo‘shildi: 6 kg",
+      "Jami: 86 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "5 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "6 kg"
+        ],
+        [
+          "Jami",
+          "86 kg"
+        ]
+      ]
+    },
+    "equation": "5 × x + 6 = 86",
+    "answer": 16,
+    "unit": "ta",
+    "explanation": "5 × x + 6 = 86 => 5 × x = 80 => x = 16 ta.",
+    "hints": [
+      "Avval jami 86 kg dan 6 kg ni ayiring.",
+      "Keyin natijani 5 ga bo‘ling.",
+      "(86 - 6) ÷ 5 = 16"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P138",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "easy",
+    "text": "1 dona daftar 500 so‘m turadi. Aziza 4 ta, Madina esa 3 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 500 so‘m",
+      "Aziza: 4 ta",
+      "Madina: 3 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "4 ta"
+        ],
+        [
+          "Madina",
+          "3 ta"
+        ],
+        [
+          "1 dona narxi",
+          "500 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "500 × (4 + 3) = x",
+    "answer": 3500,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 4 + 3 = 7 ta. Jami to‘lov: 500 × 7 = 3500 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 500 so‘mga ko‘paytiring.",
+      "500 × (4 + 3) = 3500"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P139",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "easy",
+    "text": "Velosipedchi 1 soatda 12 km yo‘l bosadi. Shu tezlik bilan 6 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 12 km/soat",
+      "Vaqt: 6 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "6 soat"
+        ],
+        [
+          "Tezlik",
+          "12 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "12 × 6 = x",
+    "answer": 72,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 12 × 6 = 72 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "12 × 6 = 72"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "bike"
+  },
+  {
+    "id": "P140",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "easy",
+    "text": "Avtomobil 240 km masofani 80 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 240 km",
+      "Tezlik: 80 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "80 km/soat"
+        ],
+        [
+          "Masofa",
+          "240 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "80 × x = 240",
+    "answer": 3,
+    "unit": "soat",
+    "explanation": "80 × x = 240 => x = 240 ÷ 80 = 3 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "80 × x = 240",
+      "240 ÷ 80 = 3"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "car"
+  },
+  {
+    "id": "P141",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "easy",
+    "text": "Bir nechta savatning har birida 4 kg dan olma bor edi. Yana 4 kg olma qo‘shilgach, jami 68 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 4 kg",
+      "Qo‘shildi: 4 kg",
+      "Jami: 68 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "4 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "4 kg"
+        ],
+        [
+          "Jami",
+          "68 kg"
+        ]
+      ]
+    },
+    "equation": "4 × x + 4 = 68",
+    "answer": 16,
+    "unit": "ta",
+    "explanation": "4 × x + 4 = 68 => 4 × x = 64 => x = 16 ta.",
+    "hints": [
+      "Avval jami 68 kg dan 4 kg ni ayiring.",
+      "Keyin natijani 4 ga bo‘ling.",
+      "(68 - 4) ÷ 4 = 16"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P142",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "easy",
+    "text": "1 dona daftar 400 so‘m turadi. Aziza 5 ta, Madina esa 3 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 400 so‘m",
+      "Aziza: 5 ta",
+      "Madina: 3 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "5 ta"
+        ],
+        [
+          "Madina",
+          "3 ta"
+        ],
+        [
+          "1 dona narxi",
+          "400 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "400 × (5 + 3) = x",
+    "answer": 3200,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 5 + 3 = 8 ta. Jami to‘lov: 400 × 8 = 3200 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 400 so‘mga ko‘paytiring.",
+      "400 × (5 + 3) = 3200"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P143",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "easy",
+    "text": "Avtomobil 1 soatda 30 km yo‘l bosadi. Shu tezlik bilan 6 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 30 km/soat",
+      "Vaqt: 6 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "6 soat"
+        ],
+        [
+          "Tezlik",
+          "30 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "30 × 6 = x",
+    "answer": 180,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 30 × 6 = 180 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "30 × 6 = 180"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "car"
+  },
+  {
+    "id": "P144",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "easy",
+    "text": "Poyezd 160 km masofani 40 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 160 km",
+      "Tezlik: 40 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "40 km/soat"
+        ],
+        [
+          "Masofa",
+          "160 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "40 × x = 160",
+    "answer": 4,
+    "unit": "soat",
+    "explanation": "40 × x = 160 => x = 160 ÷ 40 = 4 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "40 × x = 160",
+      "160 ÷ 40 = 4"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "train"
+  },
+  {
+    "id": "P145",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "medium",
+    "text": "Bir nechta savatning har birida 2 kg dan olma bor edi. Yana 14 kg olma qo‘shilgach, jami 26 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 2 kg",
+      "Qo‘shildi: 14 kg",
+      "Jami: 26 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "2 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "14 kg"
+        ],
+        [
+          "Jami",
+          "26 kg"
+        ]
+      ]
+    },
+    "equation": "2 × x + 14 = 26",
+    "answer": 6,
+    "unit": "ta",
+    "explanation": "2 × x + 14 = 26 => 2 × x = 12 => x = 6 ta.",
+    "hints": [
+      "Avval jami 26 kg dan 14 kg ni ayiring.",
+      "Keyin natijani 2 ga bo‘ling.",
+      "(26 - 14) ÷ 2 = 6"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P146",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "medium",
+    "text": "1 dona daftar 500 so‘m turadi. Aziza 5 ta, Madina esa 2 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 500 so‘m",
+      "Aziza: 5 ta",
+      "Madina: 2 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "5 ta"
+        ],
+        [
+          "Madina",
+          "2 ta"
+        ],
+        [
+          "1 dona narxi",
+          "500 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "500 × (5 + 2) = x",
+    "answer": 3500,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 5 + 2 = 7 ta. Jami to‘lov: 500 × 7 = 3500 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 500 so‘mga ko‘paytiring.",
+      "500 × (5 + 2) = 3500"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P147",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Poyezd 1 soatda 70 km yo‘l bosadi. Shu tezlik bilan 3 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 70 km/soat",
+      "Vaqt: 3 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "3 soat"
+        ],
+        [
+          "Tezlik",
+          "70 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "70 × 3 = x",
+    "answer": 210,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 70 × 3 = 210 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "70 × 3 = 210"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "train"
+  },
+  {
+    "id": "P148",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Velosipedchi 560 km masofani 80 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 560 km",
+      "Tezlik: 80 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "80 km/soat"
+        ],
+        [
+          "Masofa",
+          "560 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "80 × x = 560",
+    "answer": 7,
+    "unit": "soat",
+    "explanation": "80 × x = 560 => x = 560 ÷ 80 = 7 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "80 × x = 560",
+      "560 ÷ 80 = 7"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "bike"
+  },
+  {
+    "id": "P149",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "medium",
+    "text": "Bir nechta savatning har birida 2 kg dan olma bor edi. Yana 10 kg olma qo‘shilgach, jami 20 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 2 kg",
+      "Qo‘shildi: 10 kg",
+      "Jami: 20 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "2 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "10 kg"
+        ],
+        [
+          "Jami",
+          "20 kg"
+        ]
+      ]
+    },
+    "equation": "2 × x + 10 = 20",
+    "answer": 5,
+    "unit": "ta",
+    "explanation": "2 × x + 10 = 20 => 2 × x = 10 => x = 5 ta.",
+    "hints": [
+      "Avval jami 20 kg dan 10 kg ni ayiring.",
+      "Keyin natijani 2 ga bo‘ling.",
+      "(20 - 10) ÷ 2 = 5"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P150",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "medium",
+    "text": "1 dona daftar 900 so‘m turadi. Aziza 4 ta, Madina esa 4 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 900 so‘m",
+      "Aziza: 4 ta",
+      "Madina: 4 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "4 ta"
+        ],
+        [
+          "Madina",
+          "4 ta"
+        ],
+        [
+          "1 dona narxi",
+          "900 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "900 × (4 + 4) = x",
+    "answer": 7200,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 4 + 4 = 8 ta. Jami to‘lov: 900 × 8 = 7200 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 900 so‘mga ko‘paytiring.",
+      "900 × (4 + 4) = 7200"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P151",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Velosipedchi 1 soatda 15 km yo‘l bosadi. Shu tezlik bilan 4 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 15 km/soat",
+      "Vaqt: 4 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "4 soat"
+        ],
+        [
+          "Tezlik",
+          "15 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "15 × 4 = x",
+    "answer": 60,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 15 × 4 = 60 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "15 × 4 = 60"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "bike"
+  },
+  {
+    "id": "P152",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Avtomobil 250 km masofani 50 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 250 km",
+      "Tezlik: 50 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "50 km/soat"
+        ],
+        [
+          "Masofa",
+          "250 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "50 × x = 250",
+    "answer": 5,
+    "unit": "soat",
+    "explanation": "50 × x = 250 => x = 250 ÷ 50 = 5 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "50 × x = 250",
+      "250 ÷ 50 = 5"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "car"
+  },
+  {
+    "id": "P153",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "medium",
+    "text": "Bir nechta savatning har birida 3 kg dan olma bor edi. Yana 14 kg olma qo‘shilgach, jami 47 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 3 kg",
+      "Qo‘shildi: 14 kg",
+      "Jami: 47 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "3 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "14 kg"
+        ],
+        [
+          "Jami",
+          "47 kg"
+        ]
+      ]
+    },
+    "equation": "3 × x + 14 = 47",
+    "answer": 11,
+    "unit": "ta",
+    "explanation": "3 × x + 14 = 47 => 3 × x = 33 => x = 11 ta.",
+    "hints": [
+      "Avval jami 47 kg dan 14 kg ni ayiring.",
+      "Keyin natijani 3 ga bo‘ling.",
+      "(47 - 14) ÷ 3 = 11"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P154",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "medium",
+    "text": "1 dona daftar 900 so‘m turadi. Aziza 4 ta, Madina esa 5 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 900 so‘m",
+      "Aziza: 4 ta",
+      "Madina: 5 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "4 ta"
+        ],
+        [
+          "Madina",
+          "5 ta"
+        ],
+        [
+          "1 dona narxi",
+          "900 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "900 × (4 + 5) = x",
+    "answer": 8100,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 4 + 5 = 9 ta. Jami to‘lov: 900 × 9 = 8100 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 900 so‘mga ko‘paytiring.",
+      "900 × (4 + 5) = 8100"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P155",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Avtomobil 1 soatda 50 km yo‘l bosadi. Shu tezlik bilan 2 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 50 km/soat",
+      "Vaqt: 2 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "2 soat"
+        ],
+        [
+          "Tezlik",
+          "50 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "50 × 2 = x",
+    "answer": 100,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 50 × 2 = 100 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "50 × 2 = 100"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "car"
+  },
+  {
+    "id": "P156",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Poyezd 240 km masofani 40 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 240 km",
+      "Tezlik: 40 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "40 km/soat"
+        ],
+        [
+          "Masofa",
+          "240 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "40 × x = 240",
+    "answer": 6,
+    "unit": "soat",
+    "explanation": "40 × x = 240 => x = 240 ÷ 40 = 6 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "40 × x = 240",
+      "240 ÷ 40 = 6"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "train"
+  },
+  {
+    "id": "P157",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "medium",
+    "text": "Bir nechta savatning har birida 2 kg dan olma bor edi. Yana 5 kg olma qo‘shilgach, jami 33 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 2 kg",
+      "Qo‘shildi: 5 kg",
+      "Jami: 33 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "2 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "5 kg"
+        ],
+        [
+          "Jami",
+          "33 kg"
+        ]
+      ]
+    },
+    "equation": "2 × x + 5 = 33",
+    "answer": 14,
+    "unit": "ta",
+    "explanation": "2 × x + 5 = 33 => 2 × x = 28 => x = 14 ta.",
+    "hints": [
+      "Avval jami 33 kg dan 5 kg ni ayiring.",
+      "Keyin natijani 2 ga bo‘ling.",
+      "(33 - 5) ÷ 2 = 14"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P158",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "medium",
+    "text": "1 dona daftar 800 so‘m turadi. Aziza 3 ta, Madina esa 4 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 800 so‘m",
+      "Aziza: 3 ta",
+      "Madina: 4 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "3 ta"
+        ],
+        [
+          "Madina",
+          "4 ta"
+        ],
+        [
+          "1 dona narxi",
+          "800 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "800 × (3 + 4) = x",
+    "answer": 5600,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 3 + 4 = 7 ta. Jami to‘lov: 800 × 7 = 5600 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 800 so‘mga ko‘paytiring.",
+      "800 × (3 + 4) = 5600"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P159",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Poyezd 1 soatda 40 km yo‘l bosadi. Shu tezlik bilan 4 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 40 km/soat",
+      "Vaqt: 4 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "4 soat"
+        ],
+        [
+          "Tezlik",
+          "40 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "40 × 4 = x",
+    "answer": 160,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 40 × 4 = 160 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "40 × 4 = 160"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "train"
+  },
+  {
+    "id": "P160",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Velosipedchi 160 km masofani 40 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 160 km",
+      "Tezlik: 40 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "40 km/soat"
+        ],
+        [
+          "Masofa",
+          "160 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "40 × x = 160",
+    "answer": 4,
+    "unit": "soat",
+    "explanation": "40 × x = 160 => x = 160 ÷ 40 = 4 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "40 × x = 160",
+      "160 ÷ 40 = 4"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "bike"
+  },
+  {
+    "id": "P161",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "medium",
+    "text": "Bir nechta savatning har birida 4 kg dan olma bor edi. Yana 6 kg olma qo‘shilgach, jami 46 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 4 kg",
+      "Qo‘shildi: 6 kg",
+      "Jami: 46 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "4 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "6 kg"
+        ],
+        [
+          "Jami",
+          "46 kg"
+        ]
+      ]
+    },
+    "equation": "4 × x + 6 = 46",
+    "answer": 10,
+    "unit": "ta",
+    "explanation": "4 × x + 6 = 46 => 4 × x = 40 => x = 10 ta.",
+    "hints": [
+      "Avval jami 46 kg dan 6 kg ni ayiring.",
+      "Keyin natijani 4 ga bo‘ling.",
+      "(46 - 6) ÷ 4 = 10"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P162",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "medium",
+    "text": "1 dona daftar 700 so‘m turadi. Aziza 4 ta, Madina esa 2 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 700 so‘m",
+      "Aziza: 4 ta",
+      "Madina: 2 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "4 ta"
+        ],
+        [
+          "Madina",
+          "2 ta"
+        ],
+        [
+          "1 dona narxi",
+          "700 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "700 × (4 + 2) = x",
+    "answer": 4200,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 4 + 2 = 6 ta. Jami to‘lov: 700 × 6 = 4200 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 700 so‘mga ko‘paytiring.",
+      "700 × (4 + 2) = 4200"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P163",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Velosipedchi 1 soatda 20 km yo‘l bosadi. Shu tezlik bilan 4 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 20 km/soat",
+      "Vaqt: 4 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "4 soat"
+        ],
+        [
+          "Tezlik",
+          "20 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "20 × 4 = x",
+    "answer": 80,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 20 × 4 = 80 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "20 × 4 = 80"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "bike"
+  },
+  {
+    "id": "P164",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "medium",
+    "text": "Avtomobil 160 km masofani 40 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 160 km",
+      "Tezlik: 40 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "40 km/soat"
+        ],
+        [
+          "Masofa",
+          "160 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "40 × x = 160",
+    "answer": 4,
+    "unit": "soat",
+    "explanation": "40 × x = 160 => x = 160 ÷ 40 = 4 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "40 × x = 160",
+      "160 ÷ 40 = 4"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "car"
+  },
+  {
+    "id": "P165",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "hard",
+    "text": "Bir nechta savatning har birida 2 kg dan olma bor edi. Yana 5 kg olma qo‘shilgach, jami 23 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 2 kg",
+      "Qo‘shildi: 5 kg",
+      "Jami: 23 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "2 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "5 kg"
+        ],
+        [
+          "Jami",
+          "23 kg"
+        ]
+      ]
+    },
+    "equation": "2 × x + 5 = 23",
+    "answer": 9,
+    "unit": "ta",
+    "explanation": "2 × x + 5 = 23 => 2 × x = 18 => x = 9 ta.",
+    "hints": [
+      "Avval jami 23 kg dan 5 kg ni ayiring.",
+      "Keyin natijani 2 ga bo‘ling.",
+      "(23 - 5) ÷ 2 = 9"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P166",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "hard",
+    "text": "1 dona daftar 900 so‘m turadi. Aziza 3 ta, Madina esa 4 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 900 so‘m",
+      "Aziza: 3 ta",
+      "Madina: 4 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "3 ta"
+        ],
+        [
+          "Madina",
+          "4 ta"
+        ],
+        [
+          "1 dona narxi",
+          "900 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "900 × (3 + 4) = x",
+    "answer": 6300,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 3 + 4 = 7 ta. Jami to‘lov: 900 × 7 = 6300 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 900 so‘mga ko‘paytiring.",
+      "900 × (3 + 4) = 6300"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P167",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "hard",
+    "text": "Avtomobil 1 soatda 50 km yo‘l bosadi. Shu tezlik bilan 6 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 50 km/soat",
+      "Vaqt: 6 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "6 soat"
+        ],
+        [
+          "Tezlik",
+          "50 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "50 × 6 = x",
+    "answer": 300,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 50 × 6 = 300 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "50 × 6 = 300"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "car"
+  },
+  {
+    "id": "P168",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "hard",
+    "text": "Poyezd 250 km masofani 50 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 250 km",
+      "Tezlik: 50 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "50 km/soat"
+        ],
+        [
+          "Masofa",
+          "250 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "50 × x = 250",
+    "answer": 5,
+    "unit": "soat",
+    "explanation": "50 × x = 250 => x = 250 ÷ 50 = 5 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "50 × x = 250",
+      "250 ÷ 50 = 5"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "train"
+  },
+  {
+    "id": "P169",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "hard",
+    "text": "Bir nechta savatning har birida 4 kg dan olma bor edi. Yana 12 kg olma qo‘shilgach, jami 44 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 4 kg",
+      "Qo‘shildi: 12 kg",
+      "Jami: 44 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "4 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "12 kg"
+        ],
+        [
+          "Jami",
+          "44 kg"
+        ]
+      ]
+    },
+    "equation": "4 × x + 12 = 44",
+    "answer": 8,
+    "unit": "ta",
+    "explanation": "4 × x + 12 = 44 => 4 × x = 32 => x = 8 ta.",
+    "hints": [
+      "Avval jami 44 kg dan 12 kg ni ayiring.",
+      "Keyin natijani 4 ga bo‘ling.",
+      "(44 - 12) ÷ 4 = 8"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P170",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "hard",
+    "text": "1 dona daftar 700 so‘m turadi. Aziza 4 ta, Madina esa 2 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 700 so‘m",
+      "Aziza: 4 ta",
+      "Madina: 2 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "4 ta"
+        ],
+        [
+          "Madina",
+          "2 ta"
+        ],
+        [
+          "1 dona narxi",
+          "700 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "700 × (4 + 2) = x",
+    "answer": 4200,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 4 + 2 = 6 ta. Jami to‘lov: 700 × 6 = 4200 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 700 so‘mga ko‘paytiring.",
+      "700 × (4 + 2) = 4200"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P171",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "hard",
+    "text": "Poyezd 1 soatda 30 km yo‘l bosadi. Shu tezlik bilan 5 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 30 km/soat",
+      "Vaqt: 5 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "5 soat"
+        ],
+        [
+          "Tezlik",
+          "30 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "30 × 5 = x",
+    "answer": 150,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 30 × 5 = 150 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "30 × 5 = 150"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "train"
+  },
+  {
+    "id": "P172",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "hard",
+    "text": "Velosipedchi 180 km masofani 60 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 180 km",
+      "Tezlik: 60 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "60 km/soat"
+        ],
+        [
+          "Masofa",
+          "180 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "60 × x = 180",
+    "answer": 3,
+    "unit": "soat",
+    "explanation": "60 × x = 180 => x = 180 ÷ 60 = 3 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "60 × x = 180",
+      "180 ÷ 60 = 3"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "bike"
+  },
+  {
+    "id": "P173",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "hard",
+    "text": "Bir nechta savatning har birida 4 kg dan olma bor edi. Yana 6 kg olma qo‘shilgach, jami 26 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 4 kg",
+      "Qo‘shildi: 6 kg",
+      "Jami: 26 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "4 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "6 kg"
+        ],
+        [
+          "Jami",
+          "26 kg"
+        ]
+      ]
+    },
+    "equation": "4 × x + 6 = 26",
+    "answer": 5,
+    "unit": "ta",
+    "explanation": "4 × x + 6 = 26 => 4 × x = 20 => x = 5 ta.",
+    "hints": [
+      "Avval jami 26 kg dan 6 kg ni ayiring.",
+      "Keyin natijani 4 ga bo‘ling.",
+      "(26 - 6) ÷ 4 = 5"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P174",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "hard",
+    "text": "1 dona daftar 900 so‘m turadi. Aziza 4 ta, Madina esa 3 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 900 so‘m",
+      "Aziza: 4 ta",
+      "Madina: 3 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "4 ta"
+        ],
+        [
+          "Madina",
+          "3 ta"
+        ],
+        [
+          "1 dona narxi",
+          "900 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "900 × (4 + 3) = x",
+    "answer": 6300,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 4 + 3 = 7 ta. Jami to‘lov: 900 × 7 = 6300 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 900 so‘mga ko‘paytiring.",
+      "900 × (4 + 3) = 6300"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P175",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "hard",
+    "text": "Velosipedchi 1 soatda 19 km yo‘l bosadi. Shu tezlik bilan 6 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 19 km/soat",
+      "Vaqt: 6 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "6 soat"
+        ],
+        [
+          "Tezlik",
+          "19 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "19 × 6 = x",
+    "answer": 114,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 19 × 6 = 114 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "19 × 6 = 114"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "bike"
+  },
+  {
+    "id": "P176",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "hard",
+    "text": "Avtomobil 490 km masofani 70 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 490 km",
+      "Tezlik: 70 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "70 km/soat"
+        ],
+        [
+          "Masofa",
+          "490 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "70 × x = 490",
+    "answer": 7,
+    "unit": "soat",
+    "explanation": "70 × x = 490 => x = 490 ÷ 70 = 7 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "70 × x = 490",
+      "490 ÷ 70 = 7"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "car"
+  },
+  {
+    "id": "P177",
+    "grade": 4,
+    "topic": "equation_complex",
+    "difficulty": "hard",
+    "text": "Bir nechta savatning har birida 2 kg dan olma bor edi. Yana 5 kg olma qo‘shilgach, jami 15 kg olma bo‘ldi. Nechta savat bo‘lgan?",
+    "knownValues": [
+      "Har savatda: 2 kg",
+      "Qo‘shildi: 5 kg",
+      "Jami: 15 kg"
+    ],
+    "unknown": "Savatlar soni",
+    "ask": "Nechta savat bo‘lgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Har savatda",
+          "2 kg"
+        ],
+        [
+          "Savatlar",
+          "? ta"
+        ],
+        [
+          "Qo‘shildi",
+          "5 kg"
+        ],
+        [
+          "Jami",
+          "15 kg"
+        ]
+      ]
+    },
+    "equation": "2 × x + 5 = 15",
+    "answer": 5,
+    "unit": "ta",
+    "explanation": "2 × x + 5 = 15 => 2 × x = 10 => x = 5 ta.",
+    "hints": [
+      "Avval jami 15 kg dan 5 kg ni ayiring.",
+      "Keyin natijani 2 ga bo‘ling.",
+      "(15 - 5) ÷ 2 = 5"
+    ],
+    "distractors": [
+      "Bog‘bon: Olim aka",
+      "Kuz fasli"
+    ],
+    "illustration": "apple"
+  },
+  {
+    "id": "P178",
+    "grade": 4,
+    "topic": "price",
+    "difficulty": "hard",
+    "text": "1 dona daftar 900 so‘m turadi. Aziza 3 ta, Madina esa 2 ta daftar sotib oldi. Ular birgalikda qancha pul to‘lashgan?",
+    "knownValues": [
+      "1 dona: 900 so‘m",
+      "Aziza: 3 ta",
+      "Madina: 2 ta"
+    ],
+    "unknown": "Jami to‘lov",
+    "ask": "Birgalikda qancha pul to‘lashgan?",
+    "expectedTable": {
+      "template": "multi_object",
+      "rows": [
+        [
+          "Aziza",
+          "3 ta"
+        ],
+        [
+          "Madina",
+          "2 ta"
+        ],
+        [
+          "1 dona narxi",
+          "900 so‘m"
+        ],
+        [
+          "Jami to‘lov",
+          "? so‘m"
+        ]
+      ]
+    },
+    "equation": "900 × (3 + 2) = x",
+    "answer": 4500,
+    "unit": "so‘m",
+    "explanation": "Jami daftarlar: 3 + 2 = 5 ta. Jami to‘lov: 900 × 5 = 4500 so‘m.",
+    "hints": [
+      "Avval ikkalasi jami nechta daftar olganini toping.",
+      "Keyin 900 so‘mga ko‘paytiring.",
+      "900 × (3 + 2) = 4500"
+    ],
+    "distractors": [
+      "Rasta: 2-qator",
+      "Qalam: 3 ta"
+    ],
+    "illustration": "book"
+  },
+  {
+    "id": "P179",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "hard",
+    "text": "Avtomobil 1 soatda 90 km yo‘l bosadi. Shu tezlik bilan 4 soatda qancha masofa bosadi?",
+    "knownValues": [
+      "Tezlik: 90 km/soat",
+      "Vaqt: 4 soat"
+    ],
+    "unknown": "Masofa (km)",
+    "ask": "Qancha masofa bosadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Vaqt",
+          "4 soat"
+        ],
+        [
+          "Tezlik",
+          "90 km/soat"
+        ],
+        [
+          "Masofa",
+          "? km"
+        ]
+      ]
+    },
+    "equation": "90 × 4 = x",
+    "answer": 360,
+    "unit": "km",
+    "explanation": "Masofa = Tezlik × Vaqt = 90 × 4 = 360 km.",
+    "hints": [
+      "Tezlik va vaqt orasidagi bog‘lanishni eslang.",
+      "Masofa = Tezlik × Vaqt.",
+      "90 × 4 = 360"
+    ],
+    "distractors": [
+      "Yo‘l: tekis",
+      "Rang: oq"
+    ],
+    "illustration": "car"
+  },
+  {
+    "id": "P180",
+    "grade": 4,
+    "topic": "motion",
+    "difficulty": "hard",
+    "text": "Poyezd 560 km masofani 80 km/soat tezlik bilan necha soatda bosib o‘tadi?",
+    "knownValues": [
+      "Masofa: 560 km",
+      "Tezlik: 80 km/soat"
+    ],
+    "unknown": "Vaqt (soat)",
+    "ask": "Necha soatda bosib o‘tadi?",
+    "expectedTable": {
+      "template": "speed_time_dist",
+      "rows": [
+        [
+          "Tezlik",
+          "80 km/soat"
+        ],
+        [
+          "Masofa",
+          "560 km"
+        ],
+        [
+          "Vaqt",
+          "? soat"
+        ]
+      ]
+    },
+    "equation": "80 × x = 560",
+    "answer": 7,
+    "unit": "soat",
+    "explanation": "80 × x = 560 => x = 560 ÷ 80 = 7 soat.",
+    "hints": [
+      "Vaqtni topish uchun masofani tezlikka bo‘ling.",
+      "80 × x = 560",
+      "560 ÷ 80 = 7"
+    ],
+    "distractors": [
+      "Bekat: 3 ta",
+      "Kun: juma"
+    ],
+    "illustration": "train"
+  }
+]

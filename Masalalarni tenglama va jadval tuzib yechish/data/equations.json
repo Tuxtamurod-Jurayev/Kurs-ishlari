@@ -1,0 +1,60 @@
+{
+  "blocks": {
+    "variable": ["x"],
+    "operators": ["+", "-", "×", "÷"],
+    "equals": ["="],
+    "parens": ["(", ")"]
+  },
+  "errorCases": [
+    {
+      "id": "ERR01",
+      "problemText": "Savatchada bir nechta olma bor edi. Yana 9 ta olma solindi va jami 17 ta bo'ldi. Dastlab nechta olma bo'lgan?",
+      "equation": "x + 9 = 17",
+      "wrongSteps": ["x = 17 + 9", "x = 26"],
+      "errorIndex": 0,
+      "correctStep": "x = 17 - 9",
+      "correctAnswer": 8,
+      "explanation": "Noma'lum qo'shiluvchini topish uchun yig'indidan ma'lum qo'shiluvchini ayirish kerak: 17 - 9 = 8."
+    },
+    {
+      "id": "ERR02",
+      "problemText": "Qutida bir nechta qalam bor edi. 7 tasi olingach, 15 ta qoldi. Dastlab nechta qalam bo'lgan?",
+      "equation": "x - 7 = 15",
+      "wrongSteps": ["x = 15 - 7", "x = 8"],
+      "errorIndex": 0,
+      "correctStep": "x = 15 + 7",
+      "correctAnswer": 22,
+      "explanation": "Noma'lum kamayuvchini topish uchun ayirmaga ayriluvchini qo'shish kerak: 15 + 7 = 22."
+    },
+    {
+      "id": "ERR03",
+      "problemText": "Har bir qutida 6 tadan daftar bor. Bir nechta qutida jami 30 ta daftar bor. Nechta quti bor?",
+      "equation": "6 × x = 30",
+      "wrongSteps": ["x = 30 × 6", "x = 180"],
+      "errorIndex": 0,
+      "correctStep": "x = 30 ÷ 6",
+      "correctAnswer": 5,
+      "explanation": "Noma'lum ko'paytuvchini topish uchun ko'paytmani ma'lum ko'paytuvchiga bo'lish kerak: 30 ÷ 6 = 5."
+    },
+    {
+      "id": "ERR04",
+      "problemText": "Ali 24 ta yong'oqni bir nechta do'stiga 4 tadan bo'lib berdi. Nechta do'stiga bergan?",
+      "equation": "24 ÷ x = 4",
+      "wrongSteps": ["x = 24 × 4", "x = 96"],
+      "errorIndex": 0,
+      "correctStep": "x = 24 ÷ 4",
+      "correctAnswer": 6,
+      "explanation": "Noma'lum bo'luvchini topish uchun bo'linuvchini bo'linmaga bo'lish kerak: 24 ÷ 4 = 6."
+    },
+    {
+      "id": "ERR05",
+      "problemText": "Avtobusda 28 ta yo'lovchi bor edi. Bekatda bir nechta yo'lovchi tushgach, 19 ta qoldi. Nechta yo'lovchi tushgan?",
+      "equation": "28 - x = 19",
+      "wrongSteps": ["x = 28 + 19", "x = 47"],
+      "errorIndex": 0,
+      "correctStep": "x = 28 - 19",
+      "correctAnswer": 9,
+      "explanation": "Noma'lum ayriluvchini topish uchun kamayuvchidan ayirmani ayirish kerak: 28 - 19 = 9."
+    }
+  ]
+}

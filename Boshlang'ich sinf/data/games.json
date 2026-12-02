@@ -1,0 +1,37 @@
+[
+  {
+    "id": "domino",
+    "title": "Matematik domino",
+    "icon": "fa-solid fa-puzzle-piece",
+    "color": "#4361EE",
+    "description": "Misol va uning javobini domino kartochkalari orqali bir-biriga ulang."
+  },
+  {
+    "id": "bingo",
+    "title": "Matematik bingo",
+    "icon": "fa-solid fa-table-cells",
+    "color": "#7C3AED",
+    "description": "3×3 yoki 4×4 jadvaldan berilgan misolning to'g'ri javobini toping va qator yig'ing."
+  },
+  {
+    "id": "find-error",
+    "title": "Xatoni top",
+    "icon": "fa-solid fa-magnifying-glass",
+    "color": "#EF4444",
+    "description": "Ataylab xato yechilgan misollarni aniqlang va to'g'ri javobini yozing."
+  },
+  {
+    "id": "geometry",
+    "title": "Geometrik konstruktor",
+    "icon": "fa-solid fa-shapes",
+    "color": "#F59E0B",
+    "description": "Shakllarni sudrab maydonga joylashtiring, tomonlar va burchaklar haqida savollarga javob bering."
+  },
+  {
+    "id": "math-race",
+    "title": "Matematik poyga",
+    "icon": "fa-solid fa-flag-checkered",
+    "color": "#16A34A",
+    "description": "To'g'ri javoblar bilan avtomobilni marra chizig'iga olib chiqing!"
+  }
+]

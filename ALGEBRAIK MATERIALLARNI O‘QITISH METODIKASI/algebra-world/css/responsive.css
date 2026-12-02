@@ -1,0 +1,77 @@
+/* Tablet: 768px - 1023px */
+@media (max-width: 1023px) {
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .world-detail-panel {
+    position: static;
+  }
+
+  .stats-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile: 320px - 767px */
+@media (max-width: 767px) {
+  .page-container {
+    padding: 12px;
+  }
+
+  .top-bar {
+    padding: 10px 12px;
+  }
+
+  .menu-actions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .world-nodes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .world-map-board {
+    padding: 14px;
+    min-height: auto;
+  }
+
+  .options-grid,
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .gameplay-card {
+    padding: 18px 14px;
+  }
+
+  .keypad-grid {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 280px;
+    width: 100%;
+  }
+
+  .stats-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .toast-root {
+    left: 12px;
+    right: 12px;
+    max-width: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .world-nodes-grid {
+    grid-template-columns: 1fr;
+  }
+}

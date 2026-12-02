@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nomanfiy sonlar ustida arifmetik amallarni o‘rgatish metodikasi</title>
+  <meta
+    name="description"
+    content="Boshlang‘ich ta’limda nomanfiy sonlar ustida qo‘shish, ayirish, ko‘paytirish va bo‘lish amallarini aniq ketma-ketlikda o‘rgatish metodikasi, interaktiv animatsiyalar va testlar."
+  />
+  <meta name="theme-color" content="#1e40af" />
+  <meta property="og:title" content="Nomanfiy sonlar ustida arifmetik amallarni o‘rgatish metodikasi" />
+  <meta
+    property="og:description"
+    content="Bosqichma-bosqich metodik qo‘llanma, jonli sonlar o‘qi, ustun usuli simulyatori va bilimni tekshirish testi."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#asosiy-mazmun">Asosiy mazmunga o‘tish</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Bosh sahifa">
+        <span class="brand-icon" aria-hidden="true">∑</span>
+        <span class="brand-text">
+          <strong>Arifmetika</strong>
+          <small>O‘rgatish metodikasi</small>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="mainNav"
+        aria-label="Menyuni ochish"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Asosiy navigatsiya">
+        <a href="#nazariya">Nazariya</a>
+        <a href="#ketma-ketlik">Ketma-ketlik</a>
+        <a href="#simulyator">Simulyator</a>
+        <a href="#xususiyatlar">Xossalar</a>
+        <a href="#test">Test</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="asosiy-mazmun">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="badge">Boshlang‘ich ta’lim metodikasi • Kurs ishi</span>
+          <h1>Nomanfiy sonlar ustida arifmetik amallarni o‘rgatish metodikasi</h1>
+          <p class="hero-lead">
+            Nomanfiy butun sonlar (ℕ<sub>0</sub> = {0, 1, 2, 3, …}) ustida
+            <strong>qo‘shish, ayirish, ko‘paytirish va bo‘lish</strong> amallarini
+            sodda tushunchalardan murakkab algoritmlargacha aniq pedagogik ketma-ketlikda
+            o‘rgatish tizimi.
+          </p>
+          <div class="hero-actions">
+            <a href="#ketma-ketlik" class="btn btn-primary">
+              Ketma-ketlikni ko‘rish
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#simulyator" class="btn btn-secondary">
+              Interaktiv simulyator
+            </a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>4 ta</dt>
+              <dd>Asosiy bosqich</dd>
+            </div>
+            <div>
+              <dt>4 ta</dt>
+              <dd>Arifmetik amal</dd>
+            </div>
+            <div>
+              <dt>3 ta</dt>
+              <dd>Jonli simulyator</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Animated Math Preview Card -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="floating-card card-1">
+            <span class="op-pill add">+</span>
+            <div>
+              <strong>Qo‘shish</strong>
+              <small>3 + 4 = 7</small>
+            </div>
+          </div>
+          <div class="floating-card card-2">
+            <span class="op-pill sub">−</span>
+            <div>
+              <strong>Ayirish</strong>
+              <small>9 − 5 = 4</small>
+            </div>
+          </div>
+          <div class="floating-card card-3">
+            <span class="op-pill mul">×</span>
+            <div>
+              <strong>Ko‘paytirish</strong>
+              <small>4 × 3 = 12</small>
+            </div>
+          </div>
+          <div class="floating-card card-4">
+            <span class="op-pill div">÷</span>
+            <div>
+              <strong>Bo‘lish</strong>
+              <small>12 ÷ 3 = 4</small>
+            </div>
+          </div>
+          <div class="hero-circle">
+            <span>ℕ₀</span>
+            <small>0, 1, 2, 3 ...</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Nazariy asoslar -->
+    <section id="nazariya" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">1-qism • Nazariy asos</span>
+          <h2>Nomanfiy sonlar va konsentrlar tizimi</h2>
+          <p>
+            Metodikada arifmetik amallar birvarakayiga emas, balki sonlar doirasini
+            bosqichma-bosqich kengaytirish (konsentrlar tizimi) orqali o‘rgatiladi.
+          </p>
+        </div>
+
+        <div class="concenters-grid">
+          <article class="concenter-card reveal">
+            <span class="concenter-num">01</span>
+            <h3>10 ichida</h3>
+            <p>
+              To‘plamlar bilan tanishish, 0 soni, sanoq, qo‘shish va ayirishning
+              ma’nosi hamda jadval holatlari.
+            </p>
+            <span class="chip">1-sinf • Tayyorgarlik</span>
+          </article>
+
+          <article class="concenter-card reveal">
+            <span class="concenter-num">02</span>
+            <h3>20 va 100 ichida</h3>
+            <p>
+              O‘nlikdan o‘tib qo‘shish va ayirish, razryad tushunchasi, ko‘paytirish
+              va bo‘lish jadvali.
+            </p>
+            <span class="chip">1–2-sinf • Jadval</span>
+          </article>
+
+          <article class="concenter-card reveal">
+            <span class="concenter-num">03</span>
+            <h3>1000 ichida</h3>
+            <p>
+              Yuzliklar, uch xonali sonlarni ustun shaklida qo‘shish-ayirish,
+              qoldiqli bo‘lish va og‘zaki usullar.
+            </p>
+            <span class="chip">3-sinf • Algoritm</span>
+          </article>
+
+          <article class="concenter-card reveal">
+            <span class="concenter-num">04</span>
+            <h3>Ko‘p xonali sonlar</h3>
+            <p>
+              Sinflar (birliklar, mingliklar, millionlar), ko‘p xonali sonlarni
+              yozma ko‘paytirish va burchak usulida bo‘lish.
+            </p>
+            <span class="chip">4-sinf • Umumlashtirish</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Aniq ketma-ketlik (Interactive Stepper) -->
+    <section id="ketma-ketlik" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">2-qism • Aniq ketma-ketlik</span>
+          <h2>Arifmetik amallarni o‘rgatishning 4 bosqichi</h2>
+          <p>
+            Har bir bosqichni tanlab, o‘qituvchi qo‘llaydigan metodik usullar,
+            didaktik vositalar va misollar bilan tanishing.
+          </p>
+        </div>
+
+        <div class="stepper-wrapper reveal">
+          <div class="stepper-tabs" role="tablist" aria-label="Metodik bosqichlar">
+            <button
+              class="step-tab active"
+              role="tab"
+              aria-selected="true"
+              data-step="0"
+              id="tab-0"
+              aria-controls="panel-0"
+            >
+              <span class="step-num">1</span>
+              <span class="step-label">Qo‘shish va ayirish (10 ichida)</span>
+            </button>
+            <button
+              class="step-tab"
+              role="tab"
+              aria-selected="false"
+              data-step="1"
+              id="tab-1"
+              aria-controls="panel-1"
+            >
+              <span class="step-num">2</span>
+              <span class="step-label">O‘nlikdan o‘tish va ustun usuli</span>
+            </button>
+            <button
+              class="step-tab"
+              role="tab"
+              aria-selected="false"
+              data-step="2"
+              id="tab-2"
+              aria-controls="panel-2"
+            >
+              <span class="step-num">3</span>
+              <span class="step-label">Ko‘paytirish va bo‘lish</span>
+            </button>
+            <button
+              class="step-tab"
+              role="tab"
+              aria-selected="false"
+              data-step="3"
+              id="tab-3"
+              aria-controls="panel-3"
+            >
+              <span class="step-num">4</span>
+              <span class="step-label">Ko‘p xonali sonlar va tartib</span>
+            </button>
+          </div>
+
+          <div class="stepper-content" id="stepperContent" role="tabpanel" aria-live="polite">
+            <!-- Populated dynamically by app.js, with initial fallback -->
+          </div>
+
+          <div class="stepper-footer">
+            <button class="btn btn-secondary btn-sm" id="prevStepBtn" disabled>
+              ← Oldingi bosqich
+            </button>
+            <div class="step-progress-dots" id="stepDots" aria-hidden="true"></div>
+            <button class="btn btn-primary btn-sm" id="nextStepBtn">
+              Keyingi bosqich →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interaktiv Simulyatorlar -->
+    <section id="simulyator" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">3-qism • Jonli animatsiyalar</span>
+          <h2>Interaktiv metodik simulyatorlar</h2>
+          <p>
+            O‘quvchilarga amallarning mohiyatini ko‘rgazmali tushuntirish uchun
+            uchta animatsiyali vosita.
+          </p>
+        </div>
+
+        <div class="sim-tabs reveal" role="tablist" aria-label="Simulyator turlari">
+          <button class="sim-tab active" data-sim="numberline" role="tab" aria-selected="true">
+            1. Sonlar o‘qi
+          </button>
+          <button class="sim-tab" data-sim="column" role="tab" aria-selected="false">
+            2. Ustun usuli
+          </button>
+          <button class="sim-tab" data-sim="array" role="tab" aria-selected="false">
+            3. Ko‘paytirish jadvali
+          </button>
+        </div>
+
+        <!-- Simulator 1: Number Line -->
+        <div class="sim-panel active reveal" id="sim-numberline">
+          <div class="sim-controls">
+            <div class="control-group">
+              <label for="nlA">1-son (0–10):</label>
+              <input type="number" id="nlA" min="0" max="10" value="3" />
+            </div>
+            <div class="control-group">
+              <label for="nlOp">Amal:</label>
+              <select id="nlOp">
+                <option value="+">Qo‘shish (+)</option>
+                <option value="-">Ayirish (−)</option>
+                <option value="*">Ko‘paytirish (×)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="nlB">2-son (0–10):</label>
+              <input type="number" id="nlB" min="0" max="10" value="4" />
+            </div>
+            <button class="btn btn-primary btn-sm" id="nlRunBtn">Animatsiyani ishga tushirish</button>
+          </div>
+
+          <div class="sim-stage">
+            <svg id="nlSvg" viewBox="0 0 840 200" class="nl-svg" role="img" aria-label="Sonlar o‘qi animatsiyasi"></svg>
+          </div>
+          <div class="sim-explanation" id="nlExplain">
+            <strong>Metodik izoh:</strong> Sonlar o‘qida 3 nuqtasidan o‘ngga 4 birlik sakraymiz va 7 ga kelamiz.
+          </div>
+        </div>
+
+        <!-- Simulator 2: Column Arithmetic -->
+        <div class="sim-panel" id="sim-column">
+          <div class="sim-controls">
+            <div class="control-group">
+              <label for="colA">1-son (10–999):</label>
+              <input type="number" id="colA" min="10" max="999" value="47" />
+            </div>
+            <div class="control-group">
+              <label for="colOp">Amal:</label>
+              <select id="colOp">
+                <option value="+">Qo‘shish (+)</option>
+                <option value="-">Ayirish (−)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="colB">2-son (10–999):</label>
+              <input type="number" id="colB" min="10" max="999" value="28" />
+            </div>
+            <button class="btn btn-primary btn-sm" id="colRunBtn">Qadamma-qadam ko‘rsatish</button>
+          </div>
+
+          <div class="sim-stage column-stage">
+            <div class="column-board" id="columnBoard" aria-live="polite"></div>
+            <ol class="column-steps" id="columnSteps"></ol>
+          </div>
+        </div>
+
+        <!-- Simulator 3: Multiplication Array -->
+        <div class="sim-panel" id="sim-array">
+          <div class="sim-controls">
+            <div class="control-group">
+              <label for="arrRows">Qatorlar soni (1–8):</label>
+              <input type="number" id="arrRows" min="1" max="8" value="3" />
+            </div>
+            <div class="control-group">
+              <label for="arrCols">Har bir qatorda (1–10):</label>
+              <input type="number" id="arrCols" min="1" max="10" value="5" />
+            </div>
+            <button class="btn btn-primary btn-sm" id="arrRunBtn">Bloklarni tuzish</button>
+          </div>
+
+          <div class="sim-stage array-stage">
+            <div class="array-grid" id="arrayGrid"></div>
+            <div class="sim-explanation" id="arrExplain">
+              <strong>3 × 5 = 15:</strong> 5 tadan 3 qator (5 + 5 + 5 = 15).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Asosiy qonuniyatlar va maxsus holatlar -->
+    <section id="xususiyatlar" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">4-qism • Qonuniyatlar</span>
+          <h2>Arifmetik amallarning asosiy xossalari</h2>
+          <p>
+            O‘quvchilar hisoblashni tezlashtirish va ongli bajarish uchun ushbu
+            xossalarni amaliy misollar orqali o‘zlashtiradilar.
+          </p>
+        </div>
+
+        <div class="props-grid">
+          <article class="prop-card reveal">
+            <h3>O‘rin almashtirish xossasi</h3>
+            <p class="formula">a + b = b + a &nbsp;|&nbsp; a × b = b × a</p>
+            <p>
+              Qo‘shiluvchilar yoki ko‘paytuvchilar o‘rni almashgani bilan natija
+              o‘zgarmaydi. Bu katta songa kichik sonni qo‘shishda juda qulay.
+            </p>
+          </article>
+
+          <article class="prop-card reveal">
+            <h3>Guruhlash xossasi</h3>
+            <p class="formula">(a + b) + c = a + (b + c)</p>
+            <p>
+              Yig‘indi yoki ko‘paytmada sonlarni yaxlit o‘nlik/yuzlik hosil
+              qiladigan tarzda guruhlash og‘zaki hisoblashni osonlashtiradi.
+            </p>
+          </article>
+
+          <article class="prop-card reveal">
+            <h3>Taqsimot xossasi</h3>
+            <p class="formula">(a + b) × c = a × c + b × c</p>
+            <p>
+              Ikki xonali sonni bir xonali songa ko‘paytirishda (masalan,
+              14 × 3 = 10 × 3 + 4 × 3) asosiy tayanch qonun hisoblanadi.
+            </p>
+          </article>
+
+          <article class="prop-card reveal">
+            <h3>0 va 1 bilan maxsus holatlar</h3>
+            <p class="formula">a + 0 = a &nbsp;|&nbsp; a × 0 = 0 &nbsp;|&nbsp; a ÷ 0 ❌</p>
+            <p>
+              Nolga qo‘shish va ko‘paytirish qoidalari alohida tushuntiriladi.
+              <strong>Nolga bo‘lish mumkin emasligi</strong> teskari amal orqali asoslanadi.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Bilimni tekshirish testi -->
+    <section id="test" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">5-qism • Nazorat</span>
+          <h2>Metodik bilimni tekshirish</h2>
+          <p>
+            O‘rgatilgan ketma-ketlik va metodik qoidalar bo‘yicha 5 ta savollik qisqa test.
+          </p>
+        </div>
+
+        <div class="quiz-card reveal" id="quizCard">
+          <div class="quiz-header">
+            <span id="quizCounter">Savol 1 / 5</span>
+            <div class="quiz-bar">
+              <div class="quiz-bar-fill" id="quizBarFill"></div>
+            </div>
+          </div>
+
+          <div id="quizBody">
+            <h3 id="quizQuestion">Savol yuklanmoqda...</h3>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div class="quiz-feedback" id="quizFeedback" hidden></div>
+          </div>
+
+          <div class="quiz-footer">
+            <button class="btn btn-primary btn-sm" id="quizNextBtn" hidden>
+              Keyingi savol →
+            </button>
+            <button class="btn btn-secondary btn-sm" id="quizRestartBtn" hidden>
+              Qaytadan boshlash
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Nomanfiy sonlar ustida arifmetik amallarni o‘rgatish metodikasi</strong> —
+        Boshlang‘ich ta’lim uchun interaktiv o‘quv platformasi.
+      </p>
+      <a href="#top" class="back-to-top">Yuqoriga qaytish ↑</a>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "world-1",
+    "order": 1,
+    "name": "Masalalar shaharchasi",
+    "subtitle": "Masala shartini o'qish va tahlil qilish",
+    "description": "Masala matnidagi muhim sonlarni toping, «Berilgan» va «Topish kerak» ma'lumotlarini ajrating.",
+    "icon": "fa-solid fa-city",
+    "color": "#4361EE",
+    "gradient": "linear-gradient(135deg, #4361EE, #5B78FF)",
+    "module": "problem-analysis",
+    "taskCount": 5,
+    "unlockRequirement": null
+  },
+  {
+    "id": "world-2",
+    "order": 2,
+    "name": "Ma'lumotlar laboratoriyasi",
+    "subtitle": "Ma'lum va noma'lum miqdorlarni ajratish",
+    "description": "Kartochkalarni to'g'ri joylashtiring va masaladagi ortiqcha chalg'ituvchi ma'lumotlarni aniqlang.",
+    "icon": "fa-solid fa-flask",
+    "color": "#0EA5E9",
+    "gradient": "linear-gradient(135deg, #0EA5E9, #38BDF8)",
+    "module": "data-selection",
+    "taskCount": 5,
+    "unlockRequirement": "world-1"
+  },
+  {
+    "id": "world-3",
+    "order": 3,
+    "name": "Jadval ustaxonasi",
+    "subtitle": "Ma'lumotlarni jadvalga joylashtirib yechish",
+    "description": "Bo'sh jadval shablonini tanlang, ustun va qatorlarni to'ldiring, ? belgisini qo'ying va hisoblang.",
+    "icon": "fa-solid fa-table-cells-large",
+    "color": "#10B981",
+    "gradient": "linear-gradient(135deg, #10B981, #34D399)",
+    "module": "table-method",
+    "taskCount": 6,
+    "unlockRequirement": "world-2"
+  },
+  {
+    "id": "world-4",
+    "order": 4,
+    "name": "Tenglamalar qal'asi",
+    "subtitle": "Noma'lum miqdor uchun tenglama tuzish",
+    "description": "Sonlar, x noma'lum belgisi va amallar bloklaridan tenglama quring va bosqichma-bosqich yeching.",
+    "icon": "fa-solid fa-chess-rook",
+    "color": "#7950D8",
+    "gradient": "linear-gradient(135deg, #7950D8, #9D7AE8)",
+    "module": "equation-method",
+    "taskCount": 6,
+    "unlockRequirement": "world-3"
+  },
+  {
+    "id": "world-5",
+    "order": 5,
+    "name": "Yechimlar ko'prigi",
+    "subtitle": "Ikki xil yo'l: jadval va tenglama",
+    "description": "Bir xil masalani ham jadval, ham tenglama usulida yechib ko'prik kataklarini oching.",
+    "icon": "fa-solid fa-bridge",
+    "color": "#F59E0B",
+    "gradient": "linear-gradient(135deg, #F59E0B, #FBBF24)",
+    "module": "solution-method",
+    "taskCount": 5,
+    "unlockRequirement": "world-4"
+  },
+  {
+    "id": "world-6",
+    "order": 6,
+    "name": "Tekshiruv markazi",
+    "subtitle": "Xatoni aniqlash va yechimni tekshirish",
+    "description": "Tayyor yechim, jadval yoki tenglamadagi yashirin xatoni toping va to'g'ri yechimni tiklang.",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "color": "#EF476F",
+    "gradient": "linear-gradient(135deg, #EF476F, #FF6B8B)",
+    "module": "answer-check",
+    "taskCount": 5,
+    "unlockRequirement": "world-5"
+  },
+  {
+    "id": "world-7",
+    "order": 7,
+    "name": "Bosh detektiv sinovi",
+    "subtitle": "Barcha metodlarni birlashtirgan yakuniy sinov",
+    "description": "10 ta aralash topshiriqdan o'tib, «Matematik shahar»ning Bosh Detektivi unvonini qo'lga kiriting!",
+    "icon": "fa-solid fa-user-secret",
+    "color": "#8B5CF6",
+    "gradient": "linear-gradient(135deg, #6366F1, #8B5CF6)",
+    "module": "final-exam",
+    "taskCount": 10,
+    "unlockRequirement": "world-6"
+  }
+]

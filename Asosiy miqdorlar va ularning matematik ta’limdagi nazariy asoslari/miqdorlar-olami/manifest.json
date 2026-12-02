@@ -1,0 +1,17 @@
+{
+  "name": "Miqdorlar olami — Interaktiv matematik o‘yin",
+  "short_name": "Miqdorlar olami",
+  "description": "Boshlang‘ich sinf o‘quvchilari uchun massa, sig‘im, uzunlik, masofa, vaqt va yuzani o‘rgatuvchi interaktiv 2D ta’limiy o‘yin.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4361EE",
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "assets/images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

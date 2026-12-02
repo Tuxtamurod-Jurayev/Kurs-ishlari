@@ -1,0 +1,56 @@
+/* Tablet: 768px - 1023px */
+@media (max-width: 1023px) {
+  .achievements-columns,
+  .constructor-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile: 320px - 767px */
+@media (max-width: 767px) {
+  .app-header {
+    padding: 0.65rem 0.9rem;
+  }
+
+  .gameplay-header {
+    flex-wrap: wrap;
+    padding: 0.65rem 0.9rem;
+  }
+
+  .gameplay-progress-wrap {
+    order: 3;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .gameplay-main {
+    padding: 0.75rem;
+  }
+
+  .gameplay-card {
+    padding: 1rem;
+  }
+
+  .gameplay-footer {
+    padding: 0.7rem 0.75rem;
+    justify-content: center;
+  }
+
+  .gameplay-footer .btn {
+    flex: 1 1 42%;
+    min-width: 130px;
+  }
+
+  .grid-cell {
+    width: 30px;
+    height: 30px;
+  }
+
+  .menu-buttons__row {
+    grid-template-columns: 1fr;
+  }
+
+  .matching-grid {
+    grid-template-columns: 1fr;
+  }
+}

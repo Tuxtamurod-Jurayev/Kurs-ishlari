@@ -1,0 +1,42 @@
+[
+  {
+    "id": "q_1",
+    "grade": 1,
+    "topic": "Qo'shish",
+    "difficulty": "easy",
+    "question": "7 + 8 nechaga teng?",
+    "options": ["13", "14", "15", "16"],
+    "correctAnswer": "15",
+    "explanation": "7 ga 3 qo'shsak 10, yana 5 qo'shsak 15 bo'ladi."
+  },
+  {
+    "id": "q_2",
+    "grade": 2,
+    "topic": "Ayirish",
+    "difficulty": "easy",
+    "question": "45 - 18 nechaga teng?",
+    "options": ["27", "28", "37", "23"],
+    "correctAnswer": "27",
+    "explanation": "45 - 10 = 35, 35 - 8 = 27."
+  },
+  {
+    "id": "q_3",
+    "grade": 3,
+    "topic": "Ko'paytirish",
+    "difficulty": "medium",
+    "question": "7 × 8 nechaga teng?",
+    "options": ["54", "56", "48", "63"],
+    "correctAnswer": "56",
+    "explanation": "Ko'paytirish jadvaliga ko'ra 7 × 8 = 56."
+  },
+  {
+    "id": "q_4",
+    "grade": 4,
+    "topic": "Bo'lish",
+    "difficulty": "medium",
+    "question": "144 ÷ 12 nechaga teng?",
+    "options": ["11", "12", "13", "14"],
+    "correctAnswer": "12",
+    "explanation": "12 × 12 = 144 bo'lgani uchun 144 ÷ 12 = 12."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "lesson-1",
+    "regionId": 1,
+    "title": "Minglik va uch xonali sonlar",
+    "summary": "100 dan 1 000 gacha bo‘lgan sonlarning tuzilishi va o‘qilishi.",
+    "steps": [
+      "10 ta birlik = 1 ta o‘nlik (10). 10 ta o‘nlik = 1 ta yuzlik (100). 10 ta yuzlik = 1 ta minglik (1 000).",
+      "Uch xonali sonlar uchta raqamdan iborat: chapdan birinchisi yuzlik, ikkinchisi o‘nlik, uchinchisi birlik xonasini bildiradi.",
+      "Masalan, 573 soni: 5 ta yuzlik (500) + 7 ta o‘nlik (70) + 3 ta birlik (3) = 573."
+    ],
+    "example": {
+      "expression": "405 = 400 + 0 + 5",
+      "note": "Agar o‘nlik xonasida 0 bo‘lsa, u o‘qilmaydi, lekin yozuvda albatta saqlanadi: «to‘rt yuz besh»."
+    }
+  },
+  {
+    "id": "lesson-2",
+    "regionId": 2,
+    "title": "Ko‘p xonali sonlar va sinflar",
+    "summary": "Ming, o‘n ming, yuz ming va millionlar sinfi bilan ishlash.",
+    "steps": [
+      "Ko‘p xonali sonlarni o‘qish oson bo‘lishi uchun o‘ngdan chapga qarab 3 tadan raqam guruhlanadi. Har bir guruh «sinf» deyiladi.",
+      "1-sinf — birliklar sinfi (birlik, o‘nlik, yuzlik). 2-sinf — mingliklar sinfi (minglik, o‘n minglik, yuz minglik). 3-sinf — millionlar sinfi.",
+      "Masalan, 50 020 sonida mingliklar sinfida 50 (ellik ming), birliklar sinfida 20 (yigirma) bor. O‘qilishi: «ellik ming yigirma»."
+    ],
+    "example": {
+      "expression": "45 876 = 40 000 + 5 000 + 800 + 70 + 6",
+      "note": "Har bir raqam o‘z xonasiga qarab qiymatga ega bo‘ladi."
+    }
+  },
+  {
+    "id": "lesson-3",
+    "regionId": 2,
+    "title": "Sonlarni taqqoslash qoidalari",
+    "summary": "Qaysi son katta yoki kichik ekanini tez aniqlash.",
+    "steps": [
+      "1-qoida: Raqamlari soni ko‘proq bo‘lgan natural son doimo kattadir. Masalan, 1 000 > 999.",
+      "2-qoida: Raqamlari soni teng bo‘lsa, eng katta (chap) xonadan boshlab taqqoslanadi.",
+      "Masalan, 45 678 va 45 876 sonlarida o‘n minglik (4=4) va minglik (5=5) teng, yuzlik xonasida esa 8 > 6, demak 45 876 > 45 678."
+    ],
+    "example": {
+      "expression": "45 678 < 45 876",
+      "note": "O‘sish tartibi — kichikdan kattaga; kamayish tartibi — kattadan kichikka."
+    }
+  },
+  {
+    "id": "lesson-4",
+    "regionId": 3,
+    "title": "Ustun shaklida qo‘shish va ayirish",
+    "summary": "Xonalarni to‘g‘ri ostma-ust yozib hisoblash metodikasi.",
+    "steps": [
+      "Qo‘shish va ayirishda birlik birlikning, o‘nlik o‘nlikning, yuzlik yuzlikning ostiga yoziladi.",
+      "Hisoblash doimo eng kichik xonadan — birliklar xonasidan boshlanadi.",
+      "Qo‘shishda yig‘indi 10 dan oshsa, keyingi xonaga «1» o‘tkaziladi. Ayirishda yuqori raqam kichik bo‘lsa, chap xonadan «10» qarz olinadi."
+    ],
+    "example": {
+      "expression": "345 + 278 = 623  |  904 − 467 = 437",
+      "note": "Nol turgan xonadan qarz olishda undan oldingi nol bo‘lmagan xonaga murojaat qilinadi."
+    }
+  },
+  {
+    "id": "lesson-5",
+    "regionId": 3,
+    "title": "Ko‘paytirish va bo‘lish",
+    "summary": "Ko‘p xonali sonni bir xonali songa ko‘paytirish va bo‘lish.",
+    "steps": [
+      "Ko‘paytirishda ham birlikdan boshlab har bir xona raqami ko‘paytiriladi va o‘tkazmalar qo‘shib boriladi.",
+      "Bo‘lish esa eng katta (chap) xonadan boshlanadi.",
+      "Qoldiqli bo‘lishda qoldiq har doim bo‘luvchidan kichik bo‘lishi shart."
+    ],
+    "example": {
+      "expression": "234 × 3 = 702  |  8 448 ÷ 4 = 2 112",
+      "note": "Nolga bo‘lish mumkin emas!"
+    }
+  },
+  {
+    "id": "lesson-6",
+    "regionId": 4,
+    "title": "Matnli masalalarni yechish",
+    "summary": "Masala shartini tushunish, amal tanlash va tekshirish.",
+    "steps": [
+      "1-qadam: Masalani diqqat bilan o‘qing — nima ma’lum va nima so‘ralayotganini aniqlang.",
+      "2-qadam: «Yana olib kelindi», «ortdi» — qo‘shish (+); «tarqatildi», «qoldi» — ayirish (−); «marta ko‘p» — ko‘paytirish (×); «teng bo‘lindi» — bo‘lish (÷).",
+      "3-qadam: Amallar ketma-ketligini tuzing, hisoblang va javob mantiqiy ekanini tekshiring."
+    ],
+    "example": {
+      "expression": "2 450 + 1 375 − 860 = 2 965",
+      "note": "Avval qo‘shish, keyin ayirish bajarildi."
+    }
+  }
+]

@@ -1,0 +1,58 @@
+/* ==========================================================================
+   Geometrik olam — Responsive dizayn (320px dan 1440px+ gacha, TZ 8)
+   ========================================================================== */
+
+/* 320px–375px kichik telefonlar */
+@media (max-width: 375px) {
+  .brand-title {
+    font-size: 1rem;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .matching-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .maze-cell {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+/* 481px–767px katta telefonlar */
+@media (min-width: 481px) {
+  .grid-2,
+  .quick-menu-grid,
+  .world-map-grid,
+  .minigames-grid,
+  .rewards-grid,
+  .options-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 768px–1023px planshetlar */
+@media (min-width: 768px) {
+  .hero-card {
+    grid-template-columns: 1.4fr 0.8fr;
+    align-items: center;
+    padding: var(--space-8);
+  }
+
+  .summary-stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* 1024px+ noutbuk va desktop */
+@media (min-width: 1024px) {
+  .grid-3,
+  .world-map-grid,
+  .minigames-grid,
+  .rewards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,0 +1,64 @@
+:root {
+  /* Core Palette (TZ Section 19.2) */
+  --color-primary: #4361EE;
+  --color-primary-dark: #3249C7;
+  --color-primary-light: #EEF2FF;
+  --color-secondary: #7950D8;
+  --color-secondary-dark: #5E36B8;
+  --color-success: #22C55E;
+  --color-success-dark: #16A34A;
+  --color-success-light: #DCFCE7;
+  --color-reward: #FFC857;
+  --color-reward-dark: #EAB308;
+  --color-warning: #F59E0B;
+  --color-warning-light: #FEF3C7;
+  --color-danger: #EF476F;
+  --color-danger-dark: #D62851;
+  --color-danger-light: #FFE4EA;
+
+  --color-bg: #F3F6FF;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F8FAFC;
+  --color-text: #1F2937;
+  --color-text-muted: #64748B;
+  --color-border: #E2E8F0;
+
+  /* World Theme Colors */
+  --world-1: #4361EE;
+  --world-2: #0EA5E9;
+  --world-3: #10B981;
+  --world-4: #7950D8;
+  --world-5: #F59E0B;
+  --world-6: #EF476F;
+  --world-7: #8B5CF6;
+
+  /* Typography (TZ Section 19.3) */
+  --font-body: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Poppins', 'Nunito', sans-serif;
+  --font-tech: 'Inter', sans-serif;
+
+  /* Radii & Shadows (TZ Section 19.4) */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 2px 8px rgba(31, 41, 55, 0.06);
+  --shadow-md: 0 8px 24px rgba(67, 97, 238, 0.12);
+  --shadow-lg: 0 16px 40px rgba(31, 41, 55, 0.14);
+  --shadow-btn: 0 4px 0 rgba(0, 0, 0, 0.18);
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Transitions */
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}

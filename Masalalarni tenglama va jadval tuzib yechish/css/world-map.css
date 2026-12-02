@@ -1,0 +1,96 @@
+/* World Map (TZ Section 5) */
+.world-map-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.world-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.world-card {
+  position: relative;
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+  border: 3px solid transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.22s var(--ease-bounce), box-shadow 0.22s ease;
+  overflow: hidden;
+}
+
+.world-card:not(.locked):hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.world-card.locked {
+  opacity: 0.72;
+  background: #F1F5F9;
+  border-color: #CBD5E1;
+}
+
+.world-card-banner {
+  height: 78px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px;
+  color: #FFFFFF;
+  position: relative;
+}
+
+.world-number {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.85rem;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.world-building-icon {
+  font-size: 2.2rem;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.18));
+}
+
+.world-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.world-card-desc {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  flex: 1;
+}
+
+.world-card-stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border);
+}
+
+.world-stars {
+  color: var(--color-reward-dark);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}

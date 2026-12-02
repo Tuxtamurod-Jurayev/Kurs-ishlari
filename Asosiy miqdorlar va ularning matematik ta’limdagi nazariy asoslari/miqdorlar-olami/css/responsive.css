@@ -1,0 +1,115 @@
+/* =========================================================
+   MIQDORLAR OLAMI - Responsive moslashuv (responsive.css)
+   320px - 767px (Mobil), 768px - 1023px (Planshet), 1024px+ (PC)
+   ========================================================= */
+
+@media (max-width: 1023px) {
+  .hero-card {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .home-quick-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .modules-grid,
+  .stages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .theory-container,
+  .teacher-grid,
+  .results-split {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .app-header {
+    padding: 10px 12px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .brand-text small {
+    display: none;
+  }
+
+  .header-center {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .stat-pill {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+
+  .mini-progress-track {
+    width: 44px;
+  }
+
+  .profile-meta {
+    display: none;
+  }
+
+  .app-main {
+    padding: 14px 12px 32px;
+  }
+
+  .hero-card {
+    padding: 18px;
+    border-radius: var(--radius-lg);
+  }
+
+  .hero-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .floating-islands-preview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-quick-grid,
+  .modules-grid,
+  .stages-grid,
+  .choices-grid,
+  .achievements-grid,
+  .summary-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .question-card {
+    padding: 18px;
+  }
+
+  .question-prompt {
+    font-size: 1.25rem;
+  }
+
+  .scale-beam {
+    width: 240px;
+    margin-left: -120px;
+  }
+  .scale-pan {
+    width: 96px;
+    min-height: 64px;
+  }
+  .scale-pan.left { left: -12px; }
+  .scale-pan.right { right: -12px; }
+
+  .area-cell {
+    width: 30px;
+    height: 30px;
+  }
+}

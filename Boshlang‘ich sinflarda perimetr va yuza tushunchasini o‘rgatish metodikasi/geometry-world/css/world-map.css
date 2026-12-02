@@ -1,0 +1,137 @@
+.player-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.3rem 0.85rem 0.3rem 0.35rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg);
+  border: 2px solid var(--color-border);
+  text-align: left;
+}
+.player-chip__info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.player-chip__info strong {
+  font-size: 0.95rem;
+}
+.player-chip__info span {
+  font-size: 0.78rem;
+  color: var(--color-gray);
+  font-weight: 700;
+}
+
+.progress-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+.progress-pill__bar {
+  width: 72px;
+  height: 10px;
+  background: var(--color-bg);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+.progress-pill__fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-green), var(--color-blue));
+  border-radius: var(--radius-pill);
+  transition: width 0.4s ease;
+}
+
+.map-content {
+  flex: 1;
+  padding: 1.5rem 1.5rem 5.5rem;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.worlds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.world-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--color-border);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.world-card:not(.world-card--locked):hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.world-card--locked {
+  opacity: 0.72;
+  background: #F8FAFC;
+}
+
+.world-card__banner {
+  height: 92px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.25rem;
+  color: #FFFFFF;
+  position: relative;
+}
+
+.world-card__icon {
+  font-size: 2.4rem;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.18));
+}
+
+.world-card__num {
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 0.85rem;
+  background: rgba(255, 255, 255, 0.24);
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-pill);
+}
+
+.world-card__title {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.world-card__desc {
+  font-size: 0.9rem;
+  color: var(--color-gray);
+  flex: 1;
+}
+
+.world-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding-top: 0.5rem;
+  border-top: 2px solid var(--color-bg);
+}
+
+.world-card__stars {
+  color: var(--color-orange);
+}

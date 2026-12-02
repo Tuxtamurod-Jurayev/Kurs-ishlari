@@ -1,0 +1,20 @@
+{
+  "grades": [
+    {
+      "grade": 1,
+      "topics": ["10 ichida qo'shish va ayirish", "20 ichida sonlar", "Geometrik shakllar", "Uzunlik o'lchovlari"]
+    },
+    {
+      "grade": 2,
+      "topics": ["100 ichida qo'shish va ayirish", "Ko'paytirish jadvali (2–5)", "Perimetr", "Vaqt birliklari"]
+    },
+    {
+      "grade": 3,
+      "topics": ["Ko'p xonali sonlar", "Ko'paytirish va bo'lish", "Kasrlar tushunchasi", "Matnli masalalar"]
+    },
+    {
+      "grade": 4,
+      "topics": ["Katta sonlar bilan amallar", "Yuza va hajm", "Harakatga doir masalalar", "Tenglamalar"]
+    }
+  ]
+}

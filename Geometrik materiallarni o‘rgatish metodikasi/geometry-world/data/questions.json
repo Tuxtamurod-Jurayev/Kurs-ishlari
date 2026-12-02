@@ -1,0 +1,3645 @@
+[
+  {
+    "id": "geo_001",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "circle",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "Soat va g‘ildirak qaysi shaklga o‘xshaydi?",
+    "answer": "Doira",
+    "points": 10,
+    "hint": "Shaklning tomonlari va ko‘rinishiga e’tibor bering.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ],
+    "visual": {
+      "shape": "circle"
+    }
+  },
+  {
+    "id": "geo_002",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "circle",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Doiraning nechta tomoni bor?",
+    "answer": 0,
+    "points": 10,
+    "hint": "Shaklning tashqi chetlarini sanang.",
+    "visual": {
+      "shape": "circle"
+    }
+  },
+  {
+    "id": "geo_003",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "circle",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Doiraning nechta uchi bor?",
+    "answer": 0,
+    "points": 15,
+    "hint": "Tomonlar tutashgan burchak uchlarini sanang.",
+    "visual": {
+      "shape": "circle"
+    }
+  },
+  {
+    "id": "geo_004",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "triangle",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "Uchta tomoni va uchta uchi bor shakl qaysi?",
+    "answer": "Uchburchak",
+    "points": 10,
+    "hint": "Shaklning tomonlari va ko‘rinishiga e’tibor bering.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ],
+    "visual": {
+      "shape": "triangle"
+    }
+  },
+  {
+    "id": "geo_005",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "triangle",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Uchburchakning nechta tomoni bor?",
+    "answer": 3,
+    "points": 10,
+    "hint": "Shaklning tashqi chetlarini sanang.",
+    "visual": {
+      "shape": "triangle"
+    }
+  },
+  {
+    "id": "geo_006",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "triangle",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Uchburchakning nechta uchi bor?",
+    "answer": 3,
+    "points": 15,
+    "hint": "Tomonlar tutashgan burchak uchlarini sanang.",
+    "visual": {
+      "shape": "triangle"
+    }
+  },
+  {
+    "id": "geo_007",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "square",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "Barcha 4 tomoni teng bo‘lgan shakl qaysi?",
+    "answer": "Kvadrat",
+    "points": 10,
+    "hint": "Shaklning tomonlari va ko‘rinishiga e’tibor bering.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ],
+    "visual": {
+      "shape": "square"
+    }
+  },
+  {
+    "id": "geo_008",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "square",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Kvadratning nechta tomoni bor?",
+    "answer": 4,
+    "points": 10,
+    "hint": "Shaklning tashqi chetlarini sanang.",
+    "visual": {
+      "shape": "square"
+    }
+  },
+  {
+    "id": "geo_009",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "square",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning nechta uchi bor?",
+    "answer": 4,
+    "points": 15,
+    "hint": "Tomonlar tutashgan burchak uchlarini sanang.",
+    "visual": {
+      "shape": "square"
+    }
+  },
+  {
+    "id": "geo_010",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "rectangle",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "Daftar va eshik qaysi shaklga o‘xshaydi?",
+    "answer": "To‘g‘ri to‘rtburchak",
+    "points": 10,
+    "hint": "Shaklning tomonlari va ko‘rinishiga e’tibor bering.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ],
+    "visual": {
+      "shape": "rectangle"
+    }
+  },
+  {
+    "id": "geo_011",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "rectangle",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning nechta tomoni bor?",
+    "answer": 4,
+    "points": 10,
+    "hint": "Shaklning tashqi chetlarini sanang.",
+    "visual": {
+      "shape": "rectangle"
+    }
+  },
+  {
+    "id": "geo_012",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning nechta uchi bor?",
+    "answer": 4,
+    "points": 15,
+    "hint": "Tomonlar tutashgan burchak uchlarini sanang.",
+    "visual": {
+      "shape": "rectangle"
+    }
+  },
+  {
+    "id": "geo_013",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "pentagon",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "5 ta tomoni bor shakl qaysi?",
+    "answer": "Beshburchak",
+    "points": 10,
+    "hint": "Shaklning tomonlari va ko‘rinishiga e’tibor bering.",
+    "options": [
+      "Kvadrat",
+      "Uchburchak",
+      "Beshburchak",
+      "Doira"
+    ],
+    "visual": {
+      "shape": "pentagon"
+    }
+  },
+  {
+    "id": "geo_014",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "pentagon",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Beshburchakning nechta tomoni bor?",
+    "answer": 5,
+    "points": 10,
+    "hint": "Shaklning tashqi chetlarini sanang.",
+    "visual": {
+      "shape": "pentagon"
+    }
+  },
+  {
+    "id": "geo_015",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "pentagon",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Beshburchakning nechta uchi bor?",
+    "answer": 5,
+    "points": 15,
+    "hint": "Tomonlar tutashgan burchak uchlarini sanang.",
+    "visual": {
+      "shape": "pentagon"
+    }
+  },
+  {
+    "id": "geo_016",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Quyosh rasmi» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "Doira",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_017",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Pitsa bo‘lagi» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "Uchburchak",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_018",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Shaxmat doskasi» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "Kvadrat",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_019",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Sinf doskasi» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "To‘g‘ri to‘rtburchak",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_020",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Tanga» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "Doira",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_021",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Yo‘l belgisi (ogohlantiruvchi)» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "Uchburchak",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_022",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Kitob muqovasi» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "To‘g‘ri to‘rtburchak",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_023",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Kubikning bir yog‘i» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "Kvadrat",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_024",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Velosiped g‘ildiragi» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "Doira",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_025",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "real-world",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "«Bayroqcha» qaysi geometrik shaklga o‘xshaydi?",
+    "answer": "Uchburchak",
+    "points": 10,
+    "hint": "Buyumning umumiy chetki ko‘rinishini tasavvur qiling.",
+    "options": [
+      "Doira",
+      "Uchburchak",
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak"
+    ]
+  },
+  {
+    "id": "geo_026",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "classification",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "Qaysi biri fazoviy (hajmli) shakl?",
+    "answer": "Kub",
+    "points": 15,
+    "hint": "Qolganlari tekis shakllardir.",
+    "options": [
+      "Doira",
+      "Kvadrat",
+      "Kub",
+      "Uchburchak"
+    ]
+  },
+  {
+    "id": "geo_027",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "classification",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "Qaysi biri tekis shakl?",
+    "answer": "Uchburchak",
+    "points": 15,
+    "hint": "Qolganlari hajmli shakllardir.",
+    "options": [
+      "Shar",
+      "Silindr",
+      "Konus",
+      "Uchburchak"
+    ]
+  },
+  {
+    "id": "geo_028",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "classification",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "Qaysi shaklning burchagi yo‘q?",
+    "answer": "Doira",
+    "points": 15,
+    "hint": "Doira yumaloq, unda uchlar yo‘q.",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Doira"
+    ]
+  },
+  {
+    "id": "geo_029",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "classification",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "Qaysi biri chiziq turlariga kirmaydi?",
+    "answer": "Shar",
+    "points": 15,
+    "hint": "Shar — fazoviy shakl.",
+    "options": [
+      "Nuqta",
+      "Kesma",
+      "Nur",
+      "Shar"
+    ]
+  },
+  {
+    "id": "geo_030",
+    "grade": 1,
+    "world": "world_1",
+    "topic": "classification",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "Qaysi biri fazoviy shakl emas?",
+    "answer": "To‘g‘ri chiziq",
+    "points": 15,
+    "hint": "To‘g‘ri chiziq tekislikda chiziladi.",
+    "options": [
+      "Kub",
+      "Shar",
+      "Piramida",
+      "To‘g‘ri chiziq"
+    ]
+  },
+  {
+    "id": "geo_031",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "points",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Ikkita kesma alohida chizilsa, jami nechta oxirgi nuqta bo‘ladi?",
+    "answer": 4,
+    "points": 10,
+    "hint": "Har bir kesmaning 2 ta oxirgi nuqtasi bor."
+  },
+  {
+    "id": "geo_032",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "lines",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "Qalam uchini qog‘ozga tekkizganda nima hosil bo‘ladi?",
+    "answer": "Nuqta",
+    "points": 10,
+    "hint": "Eng kichik geometrik belgi — nuqta.",
+    "options": [
+      "Nuqta",
+      "Kub",
+      "Doira",
+      "Burchak"
+    ]
+  },
+  {
+    "id": "geo_033",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "lines",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Kesmaning nechta oxirgi nuqtasi bor?",
+    "answer": 2,
+    "points": 10,
+    "hint": "Kesma ikki tomondan nuqta bilan chegaralanadi."
+  },
+  {
+    "id": "geo_034",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "lines",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Nurning nechta boshlang‘ich nuqtasi bor?",
+    "answer": 1,
+    "points": 10,
+    "hint": "Nur bir nuqtadan chiqib, bir tomonga cheksiz ketadi."
+  },
+  {
+    "id": "geo_035",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "lines",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "To‘g‘ri chiziqning oxirgi nuqtalari bormi?",
+    "answer": "Yo‘q, ikki tomonga cheksiz",
+    "points": 10,
+    "hint": "To‘g‘ri chiziq ikkala tomonga cheksiz davom etadi.",
+    "options": [
+      "Ha, 2 ta",
+      "Ha, 1 ta",
+      "Yo‘q, ikki tomonga cheksiz",
+      "Ha, 4 ta"
+    ]
+  },
+  {
+    "id": "geo_036",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "lines",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "Ikki nuqtani chizg‘ich bilan tutashtirsak nima hosil bo‘ladi?",
+    "answer": "Kesma",
+    "points": 10,
+    "hint": "Ikki nuqta orasidagi to‘g‘ri chiziq qismi kesma deyiladi.",
+    "options": [
+      "Kesma",
+      "Doira",
+      "Shar",
+      "Konus"
+    ]
+  },
+  {
+    "id": "geo_037",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 1 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 2,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_038",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 2 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 4,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_039",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 3 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 6,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_040",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 4 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 8,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_041",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 5 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 10,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_042",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 6 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 12,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_043",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 7 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 14,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_044",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 8 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 16,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_045",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 9 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 18,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_046",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 10 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 20,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_047",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 11 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 22,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_048",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 12 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 24,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_049",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 13 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 26,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_050",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 14 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 28,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_051",
+    "grade": 1,
+    "world": "world_2",
+    "topic": "counting-segments",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Rasmda ketma-ket 15 ta alohida kesma berilgan. Har birida 2 tadan oxirgi nuqta bo‘lsa, jami nechta oxirgi nuqta bor?",
+    "answer": 30,
+    "points": 15,
+    "hint": "Har bir kesmada 2 ta nuqta bor: sonini 2 ga ko‘paytiring."
+  },
+  {
+    "id": "geo_052",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 2 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 5,
+    "points": 10,
+    "hint": "2 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_053",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 3 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 6,
+    "points": 10,
+    "hint": "3 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_054",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 4 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 7,
+    "points": 10,
+    "hint": "4 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_055",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 5 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 8,
+    "points": 10,
+    "hint": "5 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_056",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 6 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 9,
+    "points": 10,
+    "hint": "6 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_057",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 7 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 10,
+    "points": 10,
+    "hint": "7 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_058",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 8 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 11,
+    "points": 10,
+    "hint": "8 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_059",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 9 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 12,
+    "points": 10,
+    "hint": "9 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_060",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 10 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 13,
+    "points": 10,
+    "hint": "10 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_061",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 11 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 14,
+    "points": 10,
+    "hint": "11 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_062",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 12 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 15,
+    "points": 10,
+    "hint": "12 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_063",
+    "grade": 2,
+    "world": "world_2",
+    "topic": "segment-compare",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Birinchi kesma 13 sm, ikkinchi kesma undan 3 sm uzun. Ikkinchi kesma necha sm?",
+    "answer": 16,
+    "points": 10,
+    "hint": "13 ga 3 ni qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_064",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "30° li burchak qaysi turga kiradi?",
+    "answer": "O‘tkir burchak",
+    "points": 15,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 30
+    }
+  },
+  {
+    "id": "geo_065",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "45° li burchak qaysi turga kiradi?",
+    "answer": "O‘tkir burchak",
+    "points": 10,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 45
+    }
+  },
+  {
+    "id": "geo_066",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "60° li burchak qaysi turga kiradi?",
+    "answer": "O‘tkir burchak",
+    "points": 15,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 60
+    }
+  },
+  {
+    "id": "geo_067",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "75° li burchak qaysi turga kiradi?",
+    "answer": "O‘tkir burchak",
+    "points": 15,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 75
+    }
+  },
+  {
+    "id": "geo_068",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "90° li burchak qaysi turga kiradi?",
+    "answer": "To‘g‘ri burchak",
+    "points": 10,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 90
+    }
+  },
+  {
+    "id": "geo_069",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "110° li burchak qaysi turga kiradi?",
+    "answer": "O‘tmas burchak",
+    "points": 15,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 110
+    }
+  },
+  {
+    "id": "geo_070",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "easy",
+    "type": "choice",
+    "question": "120° li burchak qaysi turga kiradi?",
+    "answer": "O‘tmas burchak",
+    "points": 10,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 120
+    }
+  },
+  {
+    "id": "geo_071",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "135° li burchak qaysi turga kiradi?",
+    "answer": "O‘tmas burchak",
+    "points": 15,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 135
+    }
+  },
+  {
+    "id": "geo_072",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "150° li burchak qaysi turga kiradi?",
+    "answer": "O‘tmas burchak",
+    "points": 15,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 150
+    }
+  },
+  {
+    "id": "geo_073",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-types",
+    "difficulty": "medium",
+    "type": "choice",
+    "question": "165° li burchak qaysi turga kiradi?",
+    "answer": "O‘tmas burchak",
+    "points": 15,
+    "hint": "90° — to‘g‘ri, 90° dan kichik — o‘tkir, 90° dan katta va 180° dan kichik — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak",
+      "Yoyiq burchak"
+    ],
+    "visual": {
+      "angle": 165
+    }
+  },
+  {
+    "id": "geo_074",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Uchburchakning nechta burchagi bor?",
+    "answer": 3,
+    "points": 10,
+    "hint": "Ko‘pburchakning nomi uning burchaklari sonini bildiradi.",
+    "visual": {
+      "sides": 3
+    }
+  },
+  {
+    "id": "geo_075",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "2 ta alohida uchburchakda jami nechta tomon bor?",
+    "answer": 6,
+    "points": 15,
+    "hint": "Bitta uchburchakda 3 ta tomon bor."
+  },
+  {
+    "id": "geo_076",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "To‘rtburchakning nechta burchagi bor?",
+    "answer": 4,
+    "points": 10,
+    "hint": "Ko‘pburchakning nomi uning burchaklari sonini bildiradi.",
+    "visual": {
+      "sides": 4
+    }
+  },
+  {
+    "id": "geo_077",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "2 ta alohida to‘rtburchakda jami nechta tomon bor?",
+    "answer": 8,
+    "points": 15,
+    "hint": "Bitta to‘rtburchakda 4 ta tomon bor."
+  },
+  {
+    "id": "geo_078",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Beshburchakning nechta burchagi bor?",
+    "answer": 5,
+    "points": 10,
+    "hint": "Ko‘pburchakning nomi uning burchaklari sonini bildiradi.",
+    "visual": {
+      "sides": 5
+    }
+  },
+  {
+    "id": "geo_079",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "2 ta alohida beshburchakda jami nechta tomon bor?",
+    "answer": 10,
+    "points": 15,
+    "hint": "Bitta beshburchakda 5 ta tomon bor."
+  },
+  {
+    "id": "geo_080",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Oltiburchakning nechta burchagi bor?",
+    "answer": 6,
+    "points": 10,
+    "hint": "Ko‘pburchakning nomi uning burchaklari sonini bildiradi.",
+    "visual": {
+      "sides": 6
+    }
+  },
+  {
+    "id": "geo_081",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "2 ta alohida oltiburchakda jami nechta tomon bor?",
+    "answer": 12,
+    "points": 15,
+    "hint": "Bitta oltiburchakda 6 ta tomon bor."
+  },
+  {
+    "id": "geo_082",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Yettiburchakning nechta burchagi bor?",
+    "answer": 7,
+    "points": 10,
+    "hint": "Ko‘pburchakning nomi uning burchaklari sonini bildiradi.",
+    "visual": {
+      "sides": 7
+    }
+  },
+  {
+    "id": "geo_083",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "2 ta alohida yettiburchakda jami nechta tomon bor?",
+    "answer": 14,
+    "points": 15,
+    "hint": "Bitta yettiburchakda 7 ta tomon bor."
+  },
+  {
+    "id": "geo_084",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Sakkizburchakning nechta burchagi bor?",
+    "answer": 8,
+    "points": 10,
+    "hint": "Ko‘pburchakning nomi uning burchaklari sonini bildiradi.",
+    "visual": {
+      "sides": 8
+    }
+  },
+  {
+    "id": "geo_085",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "polygons",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "2 ta alohida sakkizburchakda jami nechta tomon bor?",
+    "answer": 16,
+    "points": 15,
+    "hint": "Bitta sakkizburchakda 8 ta tomon bor."
+  },
+  {
+    "id": "geo_086",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "square-sides",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning bitta tomoni 3 sm. Uning barcha 4 ta tomoni yig‘indisi (perimetri) necha sm?",
+    "answer": 12,
+    "points": 15,
+    "hint": "Kvadratning barcha tomonlari teng: 4 × tomon.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_087",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "square-sides",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning bitta tomoni 4 sm. Uning barcha 4 ta tomoni yig‘indisi (perimetri) necha sm?",
+    "answer": 16,
+    "points": 15,
+    "hint": "Kvadratning barcha tomonlari teng: 4 × tomon.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_088",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "square-sides",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning bitta tomoni 5 sm. Uning barcha 4 ta tomoni yig‘indisi (perimetri) necha sm?",
+    "answer": 20,
+    "points": 15,
+    "hint": "Kvadratning barcha tomonlari teng: 4 × tomon.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_089",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "square-sides",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning bitta tomoni 6 sm. Uning barcha 4 ta tomoni yig‘indisi (perimetri) necha sm?",
+    "answer": 24,
+    "points": 15,
+    "hint": "Kvadratning barcha tomonlari teng: 4 × tomon.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_090",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "square-sides",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning bitta tomoni 7 sm. Uning barcha 4 ta tomoni yig‘indisi (perimetri) necha sm?",
+    "answer": 28,
+    "points": 15,
+    "hint": "Kvadratning barcha tomonlari teng: 4 × tomon.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_091",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "square-sides",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning bitta tomoni 8 sm. Uning barcha 4 ta tomoni yig‘indisi (perimetri) necha sm?",
+    "answer": 32,
+    "points": 15,
+    "hint": "Kvadratning barcha tomonlari teng: 4 × tomon.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_092",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "square-sides",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning bitta tomoni 9 sm. Uning barcha 4 ta tomoni yig‘indisi (perimetri) necha sm?",
+    "answer": 36,
+    "points": 15,
+    "hint": "Kvadratning barcha tomonlari teng: 4 × tomon.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_093",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "square-sides",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning bitta tomoni 10 sm. Uning barcha 4 ta tomoni yig‘indisi (perimetri) necha sm?",
+    "answer": 40,
+    "points": 15,
+    "hint": "Kvadratning barcha tomonlari teng: 4 × tomon.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_094",
+    "grade": 2,
+    "world": "world_4",
+    "topic": "square-sides",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kvadratning bitta tomoni 11 sm. Uning barcha 4 ta tomoni yig‘indisi (perimetri) necha sm?",
+    "answer": 44,
+    "points": 15,
+    "hint": "Kvadratning barcha tomonlari teng: 4 × tomon.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_095",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "1 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 4,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_096",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "2 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 8,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_097",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "3 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 12,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_098",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "4 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 16,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_099",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "5 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 20,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_100",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "6 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 24,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_101",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "7 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 28,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_102",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "8 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 32,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_103",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "9 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 36,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_104",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "10 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 40,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_105",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "11 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 44,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_106",
+    "grade": 2,
+    "world": "world_3",
+    "topic": "angle-count",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "12 ta kvadrat shaklidagi varaqda jami nechta to‘g‘ri burchak bor?",
+    "answer": 48,
+    "points": 15,
+    "hint": "Har bir kvadratda 4 ta to‘g‘ri burchak bor."
+  },
+  {
+    "id": "geo_107",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "2 sm necha millimetrga teng?",
+    "answer": 20,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_108",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "3 sm necha millimetrga teng?",
+    "answer": 30,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_109",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "4 sm necha millimetrga teng?",
+    "answer": 40,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_110",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "5 sm necha millimetrga teng?",
+    "answer": 50,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_111",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "6 sm necha millimetrga teng?",
+    "answer": 60,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_112",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "7 sm necha millimetrga teng?",
+    "answer": 70,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_113",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "8 sm necha millimetrga teng?",
+    "answer": 80,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_114",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "9 sm necha millimetrga teng?",
+    "answer": 90,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_115",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "10 sm necha millimetrga teng?",
+    "answer": 100,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_116",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "11 sm necha millimetrga teng?",
+    "answer": 110,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_117",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "12 sm necha millimetrga teng?",
+    "answer": 120,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_118",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "cm-to-mm",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "13 sm necha millimetrga teng?",
+    "answer": 130,
+    "points": 10,
+    "hint": "1 sm = 10 mm.",
+    "unit": "mm"
+  },
+  {
+    "id": "geo_119",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "20 mm necha santimetrga teng?",
+    "answer": 2,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_120",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "30 mm necha santimetrga teng?",
+    "answer": 3,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_121",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "40 mm necha santimetrga teng?",
+    "answer": 4,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_122",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "50 mm necha santimetrga teng?",
+    "answer": 5,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_123",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "60 mm necha santimetrga teng?",
+    "answer": 6,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_124",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "70 mm necha santimetrga teng?",
+    "answer": 7,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_125",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "80 mm necha santimetrga teng?",
+    "answer": 8,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_126",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "90 mm necha santimetrga teng?",
+    "answer": 9,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_127",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "100 mm necha santimetrga teng?",
+    "answer": 10,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_128",
+    "grade": 3,
+    "world": "world_6",
+    "topic": "mm-to-cm",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "110 mm necha santimetrga teng?",
+    "answer": 11,
+    "points": 15,
+    "hint": "Millimetrni 10 ga bo‘ling.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_129",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 2 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 8,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 2
+    }
+  },
+  {
+    "id": "geo_130",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 3 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 12,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 3
+    }
+  },
+  {
+    "id": "geo_131",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 4 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 16,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 4
+    }
+  },
+  {
+    "id": "geo_132",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 5 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 20,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 5
+    }
+  },
+  {
+    "id": "geo_133",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 6 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 24,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 6
+    }
+  },
+  {
+    "id": "geo_134",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 7 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 28,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 7
+    }
+  },
+  {
+    "id": "geo_135",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 8 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 32,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 8
+    }
+  },
+  {
+    "id": "geo_136",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 9 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 36,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 9
+    }
+  },
+  {
+    "id": "geo_137",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 10 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 40,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 10
+    }
+  },
+  {
+    "id": "geo_138",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 11 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 44,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 11
+    }
+  },
+  {
+    "id": "geo_139",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 12 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 48,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 12
+    }
+  },
+  {
+    "id": "geo_140",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 13 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 52,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 13
+    }
+  },
+  {
+    "id": "geo_141",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 14 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 56,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 14
+    }
+  },
+  {
+    "id": "geo_142",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "question": "Tomoni 15 sm bo‘lgan kvadratning perimetrini toping.",
+    "answer": 60,
+    "points": 10,
+    "hint": "P = 4 × a formulasidan foydalaning.",
+    "unit": "sm",
+    "visual": {
+      "shape": "square",
+      "a": 15
+    }
+  },
+  {
+    "id": "geo_143",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 3 sm va 5 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 16,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 3,
+      "b": 5
+    }
+  },
+  {
+    "id": "geo_144",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 4 sm va 6 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 20,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 4,
+      "b": 6
+    }
+  },
+  {
+    "id": "geo_145",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 5 sm va 8 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 26,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 5,
+      "b": 8
+    }
+  },
+  {
+    "id": "geo_146",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 6 sm va 9 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 30,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 6,
+      "b": 9
+    }
+  },
+  {
+    "id": "geo_147",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 7 sm va 4 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 22,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 7,
+      "b": 4
+    }
+  },
+  {
+    "id": "geo_148",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 8 sm va 3 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 22,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 8,
+      "b": 3
+    }
+  },
+  {
+    "id": "geo_149",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 9 sm va 5 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 28,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 9,
+      "b": 5
+    }
+  },
+  {
+    "id": "geo_150",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 10 sm va 4 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 28,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 10,
+      "b": 4
+    }
+  },
+  {
+    "id": "geo_151",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 11 sm va 6 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 34,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 11,
+      "b": 6
+    }
+  },
+  {
+    "id": "geo_152",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 12 sm va 5 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 34,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 12,
+      "b": 5
+    }
+  },
+  {
+    "id": "geo_153",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 6 sm va 7 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 26,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 6,
+      "b": 7
+    }
+  },
+  {
+    "id": "geo_154",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "rect-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 8 sm va 9 sm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm?",
+    "answer": 34,
+    "points": 15,
+    "hint": "P = 2 × (a + b).",
+    "unit": "sm",
+    "visual": {
+      "shape": "rectangle",
+      "a": 8,
+      "b": 9
+    }
+  },
+  {
+    "id": "geo_155",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "triangle-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Barcha tomonlari 2 sm bo‘lgan teng tomonli uchburchakning perimetri necha sm?",
+    "answer": 6,
+    "points": 15,
+    "hint": "Uchburchakning 3 ta tomonini qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_156",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "triangle-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Barcha tomonlari 3 sm bo‘lgan teng tomonli uchburchakning perimetri necha sm?",
+    "answer": 9,
+    "points": 15,
+    "hint": "Uchburchakning 3 ta tomonini qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_157",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "triangle-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Barcha tomonlari 4 sm bo‘lgan teng tomonli uchburchakning perimetri necha sm?",
+    "answer": 12,
+    "points": 15,
+    "hint": "Uchburchakning 3 ta tomonini qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_158",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "triangle-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Barcha tomonlari 5 sm bo‘lgan teng tomonli uchburchakning perimetri necha sm?",
+    "answer": 15,
+    "points": 15,
+    "hint": "Uchburchakning 3 ta tomonini qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_159",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "triangle-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Barcha tomonlari 6 sm bo‘lgan teng tomonli uchburchakning perimetri necha sm?",
+    "answer": 18,
+    "points": 15,
+    "hint": "Uchburchakning 3 ta tomonini qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_160",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "triangle-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Barcha tomonlari 7 sm bo‘lgan teng tomonli uchburchakning perimetri necha sm?",
+    "answer": 21,
+    "points": 15,
+    "hint": "Uchburchakning 3 ta tomonini qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_161",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "triangle-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Barcha tomonlari 8 sm bo‘lgan teng tomonli uchburchakning perimetri necha sm?",
+    "answer": 24,
+    "points": 15,
+    "hint": "Uchburchakning 3 ta tomonini qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_162",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "triangle-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Barcha tomonlari 9 sm bo‘lgan teng tomonli uchburchakning perimetri necha sm?",
+    "answer": 27,
+    "points": 15,
+    "hint": "Uchburchakning 3 ta tomonini qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_163",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "triangle-perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Barcha tomonlari 10 sm bo‘lgan teng tomonli uchburchakning perimetri necha sm?",
+    "answer": 30,
+    "points": 15,
+    "hint": "Uchburchakning 3 ta tomonini qo‘shing.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_164",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-area-intro",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 2 sm bo‘lgan kvadratning yuzasi necha sm²?",
+    "answer": 4,
+    "points": 25,
+    "hint": "S = a × a.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "square",
+      "a": 2
+    }
+  },
+  {
+    "id": "geo_165",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-area-intro",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 3 sm bo‘lgan kvadratning yuzasi necha sm²?",
+    "answer": 9,
+    "points": 25,
+    "hint": "S = a × a.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "square",
+      "a": 3
+    }
+  },
+  {
+    "id": "geo_166",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-area-intro",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 4 sm bo‘lgan kvadratning yuzasi necha sm²?",
+    "answer": 16,
+    "points": 25,
+    "hint": "S = a × a.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "square",
+      "a": 4
+    }
+  },
+  {
+    "id": "geo_167",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-area-intro",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 5 sm bo‘lgan kvadratning yuzasi necha sm²?",
+    "answer": 25,
+    "points": 25,
+    "hint": "S = a × a.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "square",
+      "a": 5
+    }
+  },
+  {
+    "id": "geo_168",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-area-intro",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 6 sm bo‘lgan kvadratning yuzasi necha sm²?",
+    "answer": 36,
+    "points": 25,
+    "hint": "S = a × a.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "square",
+      "a": 6
+    }
+  },
+  {
+    "id": "geo_169",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-area-intro",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 7 sm bo‘lgan kvadratning yuzasi necha sm²?",
+    "answer": 49,
+    "points": 25,
+    "hint": "S = a × a.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "square",
+      "a": 7
+    }
+  },
+  {
+    "id": "geo_170",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-area-intro",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 8 sm bo‘lgan kvadratning yuzasi necha sm²?",
+    "answer": 64,
+    "points": 25,
+    "hint": "S = a × a.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "square",
+      "a": 8
+    }
+  },
+  {
+    "id": "geo_171",
+    "grade": 3,
+    "world": "world_7",
+    "topic": "square-area-intro",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 9 sm bo‘lgan kvadratning yuzasi necha sm²?",
+    "answer": 81,
+    "points": 25,
+    "hint": "S = a × a.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "square",
+      "a": 9
+    }
+  },
+  {
+    "id": "geo_172",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 3 sm va 4 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 12,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 3,
+      "b": 4
+    }
+  },
+  {
+    "id": "geo_173",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 4 sm va 7 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 28,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 4,
+      "b": 7
+    }
+  },
+  {
+    "id": "geo_174",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 5 sm va 6 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 30,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 5,
+      "b": 6
+    }
+  },
+  {
+    "id": "geo_175",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 5 sm va 9 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 45,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 5,
+      "b": 9
+    }
+  },
+  {
+    "id": "geo_176",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 6 sm va 8 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 48,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 6,
+      "b": 8
+    }
+  },
+  {
+    "id": "geo_177",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 7 sm va 8 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 56,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 7,
+      "b": 8
+    }
+  },
+  {
+    "id": "geo_178",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 8 sm va 9 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 72,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 8,
+      "b": 9
+    }
+  },
+  {
+    "id": "geo_179",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 9 sm va 11 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 99,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 9,
+      "b": 11
+    }
+  },
+  {
+    "id": "geo_180",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 10 sm va 6 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 60,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 10,
+      "b": 6
+    }
+  },
+  {
+    "id": "geo_181",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 12 sm va 4 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 48,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 12,
+      "b": 4
+    }
+  },
+  {
+    "id": "geo_182",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 11 sm va 5 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 55,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 11,
+      "b": 5
+    }
+  },
+  {
+    "id": "geo_183",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 13 sm va 3 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 39,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 13,
+      "b": 3
+    }
+  },
+  {
+    "id": "geo_184",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 14 sm va 5 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 70,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 14,
+      "b": 5
+    }
+  },
+  {
+    "id": "geo_185",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 15 sm va 4 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 60,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 15,
+      "b": 4
+    }
+  },
+  {
+    "id": "geo_186",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "rect-area",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Tomonlari 12 sm va 8 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "answer": 96,
+    "points": 15,
+    "hint": "S = a × b.",
+    "unit": "sm²",
+    "visual": {
+      "shape": "rectangle",
+      "a": 12,
+      "b": 8
+    }
+  },
+  {
+    "id": "geo_187",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-square",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning perimetri 16 sm. Uning bitta tomoni uzunligi necha sm?",
+    "answer": 4,
+    "points": 25,
+    "hint": "Perimetrni 4 ga bo‘ling: a = P : 4.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_188",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-square",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning perimetri 20 sm. Uning bitta tomoni uzunligi necha sm?",
+    "answer": 5,
+    "points": 25,
+    "hint": "Perimetrni 4 ga bo‘ling: a = P : 4.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_189",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-square",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning perimetri 24 sm. Uning bitta tomoni uzunligi necha sm?",
+    "answer": 6,
+    "points": 25,
+    "hint": "Perimetrni 4 ga bo‘ling: a = P : 4.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_190",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-square",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning perimetri 28 sm. Uning bitta tomoni uzunligi necha sm?",
+    "answer": 7,
+    "points": 25,
+    "hint": "Perimetrni 4 ga bo‘ling: a = P : 4.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_191",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-square",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning perimetri 32 sm. Uning bitta tomoni uzunligi necha sm?",
+    "answer": 8,
+    "points": 25,
+    "hint": "Perimetrni 4 ga bo‘ling: a = P : 4.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_192",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-square",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning perimetri 36 sm. Uning bitta tomoni uzunligi necha sm?",
+    "answer": 9,
+    "points": 25,
+    "hint": "Perimetrni 4 ga bo‘ling: a = P : 4.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_193",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-square",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning perimetri 40 sm. Uning bitta tomoni uzunligi necha sm?",
+    "answer": 10,
+    "points": 25,
+    "hint": "Perimetrni 4 ga bo‘ling: a = P : 4.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_194",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-square",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning perimetri 44 sm. Uning bitta tomoni uzunligi necha sm?",
+    "answer": 11,
+    "points": 25,
+    "hint": "Perimetrni 4 ga bo‘ling: a = P : 4.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_195",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 24 sm², bir tomoni 4 sm. Ikkinchi tomoni necha sm?",
+    "answer": 6,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_196",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 30 sm², bir tomoni 5 sm. Ikkinchi tomoni necha sm?",
+    "answer": 6,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_197",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 36 sm², bir tomoni 6 sm. Ikkinchi tomoni necha sm?",
+    "answer": 6,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_198",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 42 sm², bir tomoni 7 sm. Ikkinchi tomoni necha sm?",
+    "answer": 6,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_199",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 48 sm², bir tomoni 6 sm. Ikkinchi tomoni necha sm?",
+    "answer": 8,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_200",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 54 sm², bir tomoni 9 sm. Ikkinchi tomoni necha sm?",
+    "answer": 6,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_201",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 60 sm², bir tomoni 10 sm. Ikkinchi tomoni necha sm?",
+    "answer": 6,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_202",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 72 sm², bir tomoni 8 sm. Ikkinchi tomoni necha sm?",
+    "answer": 9,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_203",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 84 sm², bir tomoni 12 sm. Ikkinchi tomoni necha sm?",
+    "answer": 7,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_204",
+    "grade": 4,
+    "world": "world_7",
+    "topic": "reverse-rect",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "To‘g‘ri to‘rtburchakning yuzasi 96 sm², bir tomoni 8 sm. Ikkinchi tomoni necha sm?",
+    "answer": 12,
+    "points": 25,
+    "hint": "Yuzani ma’lum tomonga bo‘ling: b = S : a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_205",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-faces",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Kubning nechta yog‘i (sirti) bor?",
+    "answer": 6,
+    "points": 15,
+    "hint": "Fazoviy shaklning tashqi yuzalarini sanang."
+  },
+  {
+    "id": "geo_206",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-edges",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kubning nechta qirrasi bor?",
+    "answer": 12,
+    "points": 25,
+    "hint": "Yoqlar tutashgan chiziqlarni sanang."
+  },
+  {
+    "id": "geo_207",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-vertices",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kubning nechta uchi bor?",
+    "answer": 8,
+    "points": 25,
+    "hint": "Qirralar tutashgan nuqtalarni sanang."
+  },
+  {
+    "id": "geo_208",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-faces",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Parallelepipedning nechta yog‘i (sirti) bor?",
+    "answer": 6,
+    "points": 15,
+    "hint": "Fazoviy shaklning tashqi yuzalarini sanang."
+  },
+  {
+    "id": "geo_209",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-edges",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Parallelepipedning nechta qirrasi bor?",
+    "answer": 12,
+    "points": 25,
+    "hint": "Yoqlar tutashgan chiziqlarni sanang."
+  },
+  {
+    "id": "geo_210",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-vertices",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Parallelepipedning nechta uchi bor?",
+    "answer": 8,
+    "points": 25,
+    "hint": "Qirralar tutashgan nuqtalarni sanang."
+  },
+  {
+    "id": "geo_211",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-faces",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Piramida (to‘rtburchak asosli)ning nechta yog‘i (sirti) bor?",
+    "answer": 5,
+    "points": 15,
+    "hint": "Fazoviy shaklning tashqi yuzalarini sanang."
+  },
+  {
+    "id": "geo_212",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-edges",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Piramida (to‘rtburchak asosli)ning nechta qirrasi bor?",
+    "answer": 8,
+    "points": 25,
+    "hint": "Yoqlar tutashgan chiziqlarni sanang."
+  },
+  {
+    "id": "geo_213",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-vertices",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Piramida (to‘rtburchak asosli)ning nechta uchi bor?",
+    "answer": 5,
+    "points": 25,
+    "hint": "Qirralar tutashgan nuqtalarni sanang."
+  },
+  {
+    "id": "geo_214",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-faces",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Silindrning nechta yog‘i (sirti) bor?",
+    "answer": 3,
+    "points": 15,
+    "hint": "Fazoviy shaklning tashqi yuzalarini sanang."
+  },
+  {
+    "id": "geo_215",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-edges",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Silindrning nechta qirrasi bor?",
+    "answer": 2,
+    "points": 25,
+    "hint": "Yoqlar tutashgan chiziqlarni sanang."
+  },
+  {
+    "id": "geo_216",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-vertices",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Silindrning nechta uchi bor?",
+    "answer": 0,
+    "points": 25,
+    "hint": "Qirralar tutashgan nuqtalarni sanang."
+  },
+  {
+    "id": "geo_217",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-faces",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Konusning nechta yog‘i (sirti) bor?",
+    "answer": 2,
+    "points": 15,
+    "hint": "Fazoviy shaklning tashqi yuzalarini sanang."
+  },
+  {
+    "id": "geo_218",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-edges",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Konusning nechta qirrasi bor?",
+    "answer": 1,
+    "points": 25,
+    "hint": "Yoqlar tutashgan chiziqlarni sanang."
+  },
+  {
+    "id": "geo_219",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-vertices",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Konusning nechta uchi bor?",
+    "answer": 1,
+    "points": 25,
+    "hint": "Qirralar tutashgan nuqtalarni sanang."
+  },
+  {
+    "id": "geo_220",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-faces",
+    "difficulty": "medium",
+    "type": "number",
+    "question": "Sharning nechta yog‘i (sirti) bor?",
+    "answer": 1,
+    "points": 15,
+    "hint": "Fazoviy shaklning tashqi yuzalarini sanang."
+  },
+  {
+    "id": "geo_221",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-edges",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Sharning nechta qirrasi bor?",
+    "answer": 0,
+    "points": 25,
+    "hint": "Yoqlar tutashgan chiziqlarni sanang."
+  },
+  {
+    "id": "geo_222",
+    "grade": 4,
+    "world": "world_5",
+    "topic": "solid-vertices",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Sharning nechta uchi bor?",
+    "answer": 0,
+    "points": 25,
+    "hint": "Qirralar tutashgan nuqtalarni sanang."
+  },
+  {
+    "id": "geo_223",
+    "grade": 4,
+    "world": "world_8",
+    "topic": "composite-perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 2 sm bo‘lgan ikkita bir xil kvadrat bir tomoni bilan yopishtirildi. Hosil bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm? (Ichki umumiy qirra qo‘shilmaydi!)",
+    "answer": 12,
+    "points": 25,
+    "hint": "Ichki umumiy qirra tashqi perimetrga kirmaydi: 6 × a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_224",
+    "grade": 4,
+    "world": "world_8",
+    "topic": "composite-perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 3 sm bo‘lgan ikkita bir xil kvadrat bir tomoni bilan yopishtirildi. Hosil bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm? (Ichki umumiy qirra qo‘shilmaydi!)",
+    "answer": 18,
+    "points": 25,
+    "hint": "Ichki umumiy qirra tashqi perimetrga kirmaydi: 6 × a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_225",
+    "grade": 4,
+    "world": "world_8",
+    "topic": "composite-perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 4 sm bo‘lgan ikkita bir xil kvadrat bir tomoni bilan yopishtirildi. Hosil bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm? (Ichki umumiy qirra qo‘shilmaydi!)",
+    "answer": 24,
+    "points": 25,
+    "hint": "Ichki umumiy qirra tashqi perimetrga kirmaydi: 6 × a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_226",
+    "grade": 4,
+    "world": "world_8",
+    "topic": "composite-perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 5 sm bo‘lgan ikkita bir xil kvadrat bir tomoni bilan yopishtirildi. Hosil bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm? (Ichki umumiy qirra qo‘shilmaydi!)",
+    "answer": 30,
+    "points": 25,
+    "hint": "Ichki umumiy qirra tashqi perimetrga kirmaydi: 6 × a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_227",
+    "grade": 4,
+    "world": "world_8",
+    "topic": "composite-perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 6 sm bo‘lgan ikkita bir xil kvadrat bir tomoni bilan yopishtirildi. Hosil bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm? (Ichki umumiy qirra qo‘shilmaydi!)",
+    "answer": 36,
+    "points": 25,
+    "hint": "Ichki umumiy qirra tashqi perimetrga kirmaydi: 6 × a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_228",
+    "grade": 4,
+    "world": "world_8",
+    "topic": "composite-perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 7 sm bo‘lgan ikkita bir xil kvadrat bir tomoni bilan yopishtirildi. Hosil bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm? (Ichki umumiy qirra qo‘shilmaydi!)",
+    "answer": 42,
+    "points": 25,
+    "hint": "Ichki umumiy qirra tashqi perimetrga kirmaydi: 6 × a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_229",
+    "grade": 4,
+    "world": "world_8",
+    "topic": "composite-perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 8 sm bo‘lgan ikkita bir xil kvadrat bir tomoni bilan yopishtirildi. Hosil bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm? (Ichki umumiy qirra qo‘shilmaydi!)",
+    "answer": 48,
+    "points": 25,
+    "hint": "Ichki umumiy qirra tashqi perimetrga kirmaydi: 6 × a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_230",
+    "grade": 4,
+    "world": "world_8",
+    "topic": "composite-perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Tomoni 9 sm bo‘lgan ikkita bir xil kvadrat bir tomoni bilan yopishtirildi. Hosil bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha sm? (Ichki umumiy qirra qo‘shilmaydi!)",
+    "answer": 54,
+    "points": 25,
+    "hint": "Ichki umumiy qirra tashqi perimetrga kirmaydi: 6 × a.",
+    "unit": "sm"
+  },
+  {
+    "id": "geo_231",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 25° ga teng. Bu qanday burchak?",
+    "answer": "O‘tkir burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_232",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 40° ga teng. Bu qanday burchak?",
+    "answer": "O‘tkir burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_233",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 55° ga teng. Bu qanday burchak?",
+    "answer": "O‘tkir burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_234",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 70° ga teng. Bu qanday burchak?",
+    "answer": "O‘tkir burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_235",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 85° ga teng. Bu qanday burchak?",
+    "answer": "O‘tkir burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_236",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 95° ga teng. Bu qanday burchak?",
+    "answer": "O‘tmas burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_237",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 115° ga teng. Bu qanday burchak?",
+    "answer": "O‘tmas burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_238",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 140° ga teng. Bu qanday burchak?",
+    "answer": "O‘tmas burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_239",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 160° ga teng. Bu qanday burchak?",
+    "answer": "O‘tmas burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_240",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-angle",
+    "difficulty": "hard",
+    "type": "choice",
+    "question": "Soat millari orasidagi burchak 175° ga teng. Bu qanday burchak?",
+    "answer": "O‘tmas burchak",
+    "points": 25,
+    "hint": "90° dan kichik — o‘tkir, 90° dan katta — o‘tmas.",
+    "options": [
+      "O‘tkir burchak",
+      "To‘g‘ri burchak",
+      "O‘tmas burchak"
+    ]
+  },
+  {
+    "id": "geo_241",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-area-perim",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning tomoni 3 sm. Uning yuzasi (sm²) va perimetri (sm) son qiymatlari yig‘indisi nechaga teng?",
+    "answer": 21,
+    "points": 25,
+    "hint": "Avval S = a² va P = 4a ni toping, so‘ng qo‘shing."
+  },
+  {
+    "id": "geo_242",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-area-perim",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning tomoni 4 sm. Uning yuzasi (sm²) va perimetri (sm) son qiymatlari yig‘indisi nechaga teng?",
+    "answer": 32,
+    "points": 25,
+    "hint": "Avval S = a² va P = 4a ni toping, so‘ng qo‘shing."
+  },
+  {
+    "id": "geo_243",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-area-perim",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning tomoni 5 sm. Uning yuzasi (sm²) va perimetri (sm) son qiymatlari yig‘indisi nechaga teng?",
+    "answer": 45,
+    "points": 25,
+    "hint": "Avval S = a² va P = 4a ni toping, so‘ng qo‘shing."
+  },
+  {
+    "id": "geo_244",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-area-perim",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning tomoni 6 sm. Uning yuzasi (sm²) va perimetri (sm) son qiymatlari yig‘indisi nechaga teng?",
+    "answer": 60,
+    "points": 25,
+    "hint": "Avval S = a² va P = 4a ni toping, so‘ng qo‘shing."
+  },
+  {
+    "id": "geo_245",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-area-perim",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning tomoni 7 sm. Uning yuzasi (sm²) va perimetri (sm) son qiymatlari yig‘indisi nechaga teng?",
+    "answer": 77,
+    "points": 25,
+    "hint": "Avval S = a² va P = 4a ni toping, so‘ng qo‘shing."
+  },
+  {
+    "id": "geo_246",
+    "grade": 4,
+    "world": "world_9",
+    "topic": "championship-area-perim",
+    "difficulty": "hard",
+    "type": "number",
+    "question": "Kvadratning tomoni 8 sm. Uning yuzasi (sm²) va perimetri (sm) son qiymatlari yig‘indisi nechaga teng?",
+    "answer": 96,
+    "points": 25,
+    "hint": "Avval S = a² va P = 4a ni toping, so‘ng qo‘shing."
+  }
+]

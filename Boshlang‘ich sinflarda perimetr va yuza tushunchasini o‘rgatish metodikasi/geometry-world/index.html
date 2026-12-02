@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#4361EE">
+  <meta name="description" content="Geometriya olami: Perimetr va yuza — 1–4-sinf o‘quvchilari uchun interaktiv 2D ta’limiy o‘yin">
+  <title>Geometriya olami: Perimetr va yuza</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon-192.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Free -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- App Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/world-map.css">
+  <link rel="stylesheet" href="css/gameplay.css">
+  <link rel="stylesheet" href="css/geometry.css">
+  <link rel="stylesheet" href="css/grid.css">
+  <link rel="stylesheet" href="css/ruler.css">
+  <link rel="stylesheet" href="css/constructor.css">
+  <link rel="stylesheet" href="css/mini-games.css">
+  <link rel="stylesheet" href="css/rewards.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- ==================== 1. MAIN MENU SCREEN ==================== -->
+    <section id="screen-menu" class="screen screen--active" aria-label="Bosh sahifa">
+      <div class="menu-bg-shapes" aria-hidden="true">
+        <div class="float-shape shape-square"></div>
+        <div class="float-shape shape-triangle"></div>
+        <div class="float-shape shape-circle"></div>
+        <div class="float-shape shape-pentagon"></div>
+        <div class="float-symbol symbol-p">P = 4a</div>
+        <div class="float-symbol symbol-s">S = a × b</div>
+        <div class="float-symbol symbol-unit">sm²</div>
+      </div>
+
+      <header class="menu-topbar">
+        <button type="button" id="btn-menu-profile" class="pill-btn pill-btn--light" aria-label="Profil va avatar">
+          <span class="avatar-badge" id="menu-avatar-icon"><i class="fa-solid fa-user-astronaut"></i></span>
+          <span id="menu-player-name">Sayyoh</span>
+        </button>
+        <div class="menu-topbar__actions">
+          <button type="button" id="btn-menu-sound" class="icon-btn" aria-label="Ovozni yoqish yoki o‘chirish">
+            <i class="fa-solid fa-volume-high"></i>
+          </button>
+          <button type="button" id="btn-menu-fullscreen" class="icon-btn" aria-label="To‘liq ekran rejimi">
+            <i class="fa-solid fa-expand"></i>
+          </button>
+        </div>
+      </header>
+
+      <main class="menu-center">
+        <div class="menu-hero">
+          <div class="hero-character" aria-hidden="true">
+            <div class="character-aura"></div>
+            <div class="character-body">
+              <i class="fa-solid fa-user-astronaut"></i>
+            </div>
+            <div class="character-speech">Salom! Geometriya olamiga xush kelibsan!</div>
+          </div>
+          <div class="menu-logo">
+            <span class="menu-logo__badge">1–4-sinf interaktiv sarguzasht</span>
+            <h1 class="menu-logo__title">GEOMETRIYA OLAMI</h1>
+            <p class="menu-logo__subtitle">Perimetr va yuza</p>
+          </div>
+        </div>
+
+        <nav class="menu-buttons" aria-label="Asosiy menyu">
+          <button type="button" id="btn-start-game" class="btn btn--primary btn--lg">
+            <i class="fa-solid fa-play"></i>
+            <span>O‘yinni boshlash</span>
+          </button>
+          <button type="button" id="btn-continue-game" class="btn btn--green btn--lg" hidden>
+            <i class="fa-solid fa-rotate-right"></i>
+            <span>Davom ettirish</span>
+          </button>
+          <button type="button" id="btn-open-map" class="btn btn--purple btn--lg">
+            <i class="fa-solid fa-map"></i>
+            <span>Hududlar xaritasi</span>
+          </button>
+          <button type="button" id="btn-open-practice" class="btn btn--orange btn--lg">
+            <i class="fa-solid fa-puzzle-piece"></i>
+            <span>Erkin mashq</span>
+          </button>
+          <div class="menu-buttons__row">
+            <button type="button" id="btn-open-achievements" class="btn btn--yellow">
+              <i class="fa-solid fa-trophy"></i>
+              <span>Mening yutuqlarim</span>
+            </button>
+            <button type="button" id="btn-open-settings" class="btn btn--light">
+              <i class="fa-solid fa-gear"></i>
+              <span>Sozlamalar</span>
+            </button>
+          </div>
+        </nav>
+      </main>
+    </section>
+
+    <!-- ==================== 2. WORLD MAP SCREEN ==================== -->
+    <section id="screen-map" class="screen" aria-label="Hududlar xaritasi" hidden>
+      <header class="app-header">
+        <div class="app-header__left">
+          <button type="button" id="btn-map-profile" class="player-chip" aria-label="O‘yinchi profili">
+            <span class="avatar-badge" id="map-avatar-icon"><i class="fa-solid fa-user-astronaut"></i></span>
+            <div class="player-chip__info">
+              <strong id="map-player-name">Sayyoh</strong>
+              <span id="map-player-level">1-daraja</span>
+            </div>
+          </button>
+        </div>
+        <div class="app-header__stats">
+          <div class="stat-pill stat-pill--star" title="Yig‘ilgan yulduzlar">
+            <i class="fa-solid fa-star"></i>
+            <span id="map-total-stars">0</span>
+          </div>
+          <div class="stat-pill stat-pill--score" title="Umumiy ball">
+            <i class="fa-solid fa-gem"></i>
+            <span id="map-total-score">0</span>
+          </div>
+          <div class="progress-pill" title="Umumiy progress">
+            <div class="progress-pill__bar">
+              <div class="progress-pill__fill" id="map-progress-fill" style="width: 0%"></div>
+            </div>
+            <span id="map-progress-text">0%</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="map-content">
+        <div class="section-heading">
+          <h2><i class="fa-solid fa-map"></i> Geometriya olami xaritasi</h2>
+          <p>Hududni tanlang va geometrik topshiriqlarni bajarib, yangi manzillarni oching!</p>
+        </div>
+        <div id="worlds-grid" class="worlds-grid"></div>
+      </main>
+    </section>
+
+    <!-- ==================== 3. FREE PRACTICE & MINI-GAMES SCREEN ==================== -->
+    <section id="screen-practice" class="screen" aria-label="Erkin mashq va mini-o‘yinlar" hidden>
+      <header class="app-header">
+        <div class="app-header__left">
+          <button type="button" class="icon-btn nav-back-btn" data-route="map" aria-label="Xaritaga qaytish">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <h2 class="header-title"><i class="fa-solid fa-puzzle-piece"></i> Erkin mashq</h2>
+        </div>
+        <div class="app-header__stats">
+          <div class="stat-pill stat-pill--star">
+            <i class="fa-solid fa-star"></i>
+            <span id="practice-total-stars">0</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="practice-content">
+        <!-- Grade & Topic Selector -->
+        <div class="card practice-filter-card">
+          <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Tezkor mashq generatori</h3>
+          <p>Sinf va mavzuni tanlab, cheksiz yangi topshiriqlarni bajaring:</p>
+          <div class="filter-controls">
+            <label class="filter-field">
+              <span>Sinf:</span>
+              <select id="practice-grade-select">
+                <option value="1">1-sinf</option>
+                <option value="2">2-sinf</option>
+                <option value="3">3-sinf</option>
+                <option value="4">4-sinf</option>
+              </select>
+            </label>
+            <label class="filter-field">
+              <span>Mavzu:</span>
+              <select id="practice-topic-select">
+                <option value="all">Barcha mavzular</option>
+                <option value="shapes">Geometrik shakllar</option>
+                <option value="perimeter">Perimetr</option>
+                <option value="measurement">Uzunlikni o‘lchash</option>
+                <option value="area">Yuza</option>
+                <option value="rectangle">To‘g‘ri to‘rtburchak va kvadrat</option>
+                <option value="comparison">Perimetr va yuzani taqqoslash</option>
+                <option value="real-world">Hayotiy masalalar</option>
+              </select>
+            </label>
+            <label class="filter-field">
+              <span>Qiyinlik:</span>
+              <select id="practice-difficulty-select">
+                <option value="all">Aralash</option>
+                <option value="easy">Oson</option>
+                <option value="medium">O‘rta</option>
+                <option value="hard">Murakkab</option>
+              </select>
+            </label>
+            <button type="button" id="btn-start-custom-practice" class="btn btn--primary">
+              <i class="fa-solid fa-play"></i>
+              <span>Mashqni boshlash</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Special Perimeter vs Area Lab Banner -->
+        <div class="card special-lab-banner">
+          <div class="special-lab-banner__info">
+            <span class="badge badge--purple">Maxsus modul</span>
+            <h3>Perimetr va yuzani farqlash laboratoriyasi</h3>
+            <p>Chegara (sm) va ichki maydon (sm²) o‘rtasidagi farqni jonli tajribalar orqali ko‘ring!</p>
+          </div>
+          <button type="button" id="btn-open-diff-lab" class="btn btn--purple">
+            <i class="fa-solid fa-shapes"></i>
+            <span>Tajribani ochish</span>
+          </button>
+        </div>
+
+        <!-- 10 Mini-games -->
+        <div class="section-heading">
+          <h3><i class="fa-solid fa-gamepad"></i> 10 ta interaktiv mini-o‘yin</h3>
+          <p>Har bir mini-o‘yin ma’lum bir geometrik ko‘nikmani mustahkamlaydi.</p>
+        </div>
+        <div id="minigames-grid" class="minigames-grid"></div>
+      </main>
+    </section>
+
+    <!-- ==================== 4. GAMEPLAY SCREEN ==================== -->
+    <section id="screen-gameplay" class="screen" aria-label="O‘yin maydoni" hidden>
+      <header class="gameplay-header">
+        <div class="gameplay-header__left">
+          <button type="button" id="btn-gameplay-back" class="icon-btn" aria-label="Orqaga qaytish">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <div class="gameplay-title-wrap">
+            <span id="gameplay-world-name" class="gameplay-world-name">Hudud</span>
+            <span id="gameplay-stage-label" class="gameplay-stage-label">1-topshiriq</span>
+          </div>
+        </div>
+
+        <div class="gameplay-progress-wrap">
+          <div class="gameplay-progress-bar">
+            <div id="gameplay-progress-fill" class="gameplay-progress-fill" style="width: 0%"></div>
+          </div>
+          <span id="gameplay-progress-text" class="gameplay-progress-text">0 / 10</span>
+        </div>
+
+        <div class="gameplay-header__right">
+          <div class="stat-pill stat-pill--star">
+            <i class="fa-solid fa-star"></i>
+            <span id="gameplay-stars">0</span>
+          </div>
+          <div class="stat-pill stat-pill--score">
+            <i class="fa-solid fa-gem"></i>
+            <span id="gameplay-score">0</span>
+          </div>
+          <button type="button" id="btn-gameplay-sound" class="icon-btn" aria-label="Ovoz sozlamasi">
+            <i class="fa-solid fa-volume-high"></i>
+          </button>
+        </div>
+      </header>
+
+      <main id="gameplay-stage" class="gameplay-main">
+        <div class="gameplay-card">
+          <div class="gameplay-prompt-bar">
+            <span id="gameplay-topic-badge" class="badge badge--blue">Mavzu</span>
+            <span id="gameplay-diff-badge" class="badge badge--green">Oson</span>
+            <span id="gameplay-grade-badge" class="badge badge--light">1-sinf</span>
+          </div>
+
+          <h2 id="gameplay-question-text" class="gameplay-question-text">Topshiriq matni...</h2>
+
+          <!-- Interactive Workspace -->
+          <div id="gameplay-workspace" class="gameplay-workspace"></div>
+
+          <!-- Feedback Banner -->
+          <div id="gameplay-feedback" class="gameplay-feedback" hidden></div>
+        </div>
+      </main>
+
+      <footer class="gameplay-footer">
+        <button type="button" id="btn-help" class="btn btn--yellow">
+          <i class="fa-solid fa-circle-question"></i>
+          <span>Yordam</span>
+        </button>
+        <button type="button" id="btn-reset-task" class="btn btn--light">
+          <i class="fa-solid fa-rotate-right"></i>
+          <span>Qayta boshlash</span>
+        </button>
+        <button type="button" id="btn-check-answer" class="btn btn--primary">
+          <i class="fa-solid fa-circle-check"></i>
+          <span>Tekshirish</span>
+        </button>
+        <button type="button" id="btn-next-task" class="btn btn--green" hidden>
+          <i class="fa-solid fa-arrow-right"></i>
+          <span>Keyingi topshiriq</span>
+        </button>
+      </footer>
+    </section>
+
+    <!-- ==================== 5. ACHIEVEMENTS & PROGRESS SCREEN ==================== -->
+    <section id="screen-achievements" class="screen" aria-label="Mening yutuqlarim" hidden>
+      <header class="app-header">
+        <div class="app-header__left">
+          <button type="button" class="icon-btn nav-back-btn" data-route="map" aria-label="Xaritaga qaytish">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <h2 class="header-title"><i class="fa-solid fa-trophy"></i> Mening yutuqlarim</h2>
+        </div>
+      </header>
+
+      <main class="achievements-content">
+        <div id="stats-summary-grid" class="stats-summary-grid"></div>
+
+        <div class="achievements-columns">
+          <section class="card">
+            <h3><i class="fa-solid fa-chart-column"></i> Mavzular bo‘yicha natijalar</h3>
+            <div id="topic-stats-list" class="topic-stats-list"></div>
+            <div id="recommendations-box" class="recommendations-box"></div>
+          </section>
+
+          <section class="card">
+            <h3><i class="fa-solid fa-gift"></i> Maxsus mukofotlar</h3>
+            <div id="badges-grid" class="badges-grid"></div>
+          </section>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== BOTTOM NAVIGATION (VISIBLE ON HUB SCREENS) ==================== -->
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Pastki navigatsiya" hidden>
+      <button type="button" class="bottom-nav__item" data-route="menu" aria-label="Bosh sahifa">
+        <i class="fa-solid fa-house"></i>
+        <span>Bosh sahifa</span>
+      </button>
+      <button type="button" class="bottom-nav__item" data-route="map" aria-label="Xarita">
+        <i class="fa-solid fa-map"></i>
+        <span>Xarita</span>
+      </button>
+      <button type="button" class="bottom-nav__item" data-route="practice" aria-label="Mashqlar">
+        <i class="fa-solid fa-puzzle-piece"></i>
+        <span>Mashqlar</span>
+      </button>
+      <button type="button" class="bottom-nav__item" data-route="achievements" aria-label="Yutuqlar">
+        <i class="fa-solid fa-trophy"></i>
+        <span>Yutuqlar</span>
+      </button>
+      <button type="button" class="bottom-nav__item" id="btn-nav-settings" aria-label="Sozlamalar">
+        <i class="fa-solid fa-gear"></i>
+        <span>Sozlamalar</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ==================== MODALS ==================== -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden></div>
+
+  <!-- Settings Modal -->
+  <div id="modal-settings" class="modal" role="dialog" aria-modal="true" aria-labelledby="settings-title" hidden>
+    <div class="modal__header">
+      <h3 id="settings-title"><i class="fa-solid fa-gear"></i> O‘yin sozlamalari</h3>
+      <button type="button" class="icon-btn modal-close" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="modal__body">
+      <div class="setting-row">
+        <div>
+          <strong>Fon musiqasi</strong>
+          <small>Yengil o‘yin musiqasini yoqish/o‘chirish</small>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="setting-music">
+          <span class="switch__slider"></span>
+        </label>
+      </div>
+      <div class="setting-row">
+        <div>
+          <strong>Ovoz effektlari</strong>
+          <small>Tugma, to‘g‘ri va xato javob tovushlari</small>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="setting-sfx" checked>
+          <span class="switch__slider"></span>
+        </label>
+      </div>
+      <div class="setting-row">
+        <div>
+          <strong>Animatsiyalarni kamaytirish</strong>
+          <small>Harakatlarni soddalashtirish</small>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="setting-reduced-motion">
+          <span class="switch__slider"></span>
+        </label>
+      </div>
+      <div class="setting-row">
+        <div>
+          <strong>To‘liq ekran rejimi</strong>
+          <small>O‘yinni butun ekranda ochish</small>
+        </div>
+        <button type="button" id="btn-setting-fullscreen" class="btn btn--light btn--sm">
+          <i class="fa-solid fa-expand"></i> Almashtirish
+        </button>
+      </div>
+      <div class="setting-row">
+        <div>
+          <strong>Avatar va taxallus</strong>
+          <small>Qahramoningiz ko‘rinishini o‘zgartiring</small>
+        </div>
+        <button type="button" id="btn-setting-avatar" class="btn btn--light btn--sm">
+          <i class="fa-solid fa-user"></i> Tanlash
+        </button>
+      </div>
+      <div class="setting-row">
+        <div>
+          <strong>O‘yin qo‘llanmasi</strong>
+          <small>Qanday o‘ynash haqida qisqa ma’lumot</small>
+        </div>
+        <button type="button" id="btn-setting-guide" class="btn btn--light btn--sm">
+          <i class="fa-solid fa-circle-question"></i> Ochish
+        </button>
+      </div>
+      <div class="setting-row">
+        <div>
+          <strong>Interfeys tili</strong>
+          <small>Hozircha o‘zbek tili faol</small>
+        </div>
+        <select id="setting-lang" disabled>
+          <option value="uz" selected>O‘zbekcha</option>
+        </select>
+      </div>
+      <hr class="divider">
+      <div class="setting-row setting-row--danger">
+        <div>
+          <strong>Progressni qayta boshlash</strong>
+          <small>Barcha ball, yulduz va mukofotlar tozalanadi</small>
+        </div>
+        <button type="button" id="btn-setting-reset" class="btn btn--red btn--sm">
+          <i class="fa-solid fa-trash"></i> Tozalash
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Profile / Avatar Modal -->
+  <div id="modal-profile" class="modal" role="dialog" aria-modal="true" aria-labelledby="profile-title" hidden>
+    <div class="modal__header">
+      <h3 id="profile-title"><i class="fa-solid fa-user"></i> Qahramonni tanlang</h3>
+      <button type="button" class="icon-btn modal-close" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="modal__body">
+      <label class="input-group">
+        <span>Taxallusingiz (ixtiyoriy):</span>
+        <input type="text" id="profile-name-input" maxlength="20" placeholder="Masalan: Bilimdon">
+      </label>
+      <p class="field-label">Avatarni tanlang:</p>
+      <div id="avatar-picker" class="avatar-picker"></div>
+      <button type="button" id="btn-save-profile" class="btn btn--primary btn--block">
+        <i class="fa-solid fa-circle-check"></i> Saqlash
+      </button>
+    </div>
+  </div>
+
+  <!-- Help Modal (3-stage Help System) -->
+  <div id="modal-help" class="modal" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+    <div class="modal__header">
+      <h3 id="help-title"><i class="fa-solid fa-circle-question"></i> Yordam</h3>
+      <button type="button" class="icon-btn modal-close" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="modal__body">
+      <div id="help-steps-container" class="help-steps"></div>
+      <div class="modal__footer-actions">
+        <button type="button" id="btn-next-help-step" class="btn btn--yellow">
+          <i class="fa-solid fa-wand-magic-sparkles"></i> Keyingi maslahat
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Guide Modal -->
+  <div id="modal-guide" class="modal" role="dialog" aria-modal="true" aria-labelledby="guide-title" hidden>
+    <div class="modal__header">
+      <h3 id="guide-title"><i class="fa-solid fa-book-open"></i> O‘yin qo‘llanmasi</h3>
+      <button type="button" class="icon-btn modal-close" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="modal__body guide-body">
+      <p><strong>Geometriya olami</strong> — 1–4-sinf o‘quvchilari uchun perimetr va yuzani o‘rgatuvchi sarguzasht o‘yini.</p>
+      <ul>
+        <li><strong style="color: #EF476F;">Perimetr (sm, m)</strong> — shaklning <em>tashqi chegarasi</em> uzunligi. Uni panjara qurish yoki chegarani aylanib chiqish orqali topasiz.</li>
+        <li><strong style="color: #22C55E;">Yuza (sm², m²)</strong> — shakl egallagan <em>ichki maydon</em>. Uni birlik kataklarni sanash yoki bo‘yash orqali o‘rganasiz.</li>
+        <li>Har bir hududda topshiriqlarni bajarib, yulduz va mukofotlarni qo‘lga kiriting!</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Confirm Reset Modal -->
+  <div id="modal-confirm" class="modal modal--sm" role="dialog" aria-modal="true" aria-labelledby="confirm-title" hidden>
+    <div class="modal__header">
+      <h3 id="confirm-title"><i class="fa-solid fa-triangle-exclamation"></i> Tasdiqlash</h3>
+      <button type="button" class="icon-btn modal-close" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="modal__body">
+      <p>Haqiqatan ham barcha ball, yulduz, ochilgan hududlar va mukofotlarni o‘chirmoqchimisiz?</p>
+      <div class="modal__footer-actions">
+        <button type="button" class="btn btn--light modal-close">Bekor qilish</button>
+        <button type="button" id="btn-confirm-reset" class="btn btn--red">Ha, tozalash</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stage Complete Summary Modal -->
+  <div id="modal-complete" class="modal" role="dialog" aria-modal="true" aria-labelledby="complete-title" hidden>
+    <div class="modal__header">
+      <h3 id="complete-title"><i class="fa-solid fa-trophy"></i> Bosqich yakunlandi!</h3>
+    </div>
+    <div class="modal__body complete-body">
+      <div id="complete-stars-display" class="complete-stars"></div>
+      <h4 id="complete-message">Barakalla!</h4>
+      <p id="complete-stats-text"></p>
+      <div class="modal__footer-actions">
+        <button type="button" id="btn-complete-retry" class="btn btn--light">
+          <i class="fa-solid fa-rotate-right"></i> Qayta o‘ynash
+        </button>
+        <button type="button" id="btn-complete-map" class="btn btn--primary">
+          <i class="fa-solid fa-map"></i> Xaritaga qaytish
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts: Utilities & Core -->
+  <script src="js/utils/helpers.js"></script>
+  <script src="js/utils/math.js"></script>
+  <script src="js/utils/random.js"></script>
+  <script src="js/utils/validation.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/database.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/scoring.js"></script>
+  <script src="js/achievements.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/help-system.js"></script>
+  <script src="js/timer.js"></script>
+
+  <!-- Engines -->
+  <script src="js/geometry-engine.js"></script>
+  <script src="js/grid-engine.js"></script>
+  <script src="js/measurement-engine.js"></script>
+  <script src="js/drawing-engine.js"></script>
+  <script src="js/question-generator.js"></script>
+  <script src="js/answer-validator.js"></script>
+
+  <!-- 8 World Modules -->
+  <script src="js/modules/shapes.js"></script>
+  <script src="js/modules/perimeter.js"></script>
+  <script src="js/modules/area.js"></script>
+  <script src="js/modules/measurement.js"></script>
+  <script src="js/modules/rectangle.js"></script>
+  <script src="js/modules/square.js"></script>
+  <script src="js/modules/comparison.js"></script>
+  <script src="js/modules/real-world.js"></script>
+
+  <!-- 10 Mini-Games -->
+  <script src="js/games/fence-builder.js"></script>
+  <script src="js/games/count-cells.js"></script>
+  <script src="js/games/shape-maker.js"></script>
+  <script src="js/games/matching.js"></script>
+  <script src="js/games/ruler-master.js"></script>
+  <script src="js/games/shape-comparison.js"></script>
+  <script src="js/games/find-error.js"></script>
+  <script src="js/games/geometry-maze.js"></script>
+  <script src="js/games/builder.js"></script>
+  <script src="js/games/geometry-race.js"></script>
+
+  <!-- Orchestrators -->
+  <script src="js/game-engine.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

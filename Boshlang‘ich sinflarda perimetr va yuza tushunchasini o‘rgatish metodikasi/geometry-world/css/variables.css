@@ -1,0 +1,56 @@
+:root {
+  /* Core Palette (TZ 17.1) */
+  --color-blue: #4361EE;
+  --color-blue-dark: #3449C5;
+  --color-purple: #7950D8;
+  --color-purple-dark: #5E39B8;
+  --color-green: #22C55E;
+  --color-green-dark: #16A34A;
+  --color-yellow: #FFC857;
+  --color-yellow-dark: #E0A830;
+  --color-orange: #F59E0B;
+  --color-orange-dark: #D97706;
+  --color-red: #EF476F;
+  --color-red-dark: #D12F57;
+  --color-teal: #0D9488;
+  --color-pink: #EC4899;
+  --color-indigo: #4F46E5;
+
+  --color-bg: #F3F6FF;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F8FAFC;
+  --color-dark: #1F2937;
+  --color-gray: #64748B;
+  --color-border: #E2E8F0;
+
+  /* World Colors (TZ 17.2) */
+  --world-1: #4361EE;
+  --world-2: #F59E0B;
+  --world-3: #7950D8;
+  --world-4: #22C55E;
+  --world-5: #0D9488;
+  --world-6: #EC4899;
+  --world-7: #EAB308;
+  --world-8: #4F46E5;
+
+  /* Pedagogical Visual Differentiation */
+  --perimeter-color: #EF476F;
+  --area-color: #22C55E;
+
+  /* Typography (TZ 17.3) */
+  --font-body: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Poppins', 'Nunito', sans-serif;
+  --font-mono: 'Inter', 'Nunito', monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(31, 41, 55, 0.06);
+  --shadow-md: 0 8px 24px rgba(67, 97, 238, 0.12);
+  --shadow-lg: 0 14px 36px rgba(31, 41, 55, 0.14);
+
+  --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}

@@ -1,0 +1,14 @@
+[
+  { "id": "circle", "name": "Doira", "category": "flat", "sides": 0, "vertices": 0, "realWorld": "Soat, g‘ildirak", "color": "#4361EE" },
+  { "id": "triangle", "name": "Uchburchak", "category": "flat", "sides": 3, "vertices": 3, "realWorld": "Yo‘l belgisi, bayroqcha", "color": "#FFC857" },
+  { "id": "square", "name": "Kvadrat", "category": "flat", "sides": 4, "vertices": 4, "realWorld": "Shaxmat katagi, dastro‘mol", "color": "#22C55E" },
+  { "id": "rectangle", "name": "To‘g‘ri to‘rtburchak", "category": "flat", "sides": 4, "vertices": 4, "realWorld": "Daftar, eshik, doska", "color": "#7950D8" },
+  { "id": "pentagon", "name": "Beshburchak", "category": "flat", "sides": 5, "vertices": 5, "realWorld": "Futbol to‘pi naqshi", "color": "#F59E0B" },
+  { "id": "hexagon", "name": "Oltiburchak", "category": "flat", "sides": 6, "vertices": 6, "realWorld": "Asalari uyasi katagi", "color": "#EC4899" },
+  { "id": "cube", "name": "Kub", "category": "solid", "faces": 6, "edges": 12, "vertices": 8, "realWorld": "O‘yin kubigi, quti", "color": "#0EA5E9" },
+  { "id": "sphere", "name": "Shar", "category": "solid", "faces": 1, "edges": 0, "vertices": 0, "realWorld": "Koptok, globus", "color": "#4361EE" },
+  { "id": "cylinder", "name": "Silindr", "category": "solid", "faces": 3, "edges": 2, "vertices": 0, "realWorld": "Stakan, batareya", "color": "#10B981" },
+  { "id": "cone", "name": "Konus", "category": "solid", "faces": 2, "edges": 1, "vertices": 1, "realWorld": "Muzqaymoq shoxi, bayram qalpog‘i", "color": "#F59E0B" },
+  { "id": "pyramid", "name": "Piramida", "category": "solid", "faces": 5, "edges": 8, "vertices": 5, "realWorld": "Misr ehromi", "color": "#EF476F" },
+  { "id": "parallelepiped", "name": "Parallelepiped", "category": "solid", "faces": 6, "edges": 12, "vertices": 8, "realWorld": "G‘isht, kitob, javon", "color": "#8B5CF6" }
+]

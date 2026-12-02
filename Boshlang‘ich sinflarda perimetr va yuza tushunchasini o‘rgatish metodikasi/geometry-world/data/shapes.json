@@ -1,0 +1,8 @@
+[
+  { "id": "square", "name": "Kvadrat", "sides": 4, "vertices": 4, "description": "Barcha 4 tomoni teng va burchaklari to‘g‘ri bo‘lgan shakl." },
+  { "id": "rectangle", "name": "To‘g‘ri to‘rtburchak", "sides": 4, "vertices": 4, "description": "Qarama-qarshi tomonlari teng va burchaklari to‘g‘ri bo‘lgan shakl." },
+  { "id": "triangle", "name": "Uchburchak", "sides": 3, "vertices": 3, "description": "3 ta tomoni va 3 ta uchi bor geometrik shakl." },
+  { "id": "pentagon", "name": "Beshburchak", "sides": 5, "vertices": 5, "description": "5 ta tomoni va 5 ta uchi bor ko‘pburchak." },
+  { "id": "hexagon", "name": "Oltiburchak", "sides": 6, "vertices": 6, "description": "6 ta tomoni va 6 ta uchi bor ko‘pburchak." },
+  { "id": "circle", "name": "Doira", "sides": 0, "vertices": 0, "description": "Chegarasi egri chiziqdan iborat, uchlari bo‘lmagan shakl." }
+]

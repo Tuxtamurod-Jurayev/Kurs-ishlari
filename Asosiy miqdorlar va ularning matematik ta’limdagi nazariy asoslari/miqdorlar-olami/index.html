@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4361EE">
+  <title>Miqdorlar olami — Interaktiv matematik o‘yin</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/images/icon.svg">
+  <!-- Offline Font Awesome 6 -->
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <!-- Google Fonts with graceful offline system fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- App Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-left">
+        <button id="btn-logo-home" class="brand-btn" type="button" aria-label="Bosh sahifa">
+          <span class="brand-icon"><i class="fa-solid fa-compass"></i></span>
+          <span class="brand-text">
+            <strong>MIQDORLAR OLAMI</strong>
+            <small>Matematik sarguzasht</small>
+          </span>
+        </button>
+      </div>
+
+      <div class="header-center">
+        <div class="stat-pill stat-score" title="Umumiy ball">
+          <i class="fa-solid fa-star"></i>
+          <span id="hud-score">0</span>
+        </div>
+        <div class="stat-pill stat-stages" title="O‘tilgan bosqichlar">
+          <i class="fa-solid fa-trophy"></i>
+          <span id="hud-stages">0/8</span>
+        </div>
+        <div class="stat-pill stat-progress" title="Umumiy rivojlanish">
+          <i class="fa-solid fa-chart-line"></i>
+          <div class="mini-progress-track">
+            <div id="hud-progress-bar" class="mini-progress-fill" style="width: 0%"></div>
+          </div>
+          <span id="hud-progress-text">0%</span>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <button id="btn-student-profile" class="profile-chip" type="button" title="O‘quvchi profili">
+          <span id="hud-avatar" class="avatar-badge"><i class="fa-solid fa-user-astronaut"></i></span>
+          <span class="profile-meta">
+            <strong id="hud-student-name">Bilimdon</strong>
+            <small id="hud-student-class">3-sinf</small>
+          </span>
+        </button>
+        <button id="btn-nav-home" class="icon-btn" type="button" aria-label="Bosh sahifa" title="Bosh sahifa">
+          <i class="fa-solid fa-house"></i>
+        </button>
+        <button id="btn-sound-toggle" class="icon-btn" type="button" aria-label="Ovoz" title="Ovozni yoqish/o‘chirish">
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+        <button id="btn-open-settings" class="icon-btn" type="button" aria-label="Sozlamalar" title="Sozlamalar">
+          <i class="fa-solid fa-gear"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Viewport -->
+    <main class="app-main">
+      <!-- 1. HOME SCREEN -->
+      <section id="screen-home" class="screen active" aria-labelledby="home-title">
+        <div class="hero-card">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <span>2–4-sinflar uchun interaktiv 2D o‘yin</span>
+            </div>
+            <h1 id="home-title">Salom, <span id="home-student-name">bilimdon</span>!</h1>
+            <p class="hero-subtitle">
+              Miqdorlar olamiga sayohat! O‘lchashni o‘rganing, interaktiv laboratoriyalarda sinab ko‘ring va yangi hududlarni oching.
+            </p>
+            <div class="hero-progress-box">
+              <div class="hero-progress-label">
+                <span>Umumiy rivojlanish</span>
+                <strong id="home-progress-pct">0%</strong>
+              </div>
+              <div class="progress-track">
+                <div id="home-progress-bar" class="progress-fill" style="width: 0%"></div>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <button id="btn-start-adventure" class="btn btn-primary btn-lg" type="button">
+                <i class="fa-solid fa-play"></i>
+                <span>O‘yinni boshlash</span>
+              </button>
+              <button id="btn-go-learn" class="btn btn-purple btn-lg" type="button">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Mavzularni o‘rganish</span>
+              </button>
+              <button id="btn-go-practice" class="btn btn-green btn-lg" type="button">
+                <i class="fa-solid fa-puzzle-piece"></i>
+                <span>Amaliy mashqlar</span>
+              </button>
+              <button id="btn-go-timed" class="btn btn-amber btn-lg" type="button">
+                <i class="fa-solid fa-stopwatch"></i>
+                <span>Sinov rejimi</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="floating-islands-preview">
+              <div class="island-orb orb-mass"><i class="fa-solid fa-weight-hanging"></i><span>Massa</span></div>
+              <div class="island-orb orb-capacity"><i class="fa-solid fa-glass-water"></i><span>Sig‘im</span></div>
+              <div class="island-orb orb-length"><i class="fa-solid fa-ruler"></i><span>Uzunlik</span></div>
+              <div class="island-orb orb-distance"><i class="fa-solid fa-route"></i><span>Masofa</span></div>
+              <div class="island-orb orb-time"><i class="fa-solid fa-clock"></i><span>Vaqt</span></div>
+              <div class="island-orb orb-area"><i class="fa-solid fa-shapes"></i><span>Yuza</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary Navigation Row -->
+        <div class="home-quick-grid">
+          <button class="quick-card card-results" id="btn-go-results" type="button">
+            <div class="quick-icon"><i class="fa-solid fa-trophy"></i></div>
+            <div>
+              <h3>Natijalar va reyting</h3>
+              <p>Mukofotlar, yulduzlar va shaxsiy rekordlar</p>
+            </div>
+          </button>
+          <button class="quick-card card-teacher" id="btn-go-teacher" type="button">
+            <div class="quick-icon"><i class="fa-solid fa-chart-column"></i></div>
+            <div>
+              <h3>O‘qituvchi nazorat paneli</h3>
+              <p>O‘quvchilar statistikasi va CSV eksport</p>
+            </div>
+          </button>
+          <button class="quick-card card-settings" id="btn-home-settings" type="button">
+            <div class="quick-icon"><i class="fa-solid fa-gear"></i></div>
+            <div>
+              <h3>Ovoz va sozlamalar</h3>
+              <p>O‘quvchi ismi, sinf, ovoz va animatsiyalar</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- 6 Modules Quick Access -->
+        <div class="section-heading">
+          <h2><i class="fa-solid fa-map-location-dot"></i> Oltita o‘quv hududi</h2>
+          <p>Istalgan hududni tanlab, nazariya, ko‘rgazmali laboratoriya va mashqlarga o‘ting</p>
+        </div>
+        <div id="home-modules-grid" class="modules-grid"></div>
+      </section>
+
+      <!-- 2. WORLD MAP / STAGES SCREEN -->
+      <section id="screen-map" class="screen" aria-labelledby="map-title">
+        <div class="screen-toolbar">
+          <button class="btn btn-outline back-home-btn" type="button">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Orqaga</span>
+          </button>
+          <div class="toolbar-title">
+            <h2 id="map-title"><i class="fa-solid fa-compass"></i> Miqdorlar olami xaritasi (8 bosqich)</h2>
+            <p>Keyingi bosqichni ochish uchun kamida 70% natija to‘plang</p>
+          </div>
+        </div>
+        <div id="stages-map-grid" class="stages-grid"></div>
+      </section>
+
+      <!-- 3. MODULE LESSON & INTERACTIVE LAB SCREEN -->
+      <section id="screen-lesson" class="screen" aria-labelledby="lesson-title">
+        <div class="screen-toolbar">
+          <button class="btn btn-outline back-home-btn" type="button">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Orqaga</span>
+          </button>
+          <div class="toolbar-title">
+            <h2 id="lesson-title">Modul nomi</h2>
+            <p id="lesson-subtitle">Nazariy tushuntirish va ko‘rgazmali laboratoriya</p>
+          </div>
+          <div class="toolbar-actions">
+            <button id="btn-start-module-practice" class="btn btn-primary" type="button">
+              <i class="fa-solid fa-puzzle-piece"></i>
+              <span>Mashqlarni boshlash</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="lesson-tabs" role="tablist">
+          <button class="tab-btn active" data-tab="theory" type="button">
+            <i class="fa-solid fa-book-open"></i> 1. Nazariy tushuntirish
+          </button>
+          <button class="tab-btn" data-tab="lab" type="button">
+            <i class="fa-solid fa-flask"></i> 2. Ko‘rgazmali namoyish (2D Lab)
+          </button>
+        </div>
+
+        <div id="tab-theory" class="tab-panel active">
+          <div id="lesson-theory-content" class="theory-container"></div>
+        </div>
+
+        <div id="tab-lab" class="tab-panel">
+          <div id="lesson-lab-container" class="lab-container"></div>
+        </div>
+      </section>
+
+      <!-- 4. GAMEPLAY SCREEN -->
+      <section id="screen-game" class="screen" aria-labelledby="game-stage-title">
+        <div class="game-topbar">
+          <button id="btn-exit-game" class="btn btn-outline" type="button">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Chiqish</span>
+          </button>
+          <div class="game-stage-info">
+            <h2 id="game-stage-title">1-bosqich: Massa oroli</h2>
+            <div class="game-badges">
+              <span id="game-mode-badge" class="badge badge-blue">Bosqich</span>
+              <span id="game-diff-badge" class="badge badge-green">Oson</span>
+              <span id="game-streak-badge" class="badge badge-amber"><i class="fa-solid fa-fire"></i> 0</span>
+              <span id="game-timer-badge" class="badge badge-purple hidden"><i class="fa-solid fa-stopwatch"></i> <span id="game-timer-val">02:00</span></span>
+            </div>
+          </div>
+          <div class="game-progress-wrap">
+            <span id="game-q-counter">1 / 20</span>
+            <div class="progress-track">
+              <div id="game-progress-bar" class="progress-fill" style="width: 5%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-arena">
+          <div class="question-card">
+            <div class="question-header">
+              <span id="question-type-label" class="q-type-pill">Topshiriq</span>
+              <button id="btn-question-hint" class="btn btn-hint" type="button" title="Yordam">
+                <i class="fa-solid fa-lightbulb"></i>
+                <span>Yordam</span>
+              </button>
+            </div>
+
+            <h3 id="question-text" class="question-prompt">Savol matni...</h3>
+
+            <div id="hint-box" class="hint-box hidden">
+              <i class="fa-solid fa-lightbulb"></i>
+              <p id="hint-text"></p>
+            </div>
+
+            <!-- Interactive 2D Simulation / Visual Canvas Area -->
+            <div id="game-interactive-stage" class="interactive-stage hidden"></div>
+
+            <!-- Answer Controls -->
+            <div id="answer-controls" class="answer-controls"></div>
+
+            <!-- Feedback Banner -->
+            <div id="feedback-banner" class="feedback-banner hidden">
+              <div class="feedback-icon"><i id="feedback-icon-i" class="fa-solid fa-circle-check"></i></div>
+              <div class="feedback-body">
+                <strong id="feedback-title">Barakalla! To‘g‘ri javob!</strong>
+                <p id="feedback-detail"></p>
+              </div>
+              <div class="feedback-actions">
+                <button id="btn-retry-question" class="btn btn-amber hidden" type="button">
+                  <i class="fa-solid fa-rotate-right"></i> Qayta urinish
+                </button>
+                <button id="btn-next-question" class="btn btn-primary" type="button">
+                  <span>Keyingi topshiriq</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. RESULTS & ACHIEVEMENTS SCREEN -->
+      <section id="screen-results" class="screen" aria-labelledby="results-title">
+        <div class="screen-toolbar">
+          <button class="btn btn-outline back-home-btn" type="button">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Orqaga</span>
+          </button>
+          <div class="toolbar-title">
+            <h2 id="results-title"><i class="fa-solid fa-trophy"></i> Natijalar, mukofotlar va reyting</h2>
+            <p>Sizning o‘zlashtirish ko‘rsatkichlaringiz va qo‘lga kiritilgan unvonlar</p>
+          </div>
+        </div>
+
+        <div id="results-summary-cards" class="summary-cards-grid"></div>
+
+        <div class="results-split">
+          <div class="panel-card">
+            <h3><i class="fa-solid fa-medal"></i> Mukofotlar (7 ta unvon)</h3>
+            <div id="achievements-grid" class="achievements-grid"></div>
+          </div>
+          <div class="panel-card">
+            <h3><i class="fa-solid fa-chart-simple"></i> Miqdorlar bo‘yicha o‘zlashtirish</h3>
+            <div id="module-mastery-list" class="mastery-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. TEACHER DASHBOARD SCREEN -->
+      <section id="screen-teacher" class="screen" aria-labelledby="teacher-title">
+        <div class="screen-toolbar">
+          <button class="btn btn-outline back-home-btn" type="button">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Orqaga</span>
+          </button>
+          <div class="toolbar-title">
+            <h2 id="teacher-title"><i class="fa-solid fa-chart-column"></i> O‘qituvchi nazorat paneli</h2>
+            <p>O‘quvchilar natijalarini kuzatish, xatolar tahlili va CSV eksport</p>
+          </div>
+          <div class="toolbar-actions">
+            <button id="btn-export-csv" class="btn btn-green" type="button">
+              <i class="fa-solid fa-file-csv"></i>
+              <span>CSV eksport</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="teacher-grid">
+          <div class="panel-card">
+            <h3><i class="fa-solid fa-user-plus"></i> O‘quvchi va sinfni sozlash</h3>
+            <form id="teacher-student-form" class="teacher-form">
+              <div class="form-row">
+                <label for="input-student-name">O‘quvchi ismi</label>
+                <input id="input-student-name" type="text" placeholder="Masalan: Azizbek" maxlength="30" required>
+              </div>
+              <div class="form-row">
+                <label for="input-student-class">Sinf / Guruh</label>
+                <input id="input-student-class" type="text" placeholder="Masalan: 3-A" maxlength="15" required>
+              </div>
+              <div class="form-row">
+                <label for="input-task-limit">Mashqdagi topshiriqlar soni</label>
+                <select id="input-task-limit">
+                  <option value="5">5 ta topshiriq (tezkor)</option>
+                  <option value="10">10 ta topshiriq</option>
+                  <option value="15">15 ta topshiriq</option>
+                  <option value="20" selected>20 ta topshiriq (to‘liq)</option>
+                </select>
+              </div>
+              <div class="form-row checkbox-row">
+                <label>
+                  <input id="input-unlock-all" type="checkbox">
+                  <span>Barcha bosqichlarni ochish (o‘qituvchi rejimi)</span>
+                </label>
+              </div>
+              <button class="btn btn-primary" type="submit">
+                <i class="fa-solid fa-floppy-disk"></i> Saqlash va qo‘llash
+              </button>
+            </form>
+          </div>
+
+          <div class="panel-card">
+            <h3><i class="fa-solid fa-triangle-exclamation"></i> Eng ko‘p xato qilingan mavzular</h3>
+            <div id="teacher-mistakes-list" class="mistakes-list"></div>
+          </div>
+        </div>
+
+        <div class="panel-card mt-20">
+          <h3><i class="fa-solid fa-users"></i> O‘quvchilar reytingi va natijalari</h3>
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>O‘quvchi</th>
+                  <th>Sinf</th>
+                  <th>Ball</th>
+                  <th>Bosqichlar</th>
+                  <th>To‘g‘ri</th>
+                  <th>Xato</th>
+                  <th>Aniqlik</th>
+                </tr>
+              </thead>
+              <tbody id="teacher-students-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Star Celebration Overlay -->
+    <div id="star-burst-layer" class="star-burst-layer" aria-hidden="true"></div>
+
+    <!-- Stage Complete Modal -->
+    <div id="modal-stage-complete" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-backdrop"></div>
+      <div class="modal-card celebration-card">
+        <div class="chest-icon"><i class="fa-solid fa-trophy"></i></div>
+        <h2 id="complete-title">Bosqich yakunlandi!</h2>
+        <p id="complete-subtitle"></p>
+        <div id="complete-stars" class="complete-stars"></div>
+        <div id="complete-stats" class="complete-stats"></div>
+        <div id="complete-badge-earned" class="earned-badge hidden"></div>
+        <div class="modal-actions">
+          <button id="btn-complete-map" class="btn btn-outline" type="button">
+            <i class="fa-solid fa-map"></i> Xaritaga qaytish
+          </button>
+          <button id="btn-complete-next" class="btn btn-primary" type="button">
+            <span>Keyingi bosqich</span> <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="modal-settings" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="modal-backdrop" data-close-modal="modal-settings"></div>
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3 id="settings-title"><i class="fa-solid fa-gear"></i> O‘yin sozlamalari</h3>
+          <button class="icon-btn close-modal-btn" data-close-modal="modal-settings" type="button" aria-label="Yopish">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="settings-body">
+          <div class="setting-item">
+            <div>
+              <strong>Ovoz effektlari</strong>
+              <small>Tugmalar, to‘g‘ri/noto‘g‘ri javob va suv ovozlari</small>
+            </div>
+            <label class="switch">
+              <input id="setting-sound" type="checkbox" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-item">
+            <div>
+              <strong>Fon musiqasi</strong>
+              <small>Yumshoq o‘yin ohangi</small>
+            </div>
+            <label class="switch">
+              <input id="setting-music" type="checkbox">
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-item">
+            <div>
+              <strong>Animatsiyalarni kamaytirish</strong>
+              <small>Past quvvatli qurilmalar uchun silliq rejim</small>
+            </div>
+            <label class="switch">
+              <input id="setting-reduce-motion" type="checkbox">
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-divider"></div>
+          <div class="form-row">
+            <label for="avatar-picker">Avatarni tanlang</label>
+            <div id="avatar-picker" class="avatar-picker"></div>
+          </div>
+          <div class="setting-danger-zone">
+            <button id="btn-reset-progress" class="btn btn-red" type="button">
+              <i class="fa-solid fa-trash-can"></i> Joriy o‘quvchi natijalarini tozalash
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/validator.js"></script>
+  <script src="js/scoring.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/generator.js"></script>
+  <script src="js/modules/mass.js"></script>
+  <script src="js/modules/capacity.js"></script>
+  <script src="js/modules/length.js"></script>
+  <script src="js/modules/distance.js"></script>
+  <script src="js/modules/time.js"></script>
+  <script src="js/modules/area.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

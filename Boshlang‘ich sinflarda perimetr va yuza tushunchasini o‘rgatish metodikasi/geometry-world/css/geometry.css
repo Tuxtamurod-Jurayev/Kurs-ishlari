@@ -1,0 +1,85 @@
+.geometry-stage {
+  background: var(--color-surface-alt);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  position: relative;
+}
+
+.geometry-svg {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  overflow: visible;
+  user-select: none;
+}
+
+.geo-edge {
+  stroke: var(--color-blue);
+  stroke-width: 6;
+  stroke-linecap: round;
+  cursor: pointer;
+  transition: stroke 0.2s ease, stroke-width 0.2s ease;
+}
+.geo-edge:hover {
+  stroke: var(--color-orange);
+  stroke-width: 8;
+}
+.geo-edge--active {
+  stroke: var(--perimeter-color);
+  stroke-width: 8;
+}
+
+.geo-vertex {
+  fill: #FFFFFF;
+  stroke: var(--color-purple);
+  stroke-width: 4;
+  cursor: pointer;
+  transition: transform 0.15s ease, fill 0.15s ease;
+}
+.geo-vertex--active {
+  fill: var(--color-orange);
+  stroke: #FFFFFF;
+}
+
+.geo-label {
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 15px;
+  fill: var(--color-dark);
+  pointer-events: none;
+}
+
+.legend-bar {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.legend-swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+}
+.legend-swatch--perimeter {
+  border: 4px solid var(--perimeter-color);
+  background: transparent;
+}
+.legend-swatch--area {
+  background: rgba(34, 197, 94, 0.45);
+  border: 2px solid var(--area-color);
+}

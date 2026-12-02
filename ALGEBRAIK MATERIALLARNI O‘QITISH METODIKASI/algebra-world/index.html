@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#4361EE">
+  <meta name="description" content="Algebraik materiallar olami — 1–4-sinf o‘quvchilari uchun interaktiv ta’limiy matematik o‘yin.">
+  <title>Algebraik materiallar olami — Interaktiv matematik o‘yin</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/icon-192.svg">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.svg">
+
+  <!-- Fonts: Inter, Nunito, Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Modular CSS -->
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/animations.css">
+  <link rel="stylesheet" href="./css/menu.css">
+  <link rel="stylesheet" href="./css/map.css">
+  <link rel="stylesheet" href="./css/gameplay.css">
+  <link rel="stylesheet" href="./css/profile.css">
+  <link rel="stylesheet" href="./css/statistics.css">
+  <link rel="stylesheet" href="./css/teacher.css">
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <div class="app-loading" aria-live="polite">
+      <div class="loading-spinner"></div>
+      <p>Algebraik materiallar olami yuklanmoqda...</p>
+    </div>
+  </div>
+
+  <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <div id="sr-announcer" class="sr-only" aria-live="polite"></div>
+
+  <!-- Utilities -->
+  <script defer src="./js/utils/helpers.js"></script>
+  <script defer src="./js/utils/validation.js"></script>
+  <script defer src="./js/utils/random.js"></script>
+  <script defer src="./js/utils/math.js"></script>
+
+  <!-- Core Storage & State -->
+  <script defer src="./js/storage.js"></script>
+  <script defer src="./js/database.js"></script>
+  <script defer src="./js/state.js"></script>
+  <script defer src="./js/audio.js"></script>
+  <script defer src="./js/timer.js"></script>
+  <script defer src="./js/scoring.js"></script>
+  <script defer src="./js/progress.js"></script>
+  <script defer src="./js/achievements.js"></script>
+  <script defer src="./js/notifications.js"></script>
+
+  <!-- Generators & Validators -->
+  <script defer src="./js/question-generator.js"></script>
+  <script defer src="./js/answer-validator.js"></script>
+
+  <!-- 7 Subject Modules -->
+  <script defer src="./js/modules/expressions.js"></script>
+  <script defer src="./js/modules/variables.js"></script>
+  <script defer src="./js/modules/equality.js"></script>
+  <script defer src="./js/modules/inequalities.js"></script>
+  <script defer src="./js/modules/unknown-number.js"></script>
+  <script defer src="./js/modules/equations.js"></script>
+  <script defer src="./js/modules/patterns.js"></script>
+
+  <!-- 8 Didactic Mini-Games -->
+  <script defer src="./js/games/balance-scale.js"></script>
+  <script defer src="./js/games/mystery-box.js"></script>
+  <script defer src="./js/games/math-maze.js"></script>
+  <script defer src="./js/games/domino.js"></script>
+  <script defer src="./js/games/find-error.js"></script>
+  <script defer src="./js/games/math-race.js"></script>
+  <script defer src="./js/games/expression-builder.js"></script>
+  <script defer src="./js/games/equation-detective.js"></script>
+
+  <!-- Teacher Panel -->
+  <script defer src="./js/teacher/classes.js"></script>
+  <script defer src="./js/teacher/students.js"></script>
+  <script defer src="./js/teacher/reports.js"></script>
+  <script defer src="./js/teacher/dashboard.js"></script>
+
+  <!-- Engine, Router & App Entry -->
+  <script defer src="./js/game-engine.js"></script>
+  <script defer src="./js/router.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>

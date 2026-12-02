@@ -1,0 +1,120 @@
+/* Interactive Table Constructor (TZ Section 8) */
+.table-builder-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.template-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.template-tab {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background: var(--color-surface-alt);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.template-tab.active {
+  background: #ECFDF5;
+  border-color: var(--world-3);
+  color: #065F46;
+}
+
+.table-scroll-container {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+}
+
+.builder-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #FFFFFF;
+}
+
+.builder-table th,
+.builder-table td {
+  border: 1.5px solid var(--color-border);
+  padding: 10px;
+  text-align: center;
+  min-width: 90px;
+}
+
+.builder-table th {
+  background: #F1F5F9;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.table-cell-slot {
+  min-height: 46px;
+  border-radius: var(--radius-sm);
+  border: 2px dashed #CBD5E1;
+  background: #F8FAFC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.table-cell-slot:hover {
+  border-color: var(--world-3);
+  background: #ECFDF5;
+}
+
+.table-cell-slot.filled {
+  border-style: solid;
+  border-color: var(--world-3);
+  background: #ECFDF5;
+  color: #065F46;
+}
+
+.table-cell-slot.active-slot {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.25);
+}
+
+.table-cell-slot.error-slot {
+  border-color: var(--color-danger);
+  background: var(--color-danger-light);
+  color: var(--color-danger-dark);
+}
+
+.table-token-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px;
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+}
+
+.table-token {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  background: #FFFFFF;
+  border: 2px solid var(--world-3);
+  color: #065F46;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #A7F3D0;
+}
+
+.table-token:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}

@@ -1,0 +1,405 @@
+[
+  {
+    "id": "eq-1",
+    "worldId": "equations-tower",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x + 4 = 10",
+    "answer": 6,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "Qo‘shiluvchini topish uchun yig‘indidan ma’lum qo‘shiluvchini ayiramiz: 10 − 4 = 6."
+  },
+  {
+    "id": "eq-2",
+    "worldId": "equations-tower",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "7 + x = 15",
+    "answer": 8,
+    "options": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "15 − 7 = 8."
+  },
+  {
+    "id": "eq-3",
+    "worldId": "equations-tower",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "equation-steps",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x − 5 = 9",
+    "answer": 14,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "Kamayuvchini topish uchun ayirmaga ayriluvchini qo‘shamiz: 9 + 5 = 14."
+  },
+  {
+    "id": "eq-4",
+    "worldId": "equations-tower",
+    "grade": 1,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "16 − x = 7",
+    "answer": 9,
+    "options": [
+      7,
+      9,
+      11,
+      13
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "Ayriluvchini topish uchun kamayuvchidan ayirmani ayiramiz: 16 − 7 = 9."
+  },
+  {
+    "id": "eq-5",
+    "worldId": "equations-tower",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x + 15 = 35",
+    "answer": 20,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "35 − 15 = 20."
+  },
+  {
+    "id": "eq-6",
+    "worldId": "equations-tower",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "equation-steps",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "24 + x = 40",
+    "answer": 16,
+    "options": [
+      14,
+      16,
+      18,
+      20
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "40 − 24 = 16."
+  },
+  {
+    "id": "eq-7",
+    "worldId": "equations-tower",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x − 18 = 22",
+    "answer": 40,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "22 + 18 = 40."
+  },
+  {
+    "id": "eq-8",
+    "worldId": "equations-tower",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "50 − x = 19",
+    "answer": 31,
+    "options": [
+      29,
+      31,
+      33,
+      35
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "50 − 19 = 31."
+  },
+  {
+    "id": "eq-9",
+    "worldId": "equations-tower",
+    "grade": 2,
+    "difficulty": "hard",
+    "type": "equation-steps",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x + 12 = 45 − 5",
+    "answer": 28,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "O‘ng tomon 45 − 5 = 40. Demak x = 40 − 12 = 28."
+  },
+  {
+    "id": "eq-10",
+    "worldId": "equations-tower",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x × 4 = 28",
+    "answer": 7,
+    "options": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "Noma’lum ko‘paytuvchini topish uchun ko‘paytmani ma’lum ko‘paytuvchiga bo‘lamiz: 28 ÷ 4 = 7."
+  },
+  {
+    "id": "eq-11",
+    "worldId": "equations-tower",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "6 × x = 42",
+    "answer": 7,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "42 ÷ 6 = 7."
+  },
+  {
+    "id": "eq-12",
+    "worldId": "equations-tower",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "equation-steps",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x ÷ 5 = 6",
+    "answer": 30,
+    "options": [
+      28,
+      30,
+      32,
+      34
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "Bo‘linuvchini topish uchun bo‘linmani bo‘luvchiga ko‘paytiramiz: 6 × 5 = 30."
+  },
+  {
+    "id": "eq-13",
+    "worldId": "equations-tower",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "36 ÷ x = 6",
+    "answer": 6,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "Bo‘luvchini topish uchun bo‘linuvchini bo‘linmaga bo‘lamiz: 36 ÷ 6 = 6."
+  },
+  {
+    "id": "eq-14",
+    "worldId": "equations-tower",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x × 8 = 64",
+    "answer": 8,
+    "options": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "64 ÷ 8 = 8."
+  },
+  {
+    "id": "eq-15",
+    "worldId": "equations-tower",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "equation-steps",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "54 ÷ x = 9",
+    "answer": 6,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "54 ÷ 9 = 6."
+  },
+  {
+    "id": "eq-16",
+    "worldId": "equations-tower",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x ÷ 7 = 8",
+    "answer": 56,
+    "options": [
+      54,
+      56,
+      58,
+      60
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "8 × 7 = 56."
+  },
+  {
+    "id": "eq-17",
+    "worldId": "equations-tower",
+    "grade": 4,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x + 125 = 300",
+    "answer": 175,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "300 − 125 = 175."
+  },
+  {
+    "id": "eq-18",
+    "worldId": "equations-tower",
+    "grade": 4,
+    "difficulty": "easy",
+    "type": "equation-steps",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "450 − x = 180",
+    "answer": 270,
+    "options": [
+      268,
+      270,
+      272,
+      274
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "450 − 180 = 270."
+  },
+  {
+    "id": "eq-19",
+    "worldId": "equations-tower",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "2 × x + 5 = 21",
+    "answer": 8,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "Avval 2 × x = 21 − 5 = 16, keyin x = 16 ÷ 2 = 8."
+  },
+  {
+    "id": "eq-20",
+    "worldId": "equations-tower",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "3 × x − 4 = 20",
+    "answer": 8,
+    "options": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "Avval 3 × x = 20 + 4 = 24, keyin x = 24 ÷ 3 = 8."
+  },
+  {
+    "id": "eq-21",
+    "worldId": "equations-tower",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "equation-steps",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "(x + 6) × 2 = 24",
+    "answer": 6,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "x + 6 = 24 ÷ 2 = 12, demak x = 12 − 6 = 6."
+  },
+  {
+    "id": "eq-22",
+    "worldId": "equations-tower",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "(x − 5) ÷ 3 = 7",
+    "answer": 26,
+    "options": [
+      24,
+      26,
+      28,
+      30
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "x − 5 = 7 × 3 = 21, demak x = 21 + 5 = 26."
+  },
+  {
+    "id": "eq-23",
+    "worldId": "equations-tower",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "4 × x + 10 = 50",
+    "answer": 10,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "4 × x = 40, demak x = 10."
+  },
+  {
+    "id": "eq-24",
+    "worldId": "equations-tower",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "equation-steps",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "60 ÷ x + 5 = 15",
+    "answer": 6,
+    "options": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "60 ÷ x = 10, demak x = 60 ÷ 10 = 6."
+  },
+  {
+    "id": "eq-25",
+    "worldId": "equations-tower",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x × 9 = 81",
+    "answer": 9,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "81 ÷ 9 = 9."
+  },
+  {
+    "id": "eq-26",
+    "worldId": "equations-tower",
+    "grade": 2,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Tenglamani yeching va x ning qiymatini toping:",
+    "expression": "x − 27 = 33",
+    "answer": 60,
+    "options": [
+      58,
+      60,
+      62,
+      64
+    ],
+    "hint": "Teskari amaldan foydalaning va topilgan javobni tenglamaga qo‘yib tekshiring.",
+    "explanation": "33 + 27 = 60."
+  }
+]

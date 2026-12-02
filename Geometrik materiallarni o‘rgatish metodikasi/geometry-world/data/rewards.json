@@ -1,0 +1,9 @@
+[
+  { "id": "reward_shapes", "title": "Shakllar bilimdoni", "description": "1-hududni muvaffaqiyatli yakunlang.", "icon": "fa-shapes", "condition": { "type": "world", "worldId": "world_1" } },
+  { "id": "reward_lines", "title": "Chiziqlar ustasi", "description": "2-hududni muvaffaqiyatli yakunlang.", "icon": "fa-pen-ruler", "condition": { "type": "world", "worldId": "world_2" } },
+  { "id": "reward_angles", "title": "Burchaklar eksperti", "description": "3-hududni muvaffaqiyatli yakunlang.", "icon": "fa-compass-drafting", "condition": { "type": "world", "worldId": "world_3" } },
+  { "id": "reward_polygons", "title": "Ko‘pburchaklar ustasi", "description": "4-hududni muvaffaqiyatli yakunlang.", "icon": "fa-draw-polygon", "condition": { "type": "world", "worldId": "world_4" } },
+  { "id": "reward_solids", "title": "Fazoviy fikrlovchi", "description": "5-hududni muvaffaqiyatli yakunlang.", "icon": "fa-cubes", "condition": { "type": "world", "worldId": "world_5" } },
+  { "id": "reward_measurement", "title": "O‘lchov ustasi", "description": "6-hududni muvaffaqiyatli yakunlang.", "icon": "fa-ruler", "condition": { "type": "world", "worldId": "world_6" } },
+  { "id": "reward_champion", "title": "Geometriya chempioni", "description": "9-hudud chempionatini yakunlang yoki 500 ball to‘plang.", "icon": "fa-trophy", "condition": { "type": "score", "minScore": 500 } }
+]

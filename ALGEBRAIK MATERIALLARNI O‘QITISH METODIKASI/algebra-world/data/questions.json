@@ -1,0 +1,1709 @@
+[
+  {
+    "id": "cmp-1",
+    "worldId": "equality-castle",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "5 + 3  [ ? ]  6 + 2",
+    "leftExpr": "5 + 3",
+    "rightExpr": "6 + 2",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-2",
+    "worldId": "equality-castle",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "9 + 2  [ ? ]  10 + 3",
+    "leftExpr": "9 + 2",
+    "rightExpr": "10 + 3",
+    "answer": "<",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"<\" bo‘ladi."
+  },
+  {
+    "id": "cmp-3",
+    "worldId": "equality-castle",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "14 − 4  [ ? ]  8 + 1",
+    "leftExpr": "14 − 4",
+    "rightExpr": "8 + 1",
+    "answer": ">",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \">\" bo‘ladi."
+  },
+  {
+    "id": "cmp-4",
+    "worldId": "equality-castle",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "7 + 5  [ ? ]  6 + 6",
+    "leftExpr": "7 + 5",
+    "rightExpr": "6 + 6",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-5",
+    "worldId": "equality-castle",
+    "grade": 1,
+    "difficulty": "medium",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "18 − 9  [ ? ]  4 + 6",
+    "leftExpr": "18 − 9",
+    "rightExpr": "4 + 6",
+    "answer": "<",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"<\" bo‘ladi."
+  },
+  {
+    "id": "cmp-6",
+    "worldId": "equality-castle",
+    "grade": 1,
+    "difficulty": "medium",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "12 + 3  [ ? ]  19 − 4",
+    "leftExpr": "12 + 3",
+    "rightExpr": "19 − 4",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-7",
+    "worldId": "equality-castle",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "15 + 5  [ ? ]  25 − 5",
+    "leftExpr": "15 + 5",
+    "rightExpr": "25 − 5",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-8",
+    "worldId": "equality-castle",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "34 + 6  [ ? ]  50 − 12",
+    "leftExpr": "34 + 6",
+    "rightExpr": "50 − 12",
+    "answer": ">",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \">\" bo‘ladi."
+  },
+  {
+    "id": "cmp-9",
+    "worldId": "equality-castle",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "45 − 15  [ ? ]  18 + 14",
+    "leftExpr": "45 − 15",
+    "rightExpr": "18 + 14",
+    "answer": "<",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"<\" bo‘ladi."
+  },
+  {
+    "id": "cmp-10",
+    "worldId": "equality-castle",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "6 × 3  [ ? ]  9 + 9",
+    "leftExpr": "6 × 3",
+    "rightExpr": "9 + 9",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-11",
+    "worldId": "equality-castle",
+    "grade": 2,
+    "difficulty": "hard",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "(10 + 5) + 8  [ ? ]  30 − 6",
+    "leftExpr": "(10 + 5) + 8",
+    "rightExpr": "30 − 6",
+    "answer": "<",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"<\" bo‘ladi."
+  },
+  {
+    "id": "cmp-12",
+    "worldId": "equality-castle",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "7 × 4  [ ? ]  30 − 2",
+    "leftExpr": "7 × 4",
+    "rightExpr": "30 − 2",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-13",
+    "worldId": "equality-castle",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "36 ÷ 6  [ ? ]  2 × 4",
+    "leftExpr": "36 ÷ 6",
+    "rightExpr": "2 × 4",
+    "answer": "<",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"<\" bo‘ladi."
+  },
+  {
+    "id": "cmp-14",
+    "worldId": "equality-castle",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "8 × 5  [ ? ]  50 − 10",
+    "leftExpr": "8 × 5",
+    "rightExpr": "50 − 10",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-15",
+    "worldId": "equality-castle",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "48 ÷ 8  [ ? ]  3 × 2",
+    "leftExpr": "48 ÷ 8",
+    "rightExpr": "3 × 2",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-16",
+    "worldId": "equality-castle",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "6 × 7  [ ? ]  5 × 8",
+    "leftExpr": "6 × 7",
+    "rightExpr": "5 × 8",
+    "answer": ">",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \">\" bo‘ladi."
+  },
+  {
+    "id": "cmp-17",
+    "worldId": "equality-castle",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "72 ÷ 9  [ ? ]  27 ÷ 3",
+    "leftExpr": "72 ÷ 9",
+    "rightExpr": "27 ÷ 3",
+    "answer": "<",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"<\" bo‘ladi."
+  },
+  {
+    "id": "cmp-18",
+    "worldId": "equality-castle",
+    "grade": 4,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "120 + 80  [ ? ]  250 − 50",
+    "leftExpr": "120 + 80",
+    "rightExpr": "250 − 50",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-19",
+    "worldId": "equality-castle",
+    "grade": 4,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "15 × 4  [ ? ]  12 × 5",
+    "leftExpr": "15 × 4",
+    "rightExpr": "12 × 5",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-20",
+    "worldId": "equality-castle",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "100 ÷ 4  [ ? ]  5 × 6",
+    "leftExpr": "100 ÷ 4",
+    "rightExpr": "5 × 6",
+    "answer": "<",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"<\" bo‘ladi."
+  },
+  {
+    "id": "cmp-21",
+    "worldId": "equality-castle",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "3 × (10 + 5)  [ ? ]  40 + 5",
+    "leftExpr": "3 × (10 + 5)",
+    "rightExpr": "40 + 5",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-22",
+    "worldId": "equality-castle",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "200 − 45  [ ? ]  15 × 10",
+    "leftExpr": "200 − 45",
+    "rightExpr": "15 × 10",
+    "answer": ">",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \">\" bo‘ladi."
+  },
+  {
+    "id": "cmp-23",
+    "worldId": "equality-castle",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "180 ÷ 6  [ ? ]  90 ÷ 3",
+    "leftExpr": "180 ÷ 6",
+    "rightExpr": "90 ÷ 3",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-24",
+    "worldId": "equality-castle",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "24 × 3  [ ? ]  140 ÷ 2",
+    "leftExpr": "24 × 3",
+    "rightExpr": "140 ÷ 2",
+    "answer": ">",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \">\" bo‘ladi."
+  },
+  {
+    "id": "cmp-25",
+    "worldId": "equality-castle",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "20 + 10  [ ? ]  40 − 10",
+    "leftExpr": "20 + 10",
+    "rightExpr": "40 − 10",
+    "answer": "=",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \"=\" bo‘ladi."
+  },
+  {
+    "id": "cmp-26",
+    "worldId": "equality-castle",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "symbol-choice",
+    "prompt": "Ikki ifoda orasiga to‘g‘ri belgini (=, >, <) qo‘ying:",
+    "expression": "10 − 3  [ ? ]  5 + 1",
+    "leftExpr": "10 − 3",
+    "rightExpr": "5 + 1",
+    "answer": ">",
+    "options": [
+      "=",
+      ">",
+      "<"
+    ],
+    "hint": "Avval chap va o‘ng tomondagi ifodalar qiymatini alohida hisoblang.",
+    "explanation": "Chap va o‘ng tomon qiymatlarini taqqoslasak, to‘g‘ri belgi \">\" bo‘ladi."
+  },
+  {
+    "id": "unk-1",
+    "worldId": "unknown-maze",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ + 6 = 11",
+    "answer": 5,
+    "options": [
+      3,
+      5,
+      7,
+      10
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "11 − 6 = 5"
+  },
+  {
+    "id": "unk-2",
+    "worldId": "unknown-maze",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "8 + □ = 15",
+    "answer": 7,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "15 − 8 = 7"
+  },
+  {
+    "id": "unk-3",
+    "worldId": "unknown-maze",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ − 4 = 9",
+    "answer": 13,
+    "options": [
+      11,
+      13,
+      15,
+      18
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "9 + 4 = 13"
+  },
+  {
+    "id": "unk-4",
+    "worldId": "unknown-maze",
+    "grade": 1,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "14 − □ = 6",
+    "answer": 8,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "14 − 6 = 8"
+  },
+  {
+    "id": "unk-5",
+    "worldId": "unknown-maze",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ + 18 = 30",
+    "answer": 12,
+    "options": [
+      10,
+      12,
+      14,
+      17
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "30 − 18 = 12"
+  },
+  {
+    "id": "unk-6",
+    "worldId": "unknown-maze",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "25 + □ = 42",
+    "answer": 17,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "42 − 25 = 17"
+  },
+  {
+    "id": "unk-7",
+    "worldId": "unknown-maze",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ − 15 = 24",
+    "answer": 39,
+    "options": [
+      37,
+      39,
+      41,
+      44
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "24 + 15 = 39"
+  },
+  {
+    "id": "unk-8",
+    "worldId": "unknown-maze",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "48 − □ = 19",
+    "answer": 29,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "48 − 19 = 29"
+  },
+  {
+    "id": "unk-9",
+    "worldId": "unknown-maze",
+    "grade": 2,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ × 3 = 21",
+    "answer": 7,
+    "options": [
+      5,
+      7,
+      9,
+      12
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "21 ÷ 3 = 7"
+  },
+  {
+    "id": "unk-10",
+    "worldId": "unknown-maze",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ × 4 = 28",
+    "answer": 7,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "28 ÷ 4 = 7"
+  },
+  {
+    "id": "unk-11",
+    "worldId": "unknown-maze",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "7 × □ = 49",
+    "answer": 7,
+    "options": [
+      5,
+      7,
+      9,
+      12
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "49 ÷ 7 = 7"
+  },
+  {
+    "id": "unk-12",
+    "worldId": "unknown-maze",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "36 ÷ □ = 6",
+    "answer": 6,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "36 ÷ 6 = 6"
+  },
+  {
+    "id": "unk-13",
+    "worldId": "unknown-maze",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ ÷ 8 = 5",
+    "answer": 40,
+    "options": [
+      38,
+      40,
+      42,
+      45
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "5 × 8 = 40"
+  },
+  {
+    "id": "unk-14",
+    "worldId": "unknown-maze",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "63 ÷ □ = 9",
+    "answer": 7,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "63 ÷ 9 = 7"
+  },
+  {
+    "id": "unk-15",
+    "worldId": "unknown-maze",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ × 9 = 72",
+    "answer": 8,
+    "options": [
+      6,
+      8,
+      10,
+      13
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "72 ÷ 9 = 8"
+  },
+  {
+    "id": "unk-16",
+    "worldId": "unknown-maze",
+    "grade": 4,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ + 140 = 300",
+    "answer": 160,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "300 − 140 = 160"
+  },
+  {
+    "id": "unk-17",
+    "worldId": "unknown-maze",
+    "grade": 4,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "500 − □ = 220",
+    "answer": 280,
+    "options": [
+      278,
+      280,
+      282,
+      285
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "500 − 220 = 280"
+  },
+  {
+    "id": "unk-18",
+    "worldId": "unknown-maze",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ × 12 = 60",
+    "answer": 5,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "60 ÷ 12 = 5"
+  },
+  {
+    "id": "unk-19",
+    "worldId": "unknown-maze",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "144 ÷ □ = 12",
+    "answer": 12,
+    "options": [
+      10,
+      12,
+      14,
+      17
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "144 ÷ 12 = 12"
+  },
+  {
+    "id": "unk-20",
+    "worldId": "unknown-maze",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ ÷ 15 = 6",
+    "answer": 90,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "6 × 15 = 90"
+  },
+  {
+    "id": "unk-21",
+    "worldId": "unknown-maze",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ × 25 = 100",
+    "answer": 4,
+    "options": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "100 ÷ 25 = 4"
+  },
+  {
+    "id": "unk-22",
+    "worldId": "unknown-maze",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ − 175 = 225",
+    "answer": 400,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "225 + 175 = 400"
+  },
+  {
+    "id": "unk-23",
+    "worldId": "unknown-maze",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "3 + □ = 10",
+    "answer": 7,
+    "options": [
+      5,
+      7,
+      9,
+      12
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "10 − 3 = 7"
+  },
+  {
+    "id": "unk-24",
+    "worldId": "unknown-maze",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ + 9 = 25",
+    "answer": 16,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "25 − 9 = 16"
+  },
+  {
+    "id": "unk-25",
+    "worldId": "unknown-maze",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "□ ÷ 4 = 9",
+    "answer": 36,
+    "options": [
+      34,
+      36,
+      38,
+      41
+    ],
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "9 × 4 = 36"
+  },
+  {
+    "id": "unk-26",
+    "worldId": "unknown-maze",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Bo‘sh katak (□) o‘rniga mos sonni toping:",
+    "expression": "84 ÷ □ = 7",
+    "answer": 12,
+    "options": null,
+    "hint": "Teskari amaldan foydalaning.",
+    "explanation": "84 ÷ 7 = 12"
+  },
+  {
+    "id": "pat-1",
+    "worldId": "patterns-island",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "3 + 5 = 5 + □",
+    "answer": 3,
+    "options": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Qo‘shishning o‘rin almashtirish xossasi: a + b = b + a."
+  },
+  {
+    "id": "pat-2",
+    "worldId": "patterns-island",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "2, 4, 6, 8, □",
+    "answer": 10,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Har bir keyingi son 2 taga ortib bormoqda: 8 + 2 = 10."
+  },
+  {
+    "id": "pat-3",
+    "worldId": "patterns-island",
+    "grade": 1,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "1, 3, 5, 7, □",
+    "answer": 9,
+    "options": [
+      7,
+      9,
+      11,
+      13
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Toq sonlar ketma-ketligi (+2): 7 + 2 = 9."
+  },
+  {
+    "id": "pat-4",
+    "worldId": "patterns-island",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "14 + 25 = 25 + □",
+    "answer": 14,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "O‘rin almashtirish xossasi bo‘yicha 14."
+  },
+  {
+    "id": "pat-5",
+    "worldId": "patterns-island",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "(4 + 6) + 5 = 4 + (6 + □)",
+    "answer": 5,
+    "options": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Qo‘shishning guruhlash xossasi: (a+b)+c = a+(b+c)."
+  },
+  {
+    "id": "pat-6",
+    "worldId": "patterns-island",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "5, 10, 15, 20, □",
+    "answer": 25,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Har bir son 5 taga ortadi: 20 + 5 = 25."
+  },
+  {
+    "id": "pat-7",
+    "worldId": "patterns-island",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "30, 25, 20, 15, □",
+    "answer": 10,
+    "options": [
+      8,
+      10,
+      12,
+      14
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Har bir son 5 taga kamayadi: 15 − 5 = 10."
+  },
+  {
+    "id": "pat-8",
+    "worldId": "patterns-island",
+    "grade": 2,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "3 × 5 = 5 × □",
+    "answer": 3,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Ko‘paytirishning o‘rin almashtirish xossasi."
+  },
+  {
+    "id": "pat-9",
+    "worldId": "patterns-island",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "7 × 8 = 8 × □",
+    "answer": 7,
+    "options": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Ko‘paytirishning o‘rin almashtirish xossasi: a × b = b × a."
+  },
+  {
+    "id": "pat-10",
+    "worldId": "patterns-island",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "(2 × 3) × 4 = 2 × (3 × □)",
+    "answer": 4,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Ko‘paytirishning guruhlash xossasi."
+  },
+  {
+    "id": "pat-11",
+    "worldId": "patterns-island",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "(10 + 2) × 3 = 10 × 3 + 2 × □",
+    "answer": 3,
+    "options": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Taqsimot xossasi: (a + b) × c = a×c + b×c."
+  },
+  {
+    "id": "pat-12",
+    "worldId": "patterns-island",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "3, 6, 9, 12, □",
+    "answer": 15,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "+3 qonuniyati: 12 + 3 = 15."
+  },
+  {
+    "id": "pat-13",
+    "worldId": "patterns-island",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "2, 4, 8, 16, □",
+    "answer": 32,
+    "options": [
+      30,
+      32,
+      34,
+      36
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Har bir son 2 ga ko‘paymoqda: 16 × 2 = 32."
+  },
+  {
+    "id": "pat-14",
+    "worldId": "patterns-island",
+    "grade": 4,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "125 + 75 = 75 + □",
+    "answer": 125,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Qo‘shishning o‘rin almashtirish xossasi."
+  },
+  {
+    "id": "pat-15",
+    "worldId": "patterns-island",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "(15 + 25) × 4 = 15 × 4 + □ × 4",
+    "answer": 25,
+    "options": [
+      23,
+      25,
+      27,
+      29
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Ko‘paytirishning qo‘shishga nisbatan taqsimot xossasi."
+  },
+  {
+    "id": "pat-16",
+    "worldId": "patterns-island",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "10, 20, 40, 80, □",
+    "answer": 160,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Har bir son 2 marta ortmoqda: 80 × 2 = 160."
+  },
+  {
+    "id": "pat-17",
+    "worldId": "patterns-island",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "1, 4, 9, 16, □",
+    "answer": 25,
+    "options": [
+      23,
+      25,
+      27,
+      29
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Sonlarning kvadratlari: 1², 2², 3², 4², 5² = 25."
+  },
+  {
+    "id": "pat-18",
+    "worldId": "patterns-island",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "100, 90, 81, 73, □",
+    "answer": 66,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Ayirma 10, 9, 8, 7 ko‘rinishida kamaymoqda: 73 − 7 = 66."
+  },
+  {
+    "id": "pat-19",
+    "worldId": "patterns-island",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "10 + 20 = 20 + □",
+    "answer": 10,
+    "options": [
+      8,
+      10,
+      12,
+      14
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "O‘rin almashtirish xossasi."
+  },
+  {
+    "id": "pat-20",
+    "worldId": "patterns-island",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "4 × 9 = 9 × □",
+    "answer": 4,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "O‘rin almashtirish xossasi."
+  },
+  {
+    "id": "pat-21",
+    "worldId": "patterns-island",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "10, 13, 16, 19, □",
+    "answer": 22,
+    "options": [
+      20,
+      22,
+      24,
+      26
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "+3 qonuniyati: 19 + 3 = 22."
+  },
+  {
+    "id": "pat-22",
+    "worldId": "patterns-island",
+    "grade": 4,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "6 × (10 + 5) = 6 × 10 + 6 × □",
+    "answer": 5,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Taqsimot xossasi."
+  },
+  {
+    "id": "pat-23",
+    "worldId": "patterns-island",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "2, 6, 18, 54, □",
+    "answer": 162,
+    "options": [
+      160,
+      162,
+      164,
+      166
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Har bir son 3 ga ko‘paymoqda: 54 × 3 = 162."
+  },
+  {
+    "id": "pat-24",
+    "worldId": "patterns-island",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "10, 20, 30, 40, □",
+    "answer": 50,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "+10 qonuniyati: 40 + 10 = 50."
+  },
+  {
+    "id": "pat-25",
+    "worldId": "patterns-island",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "4, 8, 12, 16, □",
+    "answer": 20,
+    "options": [
+      18,
+      20,
+      22,
+      24
+    ],
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "+4 qonuniyati: 16 + 4 = 20."
+  },
+  {
+    "id": "pat-26",
+    "worldId": "patterns-island",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Qonuniyatni aniqlang va bo‘sh katakni to‘ldiring:",
+    "expression": "(20 + 5) × 4 = 20 × 4 + 5 × □",
+    "answer": 4,
+    "options": null,
+    "hint": "Amallar xossasi yoki sonlar orasidagi farq/nisbatga e’tibor bering.",
+    "explanation": "Taqsimot xossasi."
+  },
+  {
+    "id": "pal-1",
+    "worldId": "knowledge-palace",
+    "grade": 1,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Savatda 7 ta olma bor edi. Yana bir nechta olma solingach, 12 ta bo‘ldi. Nechta olma solingan?",
+    "expression": "□ + 7 = 12",
+    "answer": 5,
+    "options": [
+      3,
+      5,
+      8,
+      10
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "12 − 7 = 5 ta olma solingan."
+  },
+  {
+    "id": "pal-2",
+    "worldId": "knowledge-palace",
+    "grade": 1,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Qaysi tenglikda xato bor? 4 + 5 = 9 | 8 − 3 = 5 | 6 + 6 = 13",
+    "expression": "6 + 6 = 13",
+    "answer": "6 + 6 = 13",
+    "options": [
+      "4 + 5 = 9",
+      "8 − 3 = 5",
+      "6 + 6 = 13"
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "6 + 6 = 12 bo‘lishi kerak, 13 xato."
+  },
+  {
+    "id": "pal-3",
+    "worldId": "knowledge-palace",
+    "grade": 2,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Anvarda 18 ta daftar bor edi. U do‘stiga bir nechta daftar bergach, 11 ta qoldi. Nechta daftar bergan?",
+    "expression": "18 − x = 11",
+    "answer": 7,
+    "options": [
+      5,
+      7,
+      10,
+      12
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "18 − 11 = 7 ta daftar bergan."
+  },
+  {
+    "id": "pal-4",
+    "worldId": "knowledge-palace",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Agar a = 8 bo‘lsa, (a + 12) − 5 ning qiymatini toping.",
+    "expression": "(8 + 12) − 5",
+    "answer": 15,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "8 + 12 = 20, 20 − 5 = 15."
+  },
+  {
+    "id": "pal-5",
+    "worldId": "knowledge-palace",
+    "grade": 3,
+    "difficulty": "easy",
+    "type": "single-choice",
+    "prompt": "Bir qutida 6 ta qalam bor. Nechta qutida jami 42 ta qalam bo‘ladi?",
+    "expression": "6 × x = 42",
+    "answer": 7,
+    "options": [
+      5,
+      7,
+      10,
+      12
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "42 ÷ 6 = 7 ta qutida."
+  },
+  {
+    "id": "pal-6",
+    "worldId": "knowledge-palace",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "O‘ylangan sonni 4 ga ko‘paytirib, 8 qo‘shsak 32 hosil bo‘ladi. O‘ylangan son nechaga teng?",
+    "expression": "4 × x + 8 = 32",
+    "answer": 6,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "4 × x = 32 − 8 = 24, x = 24 ÷ 4 = 6."
+  },
+  {
+    "id": "pal-7",
+    "worldId": "knowledge-palace",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "To‘g‘ri to‘rtburchakning bo‘yi 12 sm, eni x sm. Perimetri 36 sm bo‘lsa, x ni toping.",
+    "expression": "2 × (12 + x) = 36",
+    "answer": 6,
+    "options": [
+      4,
+      6,
+      9,
+      11
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "12 + x = 18, demak x = 6 sm."
+  },
+  {
+    "id": "pal-8",
+    "worldId": "knowledge-palace",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Ikki sonning yig‘indisi 50, ayirmasi esa 10 ga teng. Kichik sonni toping.",
+    "expression": "x + (x + 10) = 50",
+    "answer": 20,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × x = 40, demak kichik son 20 (katta son 30)."
+  },
+  {
+    "id": "pal-9",
+    "worldId": "knowledge-palace",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Yakuniy sinov #9: Ifoda qiymatini hisoblang.",
+    "expression": "13 + 7 = ?",
+    "answer": 20,
+    "options": [
+      18,
+      20,
+      23,
+      25
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "13 + 7 = 20."
+  },
+  {
+    "id": "pal-10",
+    "worldId": "knowledge-palace",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Yakuniy sinov #10: Ifoda qiymatini hisoblang.",
+    "expression": "2 × 14 + 3 = ?",
+    "answer": 31,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × 14 + 3 = 31."
+  },
+  {
+    "id": "pal-11",
+    "worldId": "knowledge-palace",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Yakuniy sinov #11: Ifoda qiymatini hisoblang.",
+    "expression": "2 × 15 + 4 = ?",
+    "answer": 34,
+    "options": [
+      32,
+      34,
+      37,
+      39
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × 15 + 4 = 34."
+  },
+  {
+    "id": "pal-12",
+    "worldId": "knowledge-palace",
+    "grade": 1,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Yakuniy sinov #12: Ifoda qiymatini hisoblang.",
+    "expression": "16 + 5 = ?",
+    "answer": 21,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "16 + 5 = 21."
+  },
+  {
+    "id": "pal-13",
+    "worldId": "knowledge-palace",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Yakuniy sinov #13: Ifoda qiymatini hisoblang.",
+    "expression": "17 + 6 = ?",
+    "answer": 23,
+    "options": [
+      21,
+      23,
+      26,
+      28
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "17 + 6 = 23."
+  },
+  {
+    "id": "pal-14",
+    "worldId": "knowledge-palace",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Yakuniy sinov #14: Ifoda qiymatini hisoblang.",
+    "expression": "2 × 18 + 7 = ?",
+    "answer": 43,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × 18 + 7 = 43."
+  },
+  {
+    "id": "pal-15",
+    "worldId": "knowledge-palace",
+    "grade": 4,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Yakuniy sinov #15: Ifoda qiymatini hisoblang.",
+    "expression": "2 × 19 + 3 = ?",
+    "answer": 41,
+    "options": [
+      39,
+      41,
+      44,
+      46
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × 19 + 3 = 41."
+  },
+  {
+    "id": "pal-16",
+    "worldId": "knowledge-palace",
+    "grade": 1,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Yakuniy sinov #16: Ifoda qiymatini hisoblang.",
+    "expression": "20 + 4 = ?",
+    "answer": 24,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "20 + 4 = 24."
+  },
+  {
+    "id": "pal-17",
+    "worldId": "knowledge-palace",
+    "grade": 2,
+    "difficulty": "medium",
+    "type": "single-choice",
+    "prompt": "Yakuniy sinov #17: Ifoda qiymatini hisoblang.",
+    "expression": "21 + 5 = ?",
+    "answer": 26,
+    "options": [
+      24,
+      26,
+      29,
+      31
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "21 + 5 = 26."
+  },
+  {
+    "id": "pal-18",
+    "worldId": "knowledge-palace",
+    "grade": 3,
+    "difficulty": "medium",
+    "type": "numeric",
+    "prompt": "Yakuniy sinov #18: Ifoda qiymatini hisoblang.",
+    "expression": "2 × 22 + 6 = ?",
+    "answer": 50,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × 22 + 6 = 50."
+  },
+  {
+    "id": "pal-19",
+    "worldId": "knowledge-palace",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Yakuniy sinov #19: Ifoda qiymatini hisoblang.",
+    "expression": "2 × 23 + 7 = ?",
+    "answer": 53,
+    "options": [
+      51,
+      53,
+      56,
+      58
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × 23 + 7 = 53."
+  },
+  {
+    "id": "pal-20",
+    "worldId": "knowledge-palace",
+    "grade": 1,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Yakuniy sinov #20: Ifoda qiymatini hisoblang.",
+    "expression": "24 + 3 = ?",
+    "answer": 27,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "24 + 3 = 27."
+  },
+  {
+    "id": "pal-21",
+    "worldId": "knowledge-palace",
+    "grade": 2,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Yakuniy sinov #21: Ifoda qiymatini hisoblang.",
+    "expression": "25 + 4 = ?",
+    "answer": 29,
+    "options": [
+      27,
+      29,
+      32,
+      34
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "25 + 4 = 29."
+  },
+  {
+    "id": "pal-22",
+    "worldId": "knowledge-palace",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Yakuniy sinov #22: Ifoda qiymatini hisoblang.",
+    "expression": "2 × 26 + 5 = ?",
+    "answer": 57,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × 26 + 5 = 57."
+  },
+  {
+    "id": "pal-23",
+    "worldId": "knowledge-palace",
+    "grade": 4,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Yakuniy sinov #23: Ifoda qiymatini hisoblang.",
+    "expression": "2 × 27 + 6 = ?",
+    "answer": 60,
+    "options": [
+      58,
+      60,
+      63,
+      65
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × 27 + 6 = 60."
+  },
+  {
+    "id": "pal-24",
+    "worldId": "knowledge-palace",
+    "grade": 1,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Yakuniy sinov #24: Ifoda qiymatini hisoblang.",
+    "expression": "28 + 7 = ?",
+    "answer": 35,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "28 + 7 = 35."
+  },
+  {
+    "id": "pal-25",
+    "worldId": "knowledge-palace",
+    "grade": 2,
+    "difficulty": "hard",
+    "type": "single-choice",
+    "prompt": "Yakuniy sinov #25: Ifoda qiymatini hisoblang.",
+    "expression": "29 + 3 = ?",
+    "answer": 32,
+    "options": [
+      30,
+      32,
+      35,
+      37
+    ],
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "29 + 3 = 32."
+  },
+  {
+    "id": "pal-26",
+    "worldId": "knowledge-palace",
+    "grade": 3,
+    "difficulty": "hard",
+    "type": "numeric",
+    "prompt": "Yakuniy sinov #26: Ifoda qiymatini hisoblang.",
+    "expression": "2 × 30 + 4 = ?",
+    "answer": 64,
+    "options": null,
+    "hint": "Masala shartini diqqat bilan o‘qing va tenglama yoki ifoda tuzing.",
+    "explanation": "2 × 30 + 4 = 64."
+  }
+]

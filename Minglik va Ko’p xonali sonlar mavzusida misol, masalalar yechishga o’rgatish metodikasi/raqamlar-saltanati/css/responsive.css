@@ -1,0 +1,77 @@
+/* ==========================================================================
+   Raqamlar Saltanati — Moslashuvchan Dizayn (responsive.css)
+   Mobil (320-767px), Planshet (768-1023px), Kompyuter (1024px+)
+   ========================================================================== */
+
+@media (max-width: 1023px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: flex;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .stat-pill.player {
+    display: none;
+  }
+
+  .app-main {
+    padding: 0.85rem 0.75rem 5.5rem;
+  }
+
+  .hero-card {
+    grid-template-columns: 1fr;
+    padding: 1.35rem;
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-visual img {
+    width: 104px;
+    height: 104px;
+  }
+
+  .grid-2,
+  .grid-4,
+  .treasure-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .maze-doors {
+    grid-template-columns: 1fr;
+  }
+
+  .game-arena {
+    padding: 1rem;
+  }
+
+  .place-slot-card {
+    min-width: 72px;
+    flex: 0 1 82px;
+  }
+
+  .place-slot-drop {
+    width: 50px;
+    height: 50px;
+    font-size: 1.6rem;
+  }
+
+  .compare-card {
+    min-width: 120px;
+    padding: 0.85rem 1rem;
+  }
+}

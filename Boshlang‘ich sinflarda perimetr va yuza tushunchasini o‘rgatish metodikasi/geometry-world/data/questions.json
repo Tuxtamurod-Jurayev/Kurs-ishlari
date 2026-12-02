@@ -1,0 +1,5527 @@
+[
+  {
+    "id": "Q001",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl kvadrat hisoblanadi? (Barcha 4 tomoni teng.)",
+    "shape": "square",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Kvadrat",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "Kvadrat — Barcha 4 tomoni teng.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Kvadrat."
+    ]
+  },
+  {
+    "id": "Q002",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl to‘g‘ri to‘rtburchak hisoblanadi? (Qarama-qarshi tomonlari teng.)",
+    "shape": "rectangle",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "To‘g‘ri to‘rtburchak",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "To‘g‘ri to‘rtburchak — Qarama-qarshi tomonlari teng.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: To‘g‘ri to‘rtburchak."
+    ]
+  },
+  {
+    "id": "Q003",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl uchburchak hisoblanadi? (3 ta tomoni va 3 ta uchi bor.)",
+    "shape": "triangle",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Uchburchak",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "Uchburchak — 3 ta tomoni va 3 ta uchi bor.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Uchburchak."
+    ]
+  },
+  {
+    "id": "Q004",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl beshburchak hisoblanadi? (5 ta tomoni va 5 ta uchi bor.)",
+    "shape": "pentagon",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Beshburchak",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "Beshburchak — 5 ta tomoni va 5 ta uchi bor.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Beshburchak."
+    ]
+  },
+  {
+    "id": "Q005",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl oltiburchak hisoblanadi? (6 ta tomoni va 6 ta uchi bor.)",
+    "shape": "hexagon",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Oltiburchak",
+    "options": [
+      "Oltiburchak",
+      "Kvadrat",
+      "Uchburchak",
+      "To‘g‘ri to‘rtburchak"
+    ],
+    "explanation": "Oltiburchak — 6 ta tomoni va 6 ta uchi bor.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Oltiburchak."
+    ]
+  },
+  {
+    "id": "Q006",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl doira hisoblanadi? (Chegarasi egri chiziqdan iborat.)",
+    "shape": "circle",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Doira",
+    "options": [
+      "Doira",
+      "Kvadrat",
+      "Uchburchak",
+      "To‘g‘ri to‘rtburchak"
+    ],
+    "explanation": "Doira — Chegarasi egri chiziqdan iborat.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Doira."
+    ]
+  },
+  {
+    "id": "Q007",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl kvadrat hisoblanadi? (Barcha 4 tomoni teng.)",
+    "shape": "square",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Kvadrat",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "Kvadrat — Barcha 4 tomoni teng.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Kvadrat."
+    ]
+  },
+  {
+    "id": "Q008",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl to‘g‘ri to‘rtburchak hisoblanadi? (Qarama-qarshi tomonlari teng.)",
+    "shape": "rectangle",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "To‘g‘ri to‘rtburchak",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "To‘g‘ri to‘rtburchak — Qarama-qarshi tomonlari teng.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: To‘g‘ri to‘rtburchak."
+    ]
+  },
+  {
+    "id": "Q009",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl uchburchak hisoblanadi? (3 ta tomoni va 3 ta uchi bor.)",
+    "shape": "triangle",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Uchburchak",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "Uchburchak — 3 ta tomoni va 3 ta uchi bor.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Uchburchak."
+    ]
+  },
+  {
+    "id": "Q010",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl beshburchak hisoblanadi? (5 ta tomoni va 5 ta uchi bor.)",
+    "shape": "pentagon",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Beshburchak",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "Beshburchak — 5 ta tomoni va 5 ta uchi bor.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Beshburchak."
+    ]
+  },
+  {
+    "id": "Q011",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl oltiburchak hisoblanadi? (6 ta tomoni va 6 ta uchi bor.)",
+    "shape": "hexagon",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Oltiburchak",
+    "options": [
+      "Oltiburchak",
+      "Kvadrat",
+      "Uchburchak",
+      "To‘g‘ri to‘rtburchak"
+    ],
+    "explanation": "Oltiburchak — 6 ta tomoni va 6 ta uchi bor.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Oltiburchak."
+    ]
+  },
+  {
+    "id": "Q012",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl doira hisoblanadi? (Chegarasi egri chiziqdan iborat.)",
+    "shape": "circle",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Doira",
+    "options": [
+      "Doira",
+      "Kvadrat",
+      "Uchburchak",
+      "To‘g‘ri to‘rtburchak"
+    ],
+    "explanation": "Doira — Chegarasi egri chiziqdan iborat.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Doira."
+    ]
+  },
+  {
+    "id": "Q013",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl kvadrat hisoblanadi? (Barcha 4 tomoni teng.)",
+    "shape": "square",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Kvadrat",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "Kvadrat — Barcha 4 tomoni teng.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Kvadrat."
+    ]
+  },
+  {
+    "id": "Q014",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl to‘g‘ri to‘rtburchak hisoblanadi? (Qarama-qarshi tomonlari teng.)",
+    "shape": "rectangle",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "To‘g‘ri to‘rtburchak",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "To‘g‘ri to‘rtburchak — Qarama-qarshi tomonlari teng.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: To‘g‘ri to‘rtburchak."
+    ]
+  },
+  {
+    "id": "Q015",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "choice",
+    "text": "Qaysi shakl uchburchak hisoblanadi? (3 ta tomoni va 3 ta uchi bor.)",
+    "shape": "triangle",
+    "sides": [],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "",
+    "correctAnswer": "Uchburchak",
+    "options": [
+      "Kvadrat",
+      "To‘g‘ri to‘rtburchak",
+      "Uchburchak",
+      "Beshburchak"
+    ],
+    "explanation": "Uchburchak — 3 ta tomoni va 3 ta uchi bor.",
+    "hints": [
+      "Shaklning tomonlari soniga qarang.",
+      "Tomonlar va uchlar sonini sanang.",
+      "To‘g‘ri javob: Uchburchak."
+    ]
+  },
+  {
+    "id": "Q016",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Kvadratning nechta tomoni bor?",
+    "shape": "square",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "Kvadratda 4 ta tomon mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir tomonni birma-bir sanang.",
+      "Kvadratda 4 ta tomon bor."
+    ]
+  },
+  {
+    "id": "Q017",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "To‘g‘ri to‘rtburchakning nechta uchi bor?",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "To‘g‘ri to‘rtburchakda 4 ta uch mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir uchni birma-bir sanang.",
+      "To‘g‘ri to‘rtburchakda 4 ta uch bor."
+    ]
+  },
+  {
+    "id": "Q018",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Uchburchakning nechta tomoni bor?",
+    "shape": "triangle",
+    "sides": [
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 3,
+    "options": null,
+    "explanation": "Uchburchakda 3 ta tomon mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir tomonni birma-bir sanang.",
+      "Uchburchakda 3 ta tomon bor."
+    ]
+  },
+  {
+    "id": "Q019",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Beshburchakning nechta uchi bor?",
+    "shape": "pentagon",
+    "sides": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 5,
+    "options": null,
+    "explanation": "Beshburchakda 5 ta uch mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir uchni birma-bir sanang.",
+      "Beshburchakda 5 ta uch bor."
+    ]
+  },
+  {
+    "id": "Q020",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Oltiburchakning nechta tomoni bor?",
+    "shape": "hexagon",
+    "sides": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Oltiburchakda 6 ta tomon mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir tomonni birma-bir sanang.",
+      "Oltiburchakda 6 ta tomon bor."
+    ]
+  },
+  {
+    "id": "Q021",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Kvadratning nechta uchi bor?",
+    "shape": "square",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "Kvadratda 4 ta uch mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir uchni birma-bir sanang.",
+      "Kvadratda 4 ta uch bor."
+    ]
+  },
+  {
+    "id": "Q022",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "To‘g‘ri to‘rtburchakning nechta tomoni bor?",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "To‘g‘ri to‘rtburchakda 4 ta tomon mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir tomonni birma-bir sanang.",
+      "To‘g‘ri to‘rtburchakda 4 ta tomon bor."
+    ]
+  },
+  {
+    "id": "Q023",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uchburchakning nechta uchi bor?",
+    "shape": "triangle",
+    "sides": [
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 3,
+    "options": null,
+    "explanation": "Uchburchakda 3 ta uch mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir uchni birma-bir sanang.",
+      "Uchburchakda 3 ta uch bor."
+    ]
+  },
+  {
+    "id": "Q024",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Beshburchakning nechta tomoni bor?",
+    "shape": "pentagon",
+    "sides": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 5,
+    "options": null,
+    "explanation": "Beshburchakda 5 ta tomon mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir tomonni birma-bir sanang.",
+      "Beshburchakda 5 ta tomon bor."
+    ]
+  },
+  {
+    "id": "Q025",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Oltiburchakning nechta uchi bor?",
+    "shape": "hexagon",
+    "sides": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Oltiburchakda 6 ta uch mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir uchni birma-bir sanang.",
+      "Oltiburchakda 6 ta uch bor."
+    ]
+  },
+  {
+    "id": "Q026",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Kvadratning nechta tomoni bor?",
+    "shape": "square",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "Kvadratda 4 ta tomon mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir tomonni birma-bir sanang.",
+      "Kvadratda 4 ta tomon bor."
+    ]
+  },
+  {
+    "id": "Q027",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "To‘g‘ri to‘rtburchakning nechta uchi bor?",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "To‘g‘ri to‘rtburchakda 4 ta uch mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir uchni birma-bir sanang.",
+      "To‘g‘ri to‘rtburchakda 4 ta uch bor."
+    ]
+  },
+  {
+    "id": "Q028",
+    "grade": 1,
+    "world": "shapes",
+    "topic": "shapes",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uchburchakning nechta tomoni bor?",
+    "shape": "triangle",
+    "sides": [
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "ta",
+    "correctAnswer": 3,
+    "options": null,
+    "explanation": "Uchburchakda 3 ta tomon mavjud.",
+    "hints": [
+      "Shakl chegarasiga e’tibor bering.",
+      "Har bir tomonni birma-bir sanang.",
+      "Uchburchakda 3 ta tomon bor."
+    ]
+  },
+  {
+    "id": "Q029",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (2×1)",
+    "shape": "rectangle",
+    "sides": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "cells": 2,
+    "expectedPerimeter": 6,
+    "expectedArea": 2,
+    "unit": "katak",
+    "correctAnswer": 2,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 2 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "2 × 1 = 2 katak."
+    ]
+  },
+  {
+    "id": "Q030",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (3×1)",
+    "shape": "rectangle",
+    "sides": [
+      3,
+      1,
+      3,
+      1
+    ],
+    "cells": 3,
+    "expectedPerimeter": 8,
+    "expectedArea": 3,
+    "unit": "katak",
+    "correctAnswer": 3,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 3 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "3 × 1 = 3 katak."
+    ]
+  },
+  {
+    "id": "Q031",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (4×1)",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      1,
+      4,
+      1
+    ],
+    "cells": 4,
+    "expectedPerimeter": 10,
+    "expectedArea": 4,
+    "unit": "katak",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 4 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "4 × 1 = 4 katak."
+    ]
+  },
+  {
+    "id": "Q032",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (5×1)",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      1,
+      5,
+      1
+    ],
+    "cells": 5,
+    "expectedPerimeter": 12,
+    "expectedArea": 5,
+    "unit": "katak",
+    "correctAnswer": 5,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 5 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "5 × 1 = 5 katak."
+    ]
+  },
+  {
+    "id": "Q033",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (2×2)",
+    "shape": "rectangle",
+    "sides": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "cells": 4,
+    "expectedPerimeter": 8,
+    "expectedArea": 4,
+    "unit": "katak",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 4 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "2 × 2 = 4 katak."
+    ]
+  },
+  {
+    "id": "Q034",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (3×2)",
+    "shape": "rectangle",
+    "sides": [
+      3,
+      2,
+      3,
+      2
+    ],
+    "cells": 6,
+    "expectedPerimeter": 10,
+    "expectedArea": 6,
+    "unit": "katak",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 6 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "3 × 2 = 6 katak."
+    ]
+  },
+  {
+    "id": "Q035",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (4×2)",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      2,
+      4,
+      2
+    ],
+    "cells": 8,
+    "expectedPerimeter": 12,
+    "expectedArea": 8,
+    "unit": "katak",
+    "correctAnswer": 8,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 8 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "4 × 2 = 8 katak."
+    ]
+  },
+  {
+    "id": "Q036",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (5×2)",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      2,
+      5,
+      2
+    ],
+    "cells": 10,
+    "expectedPerimeter": 14,
+    "expectedArea": 10,
+    "unit": "katak",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 10 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "5 × 2 = 10 katak."
+    ]
+  },
+  {
+    "id": "Q037",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (2×3)",
+    "shape": "rectangle",
+    "sides": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "cells": 6,
+    "expectedPerimeter": 10,
+    "expectedArea": 6,
+    "unit": "katak",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 6 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "2 × 3 = 6 katak."
+    ]
+  },
+  {
+    "id": "Q038",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (3×3)",
+    "shape": "rectangle",
+    "sides": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "cells": 9,
+    "expectedPerimeter": 12,
+    "expectedArea": 9,
+    "unit": "katak",
+    "correctAnswer": 9,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 9 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "3 × 3 = 9 katak."
+    ]
+  },
+  {
+    "id": "Q039",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (4×3)",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      3,
+      4,
+      3
+    ],
+    "cells": 12,
+    "expectedPerimeter": 14,
+    "expectedArea": 12,
+    "unit": "katak",
+    "correctAnswer": 12,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 12 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "4 × 3 = 12 katak."
+    ]
+  },
+  {
+    "id": "Q040",
+    "grade": 1,
+    "world": "area",
+    "topic": "area",
+    "difficulty": "easy",
+    "type": "grid-count",
+    "text": "Rasmdagi shakl ichida nechta birlik katak bor? (5×3)",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      3,
+      5,
+      3
+    ],
+    "cells": 15,
+    "expectedPerimeter": 16,
+    "expectedArea": 15,
+    "unit": "katak",
+    "correctAnswer": 15,
+    "options": null,
+    "explanation": "Kataklarni sanasak, jami 15 ta birlik katak chiqadi.",
+    "hints": [
+      "Shaklning ichki qismidagi kataklarni sanang.",
+      "Har bir qatordagi kataklarni qo‘shing.",
+      "5 × 3 = 15 katak."
+    ]
+  },
+  {
+    "id": "Q041",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 2 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "cells": 0,
+    "expectedPerimeter": 8,
+    "expectedArea": 4,
+    "unit": "sm",
+    "correctAnswer": 8,
+    "options": null,
+    "explanation": "P = 2 + 2 + 2 + 2 = 8 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 2 = 8 sm."
+    ]
+  },
+  {
+    "id": "Q042",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 3 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "cells": 0,
+    "expectedPerimeter": 12,
+    "expectedArea": 9,
+    "unit": "sm",
+    "correctAnswer": 12,
+    "options": null,
+    "explanation": "P = 3 + 3 + 3 + 3 = 12 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 3 = 12 sm."
+    ]
+  },
+  {
+    "id": "Q043",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 4 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": 16,
+    "expectedArea": 16,
+    "unit": "sm",
+    "correctAnswer": 16,
+    "options": null,
+    "explanation": "P = 4 + 4 + 4 + 4 = 16 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 4 = 16 sm."
+    ]
+  },
+  {
+    "id": "Q044",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 5 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "cells": 0,
+    "expectedPerimeter": 20,
+    "expectedArea": 25,
+    "unit": "sm",
+    "correctAnswer": 20,
+    "options": null,
+    "explanation": "P = 5 + 5 + 5 + 5 = 20 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 5 = 20 sm."
+    ]
+  },
+  {
+    "id": "Q045",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 6 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 0,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "sm",
+    "correctAnswer": 24,
+    "options": null,
+    "explanation": "P = 6 + 6 + 6 + 6 = 24 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 6 = 24 sm."
+    ]
+  },
+  {
+    "id": "Q046",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 7 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 0,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "sm",
+    "correctAnswer": 28,
+    "options": null,
+    "explanation": "P = 7 + 7 + 7 + 7 = 28 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 7 = 28 sm."
+    ]
+  },
+  {
+    "id": "Q047",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 8 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cells": 0,
+    "expectedPerimeter": 32,
+    "expectedArea": 64,
+    "unit": "sm",
+    "correctAnswer": 32,
+    "options": null,
+    "explanation": "P = 8 + 8 + 8 + 8 = 32 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 8 = 32 sm."
+    ]
+  },
+  {
+    "id": "Q048",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 9 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "cells": 0,
+    "expectedPerimeter": 36,
+    "expectedArea": 81,
+    "unit": "sm",
+    "correctAnswer": 36,
+    "options": null,
+    "explanation": "P = 9 + 9 + 9 + 9 = 36 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 9 = 36 sm."
+    ]
+  },
+  {
+    "id": "Q049",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 2 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "cells": 0,
+    "expectedPerimeter": 8,
+    "expectedArea": 4,
+    "unit": "sm",
+    "correctAnswer": 8,
+    "options": null,
+    "explanation": "P = 2 + 2 + 2 + 2 = 8 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 2 = 8 sm."
+    ]
+  },
+  {
+    "id": "Q050",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 3 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "cells": 0,
+    "expectedPerimeter": 12,
+    "expectedArea": 9,
+    "unit": "sm",
+    "correctAnswer": 12,
+    "options": null,
+    "explanation": "P = 3 + 3 + 3 + 3 = 12 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 3 = 12 sm."
+    ]
+  },
+  {
+    "id": "Q051",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 4 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": 16,
+    "expectedArea": 16,
+    "unit": "sm",
+    "correctAnswer": 16,
+    "options": null,
+    "explanation": "P = 4 + 4 + 4 + 4 = 16 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 4 = 16 sm."
+    ]
+  },
+  {
+    "id": "Q052",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 5 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "cells": 0,
+    "expectedPerimeter": 20,
+    "expectedArea": 25,
+    "unit": "sm",
+    "correctAnswer": 20,
+    "options": null,
+    "explanation": "P = 5 + 5 + 5 + 5 = 20 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 5 = 20 sm."
+    ]
+  },
+  {
+    "id": "Q053",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 6 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 0,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "sm",
+    "correctAnswer": 24,
+    "options": null,
+    "explanation": "P = 6 + 6 + 6 + 6 = 24 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 6 = 24 sm."
+    ]
+  },
+  {
+    "id": "Q054",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 7 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 0,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "sm",
+    "correctAnswer": 28,
+    "options": null,
+    "explanation": "P = 7 + 7 + 7 + 7 = 28 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 7 = 28 sm."
+    ]
+  },
+  {
+    "id": "Q055",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 8 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cells": 0,
+    "expectedPerimeter": 32,
+    "expectedArea": 64,
+    "unit": "sm",
+    "correctAnswer": 32,
+    "options": null,
+    "explanation": "P = 8 + 8 + 8 + 8 = 32 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 8 = 32 sm."
+    ]
+  },
+  {
+    "id": "Q056",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 9 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "cells": 0,
+    "expectedPerimeter": 36,
+    "expectedArea": 81,
+    "unit": "sm",
+    "correctAnswer": 36,
+    "options": null,
+    "explanation": "P = 9 + 9 + 9 + 9 = 36 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 9 = 36 sm."
+    ]
+  },
+  {
+    "id": "Q057",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 2 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "cells": 0,
+    "expectedPerimeter": 8,
+    "expectedArea": 4,
+    "unit": "sm",
+    "correctAnswer": 8,
+    "options": null,
+    "explanation": "P = 2 + 2 + 2 + 2 = 8 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 2 = 8 sm."
+    ]
+  },
+  {
+    "id": "Q058",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "Tomoni 3 sm bo‘lgan kvadratning perimetrini toping.",
+    "shape": "square",
+    "sides": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "cells": 0,
+    "expectedPerimeter": 12,
+    "expectedArea": 9,
+    "unit": "sm",
+    "correctAnswer": 12,
+    "options": null,
+    "explanation": "P = 3 + 3 + 3 + 3 = 12 sm.",
+    "hints": [
+      "Perimetr — barcha tomonlar yig‘indisi.",
+      "Kvadratning 4 ta teng tomoni bor.",
+      "P = 4 × 3 = 12 sm."
+    ]
+  },
+  {
+    "id": "Q059",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 3 sm, eni 4 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      3,
+      4,
+      3,
+      4
+    ],
+    "cells": 12,
+    "expectedPerimeter": 14,
+    "expectedArea": 12,
+    "unit": "sm",
+    "correctAnswer": 14,
+    "options": null,
+    "explanation": "P = 3 + 4 + 3 + 4 = 14 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (3 + 4) = 14 sm."
+    ]
+  },
+  {
+    "id": "Q060",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 4 sm, eni 5 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      5,
+      4,
+      5
+    ],
+    "cells": 20,
+    "expectedPerimeter": 18,
+    "expectedArea": 20,
+    "unit": "sm",
+    "correctAnswer": 18,
+    "options": null,
+    "explanation": "P = 4 + 5 + 4 + 5 = 18 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (4 + 5) = 18 sm."
+    ]
+  },
+  {
+    "id": "Q061",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 5 sm, eni 6 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      6,
+      5,
+      6
+    ],
+    "cells": 30,
+    "expectedPerimeter": 22,
+    "expectedArea": 30,
+    "unit": "sm",
+    "correctAnswer": 22,
+    "options": null,
+    "explanation": "P = 5 + 6 + 5 + 6 = 22 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (5 + 6) = 22 sm."
+    ]
+  },
+  {
+    "id": "Q062",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 6 sm, eni 2 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      2,
+      6,
+      2
+    ],
+    "cells": 12,
+    "expectedPerimeter": 16,
+    "expectedArea": 12,
+    "unit": "sm",
+    "correctAnswer": 16,
+    "options": null,
+    "explanation": "P = 6 + 2 + 6 + 2 = 16 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (6 + 2) = 16 sm."
+    ]
+  },
+  {
+    "id": "Q063",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 7 sm, eni 3 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      7,
+      3,
+      7,
+      3
+    ],
+    "cells": 21,
+    "expectedPerimeter": 20,
+    "expectedArea": 21,
+    "unit": "sm",
+    "correctAnswer": 20,
+    "options": null,
+    "explanation": "P = 7 + 3 + 7 + 3 = 20 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (7 + 3) = 20 sm."
+    ]
+  },
+  {
+    "id": "Q064",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 8 sm, eni 4 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      8,
+      4,
+      8,
+      4
+    ],
+    "cells": 32,
+    "expectedPerimeter": 24,
+    "expectedArea": 32,
+    "unit": "sm",
+    "correctAnswer": 24,
+    "options": null,
+    "explanation": "P = 8 + 4 + 8 + 4 = 24 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (8 + 4) = 24 sm."
+    ]
+  },
+  {
+    "id": "Q065",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 9 sm, eni 5 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      9,
+      5,
+      9,
+      5
+    ],
+    "cells": 45,
+    "expectedPerimeter": 28,
+    "expectedArea": 45,
+    "unit": "sm",
+    "correctAnswer": 28,
+    "options": null,
+    "explanation": "P = 9 + 5 + 9 + 5 = 28 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (9 + 5) = 28 sm."
+    ]
+  },
+  {
+    "id": "Q066",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 3 sm, eni 6 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      3,
+      6,
+      3,
+      6
+    ],
+    "cells": 18,
+    "expectedPerimeter": 18,
+    "expectedArea": 18,
+    "unit": "sm",
+    "correctAnswer": 18,
+    "options": null,
+    "explanation": "P = 3 + 6 + 3 + 6 = 18 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (3 + 6) = 18 sm."
+    ]
+  },
+  {
+    "id": "Q067",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 4 sm, eni 2 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      2,
+      4,
+      2
+    ],
+    "cells": 8,
+    "expectedPerimeter": 12,
+    "expectedArea": 8,
+    "unit": "sm",
+    "correctAnswer": 12,
+    "options": null,
+    "explanation": "P = 4 + 2 + 4 + 2 = 12 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (4 + 2) = 12 sm."
+    ]
+  },
+  {
+    "id": "Q068",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 5 sm, eni 3 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      3,
+      5,
+      3
+    ],
+    "cells": 15,
+    "expectedPerimeter": 16,
+    "expectedArea": 15,
+    "unit": "sm",
+    "correctAnswer": 16,
+    "options": null,
+    "explanation": "P = 5 + 3 + 5 + 3 = 16 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (5 + 3) = 16 sm."
+    ]
+  },
+  {
+    "id": "Q069",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 6 sm, eni 4 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "sm",
+    "correctAnswer": 20,
+    "options": null,
+    "explanation": "P = 6 + 4 + 6 + 4 = 20 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (6 + 4) = 20 sm."
+    ]
+  },
+  {
+    "id": "Q070",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 7 sm, eni 5 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      7,
+      5,
+      7,
+      5
+    ],
+    "cells": 35,
+    "expectedPerimeter": 24,
+    "expectedArea": 35,
+    "unit": "sm",
+    "correctAnswer": 24,
+    "options": null,
+    "explanation": "P = 7 + 5 + 7 + 5 = 24 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (7 + 5) = 24 sm."
+    ]
+  },
+  {
+    "id": "Q071",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 8 sm, eni 6 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      8,
+      6,
+      8,
+      6
+    ],
+    "cells": 48,
+    "expectedPerimeter": 28,
+    "expectedArea": 48,
+    "unit": "sm",
+    "correctAnswer": 28,
+    "options": null,
+    "explanation": "P = 8 + 6 + 8 + 6 = 28 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (8 + 6) = 28 sm."
+    ]
+  },
+  {
+    "id": "Q072",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 9 sm, eni 2 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      9,
+      2,
+      9,
+      2
+    ],
+    "cells": 18,
+    "expectedPerimeter": 22,
+    "expectedArea": 18,
+    "unit": "sm",
+    "correctAnswer": 22,
+    "options": null,
+    "explanation": "P = 9 + 2 + 9 + 2 = 22 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (9 + 2) = 22 sm."
+    ]
+  },
+  {
+    "id": "Q073",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 3 sm, eni 3 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "cells": 9,
+    "expectedPerimeter": 12,
+    "expectedArea": 9,
+    "unit": "sm",
+    "correctAnswer": 12,
+    "options": null,
+    "explanation": "P = 3 + 3 + 3 + 3 = 12 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (3 + 3) = 12 sm."
+    ]
+  },
+  {
+    "id": "Q074",
+    "grade": 2,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 4 sm, eni 4 sm bo‘lgan to‘g‘ri to‘rtburchak perimetrini toping.",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 16,
+    "expectedPerimeter": 16,
+    "expectedArea": 16,
+    "unit": "sm",
+    "correctAnswer": 16,
+    "options": null,
+    "explanation": "P = 4 + 4 + 4 + 4 = 16 sm.",
+    "hints": [
+      "Qarama-qarshi tomonlar teng bo‘ladi.",
+      "To‘rtta tomon uzunligini qo‘shing.",
+      "P = 2 × (4 + 4) = 16 sm."
+    ]
+  },
+  {
+    "id": "Q075",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "1 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      10
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 1 dm = 10 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "1 ni 10 ga ko‘paytiring.",
+      "1 × 10 = 10 sm."
+    ]
+  },
+  {
+    "id": "Q076",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "20 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      2
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 2,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 20 mm = 2 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "20 ni 10 ga bo‘ling.",
+      "20 : 10 = 2 sm."
+    ]
+  },
+  {
+    "id": "Q077",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "3 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      30
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 30,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 3 dm = 30 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "3 ni 10 ga ko‘paytiring.",
+      "3 × 10 = 30 sm."
+    ]
+  },
+  {
+    "id": "Q078",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "40 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 40 mm = 4 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "40 ni 10 ga bo‘ling.",
+      "40 : 10 = 4 sm."
+    ]
+  },
+  {
+    "id": "Q079",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "5 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      50
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 50,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 5 dm = 50 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "5 ni 10 ga ko‘paytiring.",
+      "5 × 10 = 50 sm."
+    ]
+  },
+  {
+    "id": "Q080",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "60 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      6
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 60 mm = 6 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "60 ni 10 ga bo‘ling.",
+      "60 : 10 = 6 sm."
+    ]
+  },
+  {
+    "id": "Q081",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "7 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      70
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 70,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 7 dm = 70 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "7 ni 10 ga ko‘paytiring.",
+      "7 × 10 = 70 sm."
+    ]
+  },
+  {
+    "id": "Q082",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "20 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      2
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 2,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 20 mm = 2 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "20 ni 10 ga bo‘ling.",
+      "20 : 10 = 2 sm."
+    ]
+  },
+  {
+    "id": "Q083",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "9 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      90
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 90,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 9 dm = 90 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "9 ni 10 ga ko‘paytiring.",
+      "9 × 10 = 90 sm."
+    ]
+  },
+  {
+    "id": "Q084",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "40 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 40 mm = 4 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "40 ni 10 ga bo‘ling.",
+      "40 : 10 = 4 sm."
+    ]
+  },
+  {
+    "id": "Q085",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "2 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      20
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 20,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 2 dm = 20 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "2 ni 10 ga ko‘paytiring.",
+      "2 × 10 = 20 sm."
+    ]
+  },
+  {
+    "id": "Q086",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "60 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      6
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 60 mm = 6 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "60 ni 10 ga bo‘ling.",
+      "60 : 10 = 6 sm."
+    ]
+  },
+  {
+    "id": "Q087",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "easy",
+    "type": "number",
+    "text": "4 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      40
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 40,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 4 dm = 40 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "4 ni 10 ga ko‘paytiring.",
+      "4 × 10 = 40 sm."
+    ]
+  },
+  {
+    "id": "Q088",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "20 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      2
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 2,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 20 mm = 2 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "20 ni 10 ga bo‘ling.",
+      "20 : 10 = 2 sm."
+    ]
+  },
+  {
+    "id": "Q089",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "6 dm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      60
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 60,
+    "options": null,
+    "explanation": "1 dm = 10 sm, demak 6 dm = 60 sm.",
+    "hints": [
+      "1 detsimetrda 10 santimetr bor.",
+      "6 ni 10 ga ko‘paytiring.",
+      "6 × 10 = 60 sm."
+    ]
+  },
+  {
+    "id": "Q090",
+    "grade": 2,
+    "world": "measurement",
+    "topic": "measurement",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "40 mm necha santimetr (sm) ga teng?",
+    "shape": "line",
+    "sides": [
+      4
+    ],
+    "cells": 0,
+    "expectedPerimeter": null,
+    "expectedArea": null,
+    "unit": "sm",
+    "correctAnswer": 4,
+    "options": null,
+    "explanation": "1 sm = 10 mm, demak 40 mm = 4 sm.",
+    "hints": [
+      "1 santimetrda 10 millimetr bor.",
+      "40 ni 10 ga bo‘ling.",
+      "40 : 10 = 4 sm."
+    ]
+  },
+  {
+    "id": "Q091",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 3 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "cells": 9,
+    "expectedPerimeter": 12,
+    "expectedArea": 9,
+    "unit": "sm²",
+    "correctAnswer": 9,
+    "options": null,
+    "explanation": "S = 3 × 3 = 9 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 3 × 3 = 9 sm²."
+    ]
+  },
+  {
+    "id": "Q092",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 4 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 16,
+    "expectedPerimeter": 16,
+    "expectedArea": 16,
+    "unit": "sm²",
+    "correctAnswer": 16,
+    "options": null,
+    "explanation": "S = 4 × 4 = 16 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 4 × 4 = 16 sm²."
+    ]
+  },
+  {
+    "id": "Q093",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 5 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "cells": 25,
+    "expectedPerimeter": 20,
+    "expectedArea": 25,
+    "unit": "sm²",
+    "correctAnswer": 25,
+    "options": null,
+    "explanation": "S = 5 × 5 = 25 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 5 × 5 = 25 sm²."
+    ]
+  },
+  {
+    "id": "Q094",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 6 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 36,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "sm²",
+    "correctAnswer": 36,
+    "options": null,
+    "explanation": "S = 6 × 6 = 36 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 6 × 6 = 36 sm²."
+    ]
+  },
+  {
+    "id": "Q095",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 7 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 49,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "sm²",
+    "correctAnswer": 49,
+    "options": null,
+    "explanation": "S = 7 × 7 = 49 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 7 × 7 = 49 sm²."
+    ]
+  },
+  {
+    "id": "Q096",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 8 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cells": 64,
+    "expectedPerimeter": 32,
+    "expectedArea": 64,
+    "unit": "sm²",
+    "correctAnswer": 64,
+    "options": null,
+    "explanation": "S = 8 × 8 = 64 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 8 × 8 = 64 sm²."
+    ]
+  },
+  {
+    "id": "Q097",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 9 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "cells": 81,
+    "expectedPerimeter": 36,
+    "expectedArea": 81,
+    "unit": "sm²",
+    "correctAnswer": 81,
+    "options": null,
+    "explanation": "S = 9 × 9 = 81 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 9 × 9 = 81 sm²."
+    ]
+  },
+  {
+    "id": "Q098",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 10 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "cells": 100,
+    "expectedPerimeter": 40,
+    "expectedArea": 100,
+    "unit": "sm²",
+    "correctAnswer": 100,
+    "options": null,
+    "explanation": "S = 10 × 10 = 100 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 10 × 10 = 100 sm²."
+    ]
+  },
+  {
+    "id": "Q099",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 11 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      11,
+      11,
+      11,
+      11
+    ],
+    "cells": 121,
+    "expectedPerimeter": 44,
+    "expectedArea": 121,
+    "unit": "sm²",
+    "correctAnswer": 121,
+    "options": null,
+    "explanation": "S = 11 × 11 = 121 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 11 × 11 = 121 sm²."
+    ]
+  },
+  {
+    "id": "Q100",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 12 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "cells": 144,
+    "expectedPerimeter": 48,
+    "expectedArea": 144,
+    "unit": "sm²",
+    "correctAnswer": 144,
+    "options": null,
+    "explanation": "S = 12 × 12 = 144 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 12 × 12 = 144 sm²."
+    ]
+  },
+  {
+    "id": "Q101",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 3 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "cells": 9,
+    "expectedPerimeter": 12,
+    "expectedArea": 9,
+    "unit": "sm²",
+    "correctAnswer": 9,
+    "options": null,
+    "explanation": "S = 3 × 3 = 9 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 3 × 3 = 9 sm²."
+    ]
+  },
+  {
+    "id": "Q102",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 4 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cells": 16,
+    "expectedPerimeter": 16,
+    "expectedArea": 16,
+    "unit": "sm²",
+    "correctAnswer": 16,
+    "options": null,
+    "explanation": "S = 4 × 4 = 16 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 4 × 4 = 16 sm²."
+    ]
+  },
+  {
+    "id": "Q103",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 5 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "cells": 25,
+    "expectedPerimeter": 20,
+    "expectedArea": 25,
+    "unit": "sm²",
+    "correctAnswer": 25,
+    "options": null,
+    "explanation": "S = 5 × 5 = 25 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 5 × 5 = 25 sm²."
+    ]
+  },
+  {
+    "id": "Q104",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 6 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 36,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "sm²",
+    "correctAnswer": 36,
+    "options": null,
+    "explanation": "S = 6 × 6 = 36 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 6 × 6 = 36 sm²."
+    ]
+  },
+  {
+    "id": "Q105",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 7 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 49,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "sm²",
+    "correctAnswer": 49,
+    "options": null,
+    "explanation": "S = 7 × 7 = 49 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 7 × 7 = 49 sm²."
+    ]
+  },
+  {
+    "id": "Q106",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 8 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cells": 64,
+    "expectedPerimeter": 32,
+    "expectedArea": 64,
+    "unit": "sm²",
+    "correctAnswer": 64,
+    "options": null,
+    "explanation": "S = 8 × 8 = 64 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 8 × 8 = 64 sm²."
+    ]
+  },
+  {
+    "id": "Q107",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 9 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "cells": 81,
+    "expectedPerimeter": 36,
+    "expectedArea": 81,
+    "unit": "sm²",
+    "correctAnswer": 81,
+    "options": null,
+    "explanation": "S = 9 × 9 = 81 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 9 × 9 = 81 sm²."
+    ]
+  },
+  {
+    "id": "Q108",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 10 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "cells": 100,
+    "expectedPerimeter": 40,
+    "expectedArea": 100,
+    "unit": "sm²",
+    "correctAnswer": 100,
+    "options": null,
+    "explanation": "S = 10 × 10 = 100 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 10 × 10 = 100 sm²."
+    ]
+  },
+  {
+    "id": "Q109",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 11 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      11,
+      11,
+      11,
+      11
+    ],
+    "cells": 121,
+    "expectedPerimeter": 44,
+    "expectedArea": 121,
+    "unit": "sm²",
+    "correctAnswer": 121,
+    "options": null,
+    "explanation": "S = 11 × 11 = 121 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 11 × 11 = 121 sm²."
+    ]
+  },
+  {
+    "id": "Q110",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Tomoni 12 sm bo‘lgan kvadratning yuzasini toping.",
+    "shape": "square",
+    "sides": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "cells": 144,
+    "expectedPerimeter": 48,
+    "expectedArea": 144,
+    "unit": "sm²",
+    "correctAnswer": 144,
+    "options": null,
+    "explanation": "S = 12 × 12 = 144 sm².",
+    "hints": [
+      "Yuza — shaklning ichki maydoni.",
+      "Kvadrat yuzasi tomonini o‘ziga ko‘paytirish bilan topiladi.",
+      "S = 12 × 12 = 144 sm²."
+    ]
+  },
+  {
+    "id": "Q111",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 4 sm, eni 3 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      3,
+      4,
+      3
+    ],
+    "cells": 12,
+    "expectedPerimeter": 14,
+    "expectedArea": 12,
+    "unit": "sm²",
+    "correctAnswer": 12,
+    "options": null,
+    "explanation": "S = 4 × 3 = 12 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 4 × 3 = 12 sm²."
+    ]
+  },
+  {
+    "id": "Q112",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 5 sm, eni 4 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      4,
+      5,
+      4
+    ],
+    "cells": 20,
+    "expectedPerimeter": 18,
+    "expectedArea": 20,
+    "unit": "sm²",
+    "correctAnswer": 20,
+    "options": null,
+    "explanation": "S = 5 × 4 = 20 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 5 × 4 = 20 sm²."
+    ]
+  },
+  {
+    "id": "Q113",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 6 sm, eni 5 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      5,
+      6,
+      5
+    ],
+    "cells": 30,
+    "expectedPerimeter": 22,
+    "expectedArea": 30,
+    "unit": "sm²",
+    "correctAnswer": 30,
+    "options": null,
+    "explanation": "S = 6 × 5 = 30 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 6 × 5 = 30 sm²."
+    ]
+  },
+  {
+    "id": "Q114",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 7 sm, eni 6 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      7,
+      6,
+      7,
+      6
+    ],
+    "cells": 42,
+    "expectedPerimeter": 26,
+    "expectedArea": 42,
+    "unit": "sm²",
+    "correctAnswer": 42,
+    "options": null,
+    "explanation": "S = 7 × 6 = 42 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 7 × 6 = 42 sm²."
+    ]
+  },
+  {
+    "id": "Q115",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 8 sm, eni 7 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      8,
+      7,
+      8,
+      7
+    ],
+    "cells": 56,
+    "expectedPerimeter": 30,
+    "expectedArea": 56,
+    "unit": "sm²",
+    "correctAnswer": 56,
+    "options": null,
+    "explanation": "S = 8 × 7 = 56 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 8 × 7 = 56 sm²."
+    ]
+  },
+  {
+    "id": "Q116",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 9 sm, eni 8 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      9,
+      8,
+      9,
+      8
+    ],
+    "cells": 72,
+    "expectedPerimeter": 34,
+    "expectedArea": 72,
+    "unit": "sm²",
+    "correctAnswer": 72,
+    "options": null,
+    "explanation": "S = 9 × 8 = 72 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 9 × 8 = 72 sm²."
+    ]
+  },
+  {
+    "id": "Q117",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 10 sm, eni 9 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      10,
+      9,
+      10,
+      9
+    ],
+    "cells": 90,
+    "expectedPerimeter": 38,
+    "expectedArea": 90,
+    "unit": "sm²",
+    "correctAnswer": 90,
+    "options": null,
+    "explanation": "S = 10 × 9 = 90 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 10 × 9 = 90 sm²."
+    ]
+  },
+  {
+    "id": "Q118",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 11 sm, eni 2 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      11,
+      2,
+      11,
+      2
+    ],
+    "cells": 22,
+    "expectedPerimeter": 26,
+    "expectedArea": 22,
+    "unit": "sm²",
+    "correctAnswer": 22,
+    "options": null,
+    "explanation": "S = 11 × 2 = 22 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 11 × 2 = 22 sm²."
+    ]
+  },
+  {
+    "id": "Q119",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 12 sm, eni 3 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      12,
+      3,
+      12,
+      3
+    ],
+    "cells": 36,
+    "expectedPerimeter": 30,
+    "expectedArea": 36,
+    "unit": "sm²",
+    "correctAnswer": 36,
+    "options": null,
+    "explanation": "S = 12 × 3 = 36 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 12 × 3 = 36 sm²."
+    ]
+  },
+  {
+    "id": "Q120",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 13 sm, eni 4 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      13,
+      4,
+      13,
+      4
+    ],
+    "cells": 52,
+    "expectedPerimeter": 34,
+    "expectedArea": 52,
+    "unit": "sm²",
+    "correctAnswer": 52,
+    "options": null,
+    "explanation": "S = 13 × 4 = 52 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 13 × 4 = 52 sm²."
+    ]
+  },
+  {
+    "id": "Q121",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 14 sm, eni 5 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      14,
+      5,
+      14,
+      5
+    ],
+    "cells": 70,
+    "expectedPerimeter": 38,
+    "expectedArea": 70,
+    "unit": "sm²",
+    "correctAnswer": 70,
+    "options": null,
+    "explanation": "S = 14 × 5 = 70 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 14 × 5 = 70 sm²."
+    ]
+  },
+  {
+    "id": "Q122",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 4 sm, eni 6 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      4,
+      6,
+      4,
+      6
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "sm²",
+    "correctAnswer": 24,
+    "options": null,
+    "explanation": "S = 4 × 6 = 24 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 4 × 6 = 24 sm²."
+    ]
+  },
+  {
+    "id": "Q123",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 5 sm, eni 7 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      5,
+      7,
+      5,
+      7
+    ],
+    "cells": 35,
+    "expectedPerimeter": 24,
+    "expectedArea": 35,
+    "unit": "sm²",
+    "correctAnswer": 35,
+    "options": null,
+    "explanation": "S = 5 × 7 = 35 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 5 × 7 = 35 sm²."
+    ]
+  },
+  {
+    "id": "Q124",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 6 sm, eni 8 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      8,
+      6,
+      8
+    ],
+    "cells": 48,
+    "expectedPerimeter": 28,
+    "expectedArea": 48,
+    "unit": "sm²",
+    "correctAnswer": 48,
+    "options": null,
+    "explanation": "S = 6 × 8 = 48 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 6 × 8 = 48 sm²."
+    ]
+  },
+  {
+    "id": "Q125",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 7 sm, eni 9 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      7,
+      9,
+      7,
+      9
+    ],
+    "cells": 63,
+    "expectedPerimeter": 32,
+    "expectedArea": 63,
+    "unit": "sm²",
+    "correctAnswer": 63,
+    "options": null,
+    "explanation": "S = 7 × 9 = 63 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 7 × 9 = 63 sm²."
+    ]
+  },
+  {
+    "id": "Q126",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 8 sm, eni 2 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      8,
+      2,
+      8,
+      2
+    ],
+    "cells": 16,
+    "expectedPerimeter": 20,
+    "expectedArea": 16,
+    "unit": "sm²",
+    "correctAnswer": 16,
+    "options": null,
+    "explanation": "S = 8 × 2 = 16 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 8 × 2 = 16 sm²."
+    ]
+  },
+  {
+    "id": "Q127",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 9 sm, eni 3 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      9,
+      3,
+      9,
+      3
+    ],
+    "cells": 27,
+    "expectedPerimeter": 24,
+    "expectedArea": 27,
+    "unit": "sm²",
+    "correctAnswer": 27,
+    "options": null,
+    "explanation": "S = 9 × 3 = 27 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 9 × 3 = 27 sm²."
+    ]
+  },
+  {
+    "id": "Q128",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 10 sm, eni 4 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      10,
+      4,
+      10,
+      4
+    ],
+    "cells": 40,
+    "expectedPerimeter": 28,
+    "expectedArea": 40,
+    "unit": "sm²",
+    "correctAnswer": 40,
+    "options": null,
+    "explanation": "S = 10 × 4 = 40 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 10 × 4 = 40 sm²."
+    ]
+  },
+  {
+    "id": "Q129",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 11 sm, eni 5 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      11,
+      5,
+      11,
+      5
+    ],
+    "cells": 55,
+    "expectedPerimeter": 32,
+    "expectedArea": 55,
+    "unit": "sm²",
+    "correctAnswer": 55,
+    "options": null,
+    "explanation": "S = 11 × 5 = 55 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 11 × 5 = 55 sm²."
+    ]
+  },
+  {
+    "id": "Q130",
+    "grade": 3,
+    "world": "rectangle",
+    "topic": "rectangle",
+    "difficulty": "medium",
+    "type": "number",
+    "text": "Uzunligi 12 sm, eni 6 sm bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+    "shape": "rectangle",
+    "sides": [
+      12,
+      6,
+      12,
+      6
+    ],
+    "cells": 72,
+    "expectedPerimeter": 36,
+    "expectedArea": 72,
+    "unit": "sm²",
+    "correctAnswer": 72,
+    "options": null,
+    "explanation": "S = 12 × 6 = 72 sm².",
+    "hints": [
+      "To‘rtburchak ichida necha qator va ustun bor?",
+      "Uzunlikni eniga ko‘paytiring.",
+      "S = 12 × 6 = 72 sm²."
+    ]
+  },
+  {
+    "id": "Q131",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Bog‘ atrofiga panjara o‘rnatish uchun nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Perimetr (sm, m)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Perimetr (sm, m). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Perimetr (sm, m)."
+    ]
+  },
+  {
+    "id": "Q132",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Xona poliga gilam to‘shash uchun nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Yuza (sm², m²)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Yuza (sm², m²). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Yuza (sm², m²)."
+    ]
+  },
+  {
+    "id": "Q133",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Doska chetiga lenta yopishtirish uchun nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Perimetr (sm, m)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Perimetr (sm, m). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Perimetr (sm, m)."
+    ]
+  },
+  {
+    "id": "Q134",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Devorni bo‘yash uchun bo‘yoq miqdorini topishda nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Yuza (sm², m²)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Yuza (sm², m²). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Yuza (sm², m²)."
+    ]
+  },
+  {
+    "id": "Q135",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Stadion chetidan yugurib chiqish masofasi nima?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Perimetr (sm, m)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Perimetr (sm, m). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Perimetr (sm, m)."
+    ]
+  },
+  {
+    "id": "Q136",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Bog‘ atrofiga panjara o‘rnatish uchun nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Perimetr (sm, m)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Perimetr (sm, m). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Perimetr (sm, m)."
+    ]
+  },
+  {
+    "id": "Q137",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Xona poliga gilam to‘shash uchun nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Yuza (sm², m²)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Yuza (sm², m²). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Yuza (sm², m²)."
+    ]
+  },
+  {
+    "id": "Q138",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Doska chetiga lenta yopishtirish uchun nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Perimetr (sm, m)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Perimetr (sm, m). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Perimetr (sm, m)."
+    ]
+  },
+  {
+    "id": "Q139",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Devorni bo‘yash uchun bo‘yoq miqdorini topishda nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Yuza (sm², m²)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Yuza (sm², m²). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Yuza (sm², m²)."
+    ]
+  },
+  {
+    "id": "Q140",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Stadion chetidan yugurib chiqish masofasi nima?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Perimetr (sm, m)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Perimetr (sm, m). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Perimetr (sm, m)."
+    ]
+  },
+  {
+    "id": "Q141",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Bog‘ atrofiga panjara o‘rnatish uchun nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Perimetr (sm, m)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Perimetr (sm, m). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Perimetr (sm, m)."
+    ]
+  },
+  {
+    "id": "Q142",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Xona poliga gilam to‘shash uchun nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Yuza (sm², m²)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Yuza (sm², m²). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Yuza (sm², m²)."
+    ]
+  },
+  {
+    "id": "Q143",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Doska chetiga lenta yopishtirish uchun nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Perimetr (sm, m)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Perimetr (sm, m). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Perimetr (sm, m)."
+    ]
+  },
+  {
+    "id": "Q144",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Devorni bo‘yash uchun bo‘yoq miqdorini topishda nima hisoblanadi?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Yuza (sm², m²)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Yuza (sm², m²). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Yuza (sm², m²)."
+    ]
+  },
+  {
+    "id": "Q145",
+    "grade": 3,
+    "world": "comparison",
+    "topic": "comparison",
+    "difficulty": "medium",
+    "type": "choice",
+    "text": "Stadion chetidan yugurib chiqish masofasi nima?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      4,
+      6,
+      4
+    ],
+    "cells": 24,
+    "expectedPerimeter": 20,
+    "expectedArea": 24,
+    "unit": "",
+    "correctAnswer": "Perimetr (sm, m)",
+    "options": [
+      "Perimetr (sm, m)",
+      "Yuza (sm², m²)"
+    ],
+    "explanation": "To‘g‘ri javob: Perimetr (sm, m). Chegara — perimetr, ichki maydon — yuza.",
+    "hints": [
+      "Bu ish shaklning tashqi chetidami yoki ichki yuzasidami?",
+      "Chegara uzunligi — perimetr, ichki qism — yuza.",
+      "Javob: Perimetr (sm, m)."
+    ]
+  },
+  {
+    "id": "Q146",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 6 m, eni 6 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 36,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "m",
+    "correctAnswer": 24,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (6 + 6) = 24 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (6 + 6) = 24 m."
+    ]
+  },
+  {
+    "id": "Q147",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 7 m, eni 7 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 49,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "m²",
+    "correctAnswer": 49,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 7 × 7 = 49 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 7 × 7 = 49 m²."
+    ]
+  },
+  {
+    "id": "Q148",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 8 m, eni 8 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cells": 64,
+    "expectedPerimeter": 32,
+    "expectedArea": 64,
+    "unit": "m",
+    "correctAnswer": 32,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (8 + 8) = 32 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (8 + 8) = 32 m."
+    ]
+  },
+  {
+    "id": "Q149",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 9 m, eni 3 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      9,
+      3,
+      9,
+      3
+    ],
+    "cells": 27,
+    "expectedPerimeter": 24,
+    "expectedArea": 27,
+    "unit": "m²",
+    "correctAnswer": 27,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 9 × 3 = 27 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 9 × 3 = 27 m²."
+    ]
+  },
+  {
+    "id": "Q150",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 10 m, eni 4 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      10,
+      4,
+      10,
+      4
+    ],
+    "cells": 40,
+    "expectedPerimeter": 28,
+    "expectedArea": 40,
+    "unit": "m",
+    "correctAnswer": 28,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (10 + 4) = 28 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (10 + 4) = 28 m."
+    ]
+  },
+  {
+    "id": "Q151",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 11 m, eni 5 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      11,
+      5,
+      11,
+      5
+    ],
+    "cells": 55,
+    "expectedPerimeter": 32,
+    "expectedArea": 55,
+    "unit": "m²",
+    "correctAnswer": 55,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 11 × 5 = 55 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 11 × 5 = 55 m²."
+    ]
+  },
+  {
+    "id": "Q152",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 12 m, eni 6 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      12,
+      6,
+      12,
+      6
+    ],
+    "cells": 72,
+    "expectedPerimeter": 36,
+    "expectedArea": 72,
+    "unit": "m",
+    "correctAnswer": 36,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (12 + 6) = 36 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (12 + 6) = 36 m."
+    ]
+  },
+  {
+    "id": "Q153",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 13 m, eni 7 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      13,
+      7,
+      13,
+      7
+    ],
+    "cells": 91,
+    "expectedPerimeter": 40,
+    "expectedArea": 91,
+    "unit": "m²",
+    "correctAnswer": 91,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 13 × 7 = 91 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 13 × 7 = 91 m²."
+    ]
+  },
+  {
+    "id": "Q154",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 14 m, eni 8 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      14,
+      8,
+      14,
+      8
+    ],
+    "cells": 112,
+    "expectedPerimeter": 44,
+    "expectedArea": 112,
+    "unit": "m",
+    "correctAnswer": 44,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (14 + 8) = 44 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (14 + 8) = 44 m."
+    ]
+  },
+  {
+    "id": "Q155",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 6 m, eni 3 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      3,
+      6,
+      3
+    ],
+    "cells": 18,
+    "expectedPerimeter": 18,
+    "expectedArea": 18,
+    "unit": "m²",
+    "correctAnswer": 18,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 6 × 3 = 18 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 6 × 3 = 18 m²."
+    ]
+  },
+  {
+    "id": "Q156",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 7 m, eni 4 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      7,
+      4,
+      7,
+      4
+    ],
+    "cells": 28,
+    "expectedPerimeter": 22,
+    "expectedArea": 28,
+    "unit": "m",
+    "correctAnswer": 22,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (7 + 4) = 22 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (7 + 4) = 22 m."
+    ]
+  },
+  {
+    "id": "Q157",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 8 m, eni 5 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      8,
+      5,
+      8,
+      5
+    ],
+    "cells": 40,
+    "expectedPerimeter": 26,
+    "expectedArea": 40,
+    "unit": "m²",
+    "correctAnswer": 40,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 8 × 5 = 40 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 8 × 5 = 40 m²."
+    ]
+  },
+  {
+    "id": "Q158",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 9 m, eni 6 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      9,
+      6,
+      9,
+      6
+    ],
+    "cells": 54,
+    "expectedPerimeter": 30,
+    "expectedArea": 54,
+    "unit": "m",
+    "correctAnswer": 30,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (9 + 6) = 30 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (9 + 6) = 30 m."
+    ]
+  },
+  {
+    "id": "Q159",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 10 m, eni 7 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      10,
+      7,
+      10,
+      7
+    ],
+    "cells": 70,
+    "expectedPerimeter": 34,
+    "expectedArea": 70,
+    "unit": "m²",
+    "correctAnswer": 70,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 10 × 7 = 70 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 10 × 7 = 70 m²."
+    ]
+  },
+  {
+    "id": "Q160",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 11 m, eni 8 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      11,
+      8,
+      11,
+      8
+    ],
+    "cells": 88,
+    "expectedPerimeter": 38,
+    "expectedArea": 88,
+    "unit": "m",
+    "correctAnswer": 38,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (11 + 8) = 38 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (11 + 8) = 38 m."
+    ]
+  },
+  {
+    "id": "Q161",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 12 m, eni 3 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      12,
+      3,
+      12,
+      3
+    ],
+    "cells": 36,
+    "expectedPerimeter": 30,
+    "expectedArea": 36,
+    "unit": "m²",
+    "correctAnswer": 36,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 12 × 3 = 36 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 12 × 3 = 36 m²."
+    ]
+  },
+  {
+    "id": "Q162",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 13 m, eni 4 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      13,
+      4,
+      13,
+      4
+    ],
+    "cells": 52,
+    "expectedPerimeter": 34,
+    "expectedArea": 52,
+    "unit": "m",
+    "correctAnswer": 34,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (13 + 4) = 34 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (13 + 4) = 34 m."
+    ]
+  },
+  {
+    "id": "Q163",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 14 m, eni 5 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      14,
+      5,
+      14,
+      5
+    ],
+    "cells": 70,
+    "expectedPerimeter": 38,
+    "expectedArea": 70,
+    "unit": "m²",
+    "correctAnswer": 70,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 14 × 5 = 70 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 14 × 5 = 70 m²."
+    ]
+  },
+  {
+    "id": "Q164",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Bog‘ning uzunligi 6 m, eni 6 m. Bog‘ atrofiga panjara o‘rnatish uchun necha metr panjara kerak?",
+    "shape": "rectangle",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 36,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "m",
+    "correctAnswer": 24,
+    "options": null,
+    "explanation": "Panjara bog‘ chegarasi bo‘ylab o‘rnatiladi: P = 2 × (6 + 6) = 24 m.",
+    "hints": [
+      "Panjara bog‘ning tashqi chegarasiga qo‘yiladi.",
+      "Perimetr formulasidan foydalaning: P = 2 × (a + b).",
+      "P = 2 × (6 + 6) = 24 m."
+    ]
+  },
+  {
+    "id": "Q165",
+    "grade": 4,
+    "world": "real-world",
+    "topic": "real-world",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Xonaning uzunligi 7 m, eni 7 m. Polga gilam solish uchun necha m² gilam kerak?",
+    "shape": "rectangle",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 49,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "m²",
+    "correctAnswer": 49,
+    "options": null,
+    "explanation": "Gilam xonaning ichki yuzasini qoplaydi: S = 7 × 7 = 49 m².",
+    "hints": [
+      "Gilam polning ichki maydonini egallaydi.",
+      "Yuza formulasidan foydalaning: S = a × b.",
+      "S = 7 × 7 = 49 m²."
+    ]
+  },
+  {
+    "id": "Q166",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 24 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 36,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "sm",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 24 : 4 = 6 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "24 : 4 = 6 sm."
+    ]
+  },
+  {
+    "id": "Q167",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 28 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 49,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "sm",
+    "correctAnswer": 7,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 28 : 4 = 7 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "28 : 4 = 7 sm."
+    ]
+  },
+  {
+    "id": "Q168",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 32 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cells": 64,
+    "expectedPerimeter": 32,
+    "expectedArea": 64,
+    "unit": "sm",
+    "correctAnswer": 8,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 32 : 4 = 8 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "32 : 4 = 8 sm."
+    ]
+  },
+  {
+    "id": "Q169",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 36 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "cells": 81,
+    "expectedPerimeter": 36,
+    "expectedArea": 81,
+    "unit": "sm",
+    "correctAnswer": 9,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 36 : 4 = 9 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "36 : 4 = 9 sm."
+    ]
+  },
+  {
+    "id": "Q170",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 40 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "cells": 100,
+    "expectedPerimeter": 40,
+    "expectedArea": 100,
+    "unit": "sm",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 40 : 4 = 10 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "40 : 4 = 10 sm."
+    ]
+  },
+  {
+    "id": "Q171",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 24 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 36,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "sm",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 24 : 4 = 6 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "24 : 4 = 6 sm."
+    ]
+  },
+  {
+    "id": "Q172",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 28 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 49,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "sm",
+    "correctAnswer": 7,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 28 : 4 = 7 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "28 : 4 = 7 sm."
+    ]
+  },
+  {
+    "id": "Q173",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 32 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cells": 64,
+    "expectedPerimeter": 32,
+    "expectedArea": 64,
+    "unit": "sm",
+    "correctAnswer": 8,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 32 : 4 = 8 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "32 : 4 = 8 sm."
+    ]
+  },
+  {
+    "id": "Q174",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 36 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "cells": 81,
+    "expectedPerimeter": 36,
+    "expectedArea": 81,
+    "unit": "sm",
+    "correctAnswer": 9,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 36 : 4 = 9 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "36 : 4 = 9 sm."
+    ]
+  },
+  {
+    "id": "Q175",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 40 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "cells": 100,
+    "expectedPerimeter": 40,
+    "expectedArea": 100,
+    "unit": "sm",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 40 : 4 = 10 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "40 : 4 = 10 sm."
+    ]
+  },
+  {
+    "id": "Q176",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 24 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 36,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "sm",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 24 : 4 = 6 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "24 : 4 = 6 sm."
+    ]
+  },
+  {
+    "id": "Q177",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 28 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 49,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "sm",
+    "correctAnswer": 7,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 28 : 4 = 7 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "28 : 4 = 7 sm."
+    ]
+  },
+  {
+    "id": "Q178",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 32 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cells": 64,
+    "expectedPerimeter": 32,
+    "expectedArea": 64,
+    "unit": "sm",
+    "correctAnswer": 8,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 32 : 4 = 8 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "32 : 4 = 8 sm."
+    ]
+  },
+  {
+    "id": "Q179",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 36 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "cells": 81,
+    "expectedPerimeter": 36,
+    "expectedArea": 81,
+    "unit": "sm",
+    "correctAnswer": 9,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 36 : 4 = 9 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "36 : 4 = 9 sm."
+    ]
+  },
+  {
+    "id": "Q180",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 40 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "cells": 100,
+    "expectedPerimeter": 40,
+    "expectedArea": 100,
+    "unit": "sm",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 40 : 4 = 10 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "40 : 4 = 10 sm."
+    ]
+  },
+  {
+    "id": "Q181",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 24 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cells": 36,
+    "expectedPerimeter": 24,
+    "expectedArea": 36,
+    "unit": "sm",
+    "correctAnswer": 6,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 24 : 4 = 6 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "24 : 4 = 6 sm."
+    ]
+  },
+  {
+    "id": "Q182",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 28 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "cells": 49,
+    "expectedPerimeter": 28,
+    "expectedArea": 49,
+    "unit": "sm",
+    "correctAnswer": 7,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 28 : 4 = 7 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "28 : 4 = 7 sm."
+    ]
+  },
+  {
+    "id": "Q183",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 32 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cells": 64,
+    "expectedPerimeter": 32,
+    "expectedArea": 64,
+    "unit": "sm",
+    "correctAnswer": 8,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 32 : 4 = 8 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "32 : 4 = 8 sm."
+    ]
+  },
+  {
+    "id": "Q184",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 36 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "cells": 81,
+    "expectedPerimeter": 36,
+    "expectedArea": 81,
+    "unit": "sm",
+    "correctAnswer": 9,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 36 : 4 = 9 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "36 : 4 = 9 sm."
+    ]
+  },
+  {
+    "id": "Q185",
+    "grade": 4,
+    "world": "perimeter",
+    "topic": "perimeter",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Kvadratning perimetri 40 sm. Uning bitta tomoni uzunligi necha sm?",
+    "shape": "square",
+    "sides": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "cells": 100,
+    "expectedPerimeter": 40,
+    "expectedArea": 100,
+    "unit": "sm",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Kvadratning 4 ta teng tomoni bor: 40 : 4 = 10 sm.",
+    "hints": [
+      "Kvadratning barcha 4 tomoni teng.",
+      "Perimetrni 4 ga bo‘ling.",
+      "40 : 4 = 10 sm."
+    ]
+  },
+  {
+    "id": "Q186",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 11,
+    "expectedPerimeter": null,
+    "expectedArea": 11,
+    "unit": "katak",
+    "correctAnswer": 11,
+    "options": null,
+    "explanation": "Umumiy 3×4=12 katakdan 1 ta katak ayiriladi: 12 - 1 = 11.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "12 - 1 = 11 katak."
+    ]
+  },
+  {
+    "id": "Q187",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 10,
+    "expectedPerimeter": null,
+    "expectedArea": 10,
+    "unit": "katak",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Umumiy 4×3=12 katakdan 2 ta katak ayiriladi: 12 - 2 = 10.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "12 - 2 = 10 katak."
+    ]
+  },
+  {
+    "id": "Q188",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 19,
+    "expectedPerimeter": null,
+    "expectedArea": 19,
+    "unit": "katak",
+    "correctAnswer": 19,
+    "options": null,
+    "explanation": "Umumiy 5×4=20 katakdan 1 ta katak ayiriladi: 20 - 1 = 19.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "20 - 1 = 19 katak."
+    ]
+  },
+  {
+    "id": "Q189",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 7,
+    "expectedPerimeter": null,
+    "expectedArea": 7,
+    "unit": "katak",
+    "correctAnswer": 7,
+    "options": null,
+    "explanation": "Umumiy 3×3=9 katakdan 2 ta katak ayiriladi: 9 - 2 = 7.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "9 - 2 = 7 katak."
+    ]
+  },
+  {
+    "id": "Q190",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 15,
+    "expectedPerimeter": null,
+    "expectedArea": 15,
+    "unit": "katak",
+    "correctAnswer": 15,
+    "options": null,
+    "explanation": "Umumiy 4×4=16 katakdan 1 ta katak ayiriladi: 16 - 1 = 15.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "16 - 1 = 15 katak."
+    ]
+  },
+  {
+    "id": "Q191",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 13,
+    "expectedPerimeter": null,
+    "expectedArea": 13,
+    "unit": "katak",
+    "correctAnswer": 13,
+    "options": null,
+    "explanation": "Umumiy 5×3=15 katakdan 2 ta katak ayiriladi: 15 - 2 = 13.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "15 - 2 = 13 katak."
+    ]
+  },
+  {
+    "id": "Q192",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 11,
+    "expectedPerimeter": null,
+    "expectedArea": 11,
+    "unit": "katak",
+    "correctAnswer": 11,
+    "options": null,
+    "explanation": "Umumiy 3×4=12 katakdan 1 ta katak ayiriladi: 12 - 1 = 11.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "12 - 1 = 11 katak."
+    ]
+  },
+  {
+    "id": "Q193",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 10,
+    "expectedPerimeter": null,
+    "expectedArea": 10,
+    "unit": "katak",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Umumiy 4×3=12 katakdan 2 ta katak ayiriladi: 12 - 2 = 10.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "12 - 2 = 10 katak."
+    ]
+  },
+  {
+    "id": "Q194",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 19,
+    "expectedPerimeter": null,
+    "expectedArea": 19,
+    "unit": "katak",
+    "correctAnswer": 19,
+    "options": null,
+    "explanation": "Umumiy 5×4=20 katakdan 1 ta katak ayiriladi: 20 - 1 = 19.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "20 - 1 = 19 katak."
+    ]
+  },
+  {
+    "id": "Q195",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 7,
+    "expectedPerimeter": null,
+    "expectedArea": 7,
+    "unit": "katak",
+    "correctAnswer": 7,
+    "options": null,
+    "explanation": "Umumiy 3×3=9 katakdan 2 ta katak ayiriladi: 9 - 2 = 7.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "9 - 2 = 7 katak."
+    ]
+  },
+  {
+    "id": "Q196",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 15,
+    "expectedPerimeter": null,
+    "expectedArea": 15,
+    "unit": "katak",
+    "correctAnswer": 15,
+    "options": null,
+    "explanation": "Umumiy 4×4=16 katakdan 1 ta katak ayiriladi: 16 - 1 = 15.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "16 - 1 = 15 katak."
+    ]
+  },
+  {
+    "id": "Q197",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 13,
+    "expectedPerimeter": null,
+    "expectedArea": 13,
+    "unit": "katak",
+    "correctAnswer": 13,
+    "options": null,
+    "explanation": "Umumiy 5×3=15 katakdan 2 ta katak ayiriladi: 15 - 2 = 13.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "15 - 2 = 13 katak."
+    ]
+  },
+  {
+    "id": "Q198",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 3×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 11,
+    "expectedPerimeter": null,
+    "expectedArea": 11,
+    "unit": "katak",
+    "correctAnswer": 11,
+    "options": null,
+    "explanation": "Umumiy 3×4=12 katakdan 1 ta katak ayiriladi: 12 - 1 = 11.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "12 - 1 = 11 katak."
+    ]
+  },
+  {
+    "id": "Q199",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 4×3 to‘g‘ri to‘rtburchakdan 2 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 10,
+    "expectedPerimeter": null,
+    "expectedArea": 10,
+    "unit": "katak",
+    "correctAnswer": 10,
+    "options": null,
+    "explanation": "Umumiy 4×3=12 katakdan 2 ta katak ayiriladi: 12 - 2 = 10.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 2 ta katakni ayiring.",
+      "12 - 2 = 10 katak."
+    ]
+  },
+  {
+    "id": "Q200",
+    "grade": 4,
+    "world": "constructor",
+    "topic": "area",
+    "difficulty": "hard",
+    "type": "number",
+    "text": "Murakkab L-shaklli figura 5×4 to‘g‘ri to‘rtburchakdan 1 ta birlik katak olib tashlash bilan hosil qilindi. Shakl yuzasi nechta katak?",
+    "shape": "l-shape",
+    "sides": [],
+    "cells": 19,
+    "expectedPerimeter": null,
+    "expectedArea": 19,
+    "unit": "katak",
+    "correctAnswer": 19,
+    "options": null,
+    "explanation": "Umumiy 5×4=20 katakdan 1 ta katak ayiriladi: 20 - 1 = 19.",
+    "hints": [
+      "Avval to‘liq to‘rtburchak kataklarini hisoblang.",
+      "Keyin olib tashlangan 1 ta katakni ayiring.",
+      "20 - 1 = 19 katak."
+    ]
+  }
+]
