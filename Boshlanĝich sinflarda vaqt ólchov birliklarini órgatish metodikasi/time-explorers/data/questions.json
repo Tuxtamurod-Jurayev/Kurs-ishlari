@@ -1,0 +1,4998 @@
+[
+  {
+    "id": "w1_q1",
+    "worldId": 1,
+    "type": "sequence",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Ertalabki ishlarni to‘g‘ri ketma-ketlikda joylashtiring:",
+    "items": [
+      "Uyg‘onish",
+      "Yuz-qo‘lni yuvish",
+      "Nonushta qilish",
+      "Maktabga borish"
+    ],
+    "answer": [
+      "Uyg‘onish",
+      "Yuz-qo‘lni yuvish",
+      "Nonushta qilish",
+      "Maktabga borish"
+    ],
+    "hints": [
+      "Eng avval uxlashdan turamiz.",
+      "Nonushtadan oldin yuz-qo‘l yuviladi.",
+      "Eng oxirida maktabga yo‘l olamiz."
+    ],
+    "explanation": "To‘g‘ri ketma-ketlik: Uyg‘onish → Yuz-qo‘lni yuvish → Nonushta qilish → Maktabga borish."
+  },
+  {
+    "id": "w1_q2",
+    "worldId": 1,
+    "type": "sequence",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "O‘simlik o‘sishi bosqichlarini tartiblang:",
+    "items": [
+      "Urug‘ ekish",
+      "Nihol unib chiqishi",
+      "Barg chiqarishi",
+      "Gul ochishi"
+    ],
+    "answer": [
+      "Urug‘ ekish",
+      "Nihol unib chiqishi",
+      "Barg chiqarishi",
+      "Gul ochishi"
+    ],
+    "hints": [
+      "Barchasi urug‘dan boshlanadi.",
+      "Keyin kichik nihol chiqadi.",
+      "Oxirida gul ochadi."
+    ],
+    "explanation": "To‘g‘ri ketma-ketlik: Urug‘ ekish → Nihol unib chiqishi → Barg chiqarishi → Gul ochishi."
+  },
+  {
+    "id": "w1_q3",
+    "worldId": 1,
+    "type": "sequence",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Kun qismlarini ertalabdan boshlab tartiblang:",
+    "items": [
+      "Ertalab",
+      "Tush (Kunduz)",
+      "Kechqurun",
+      "Tun"
+    ],
+    "answer": [
+      "Ertalab",
+      "Tush (Kunduz)",
+      "Kechqurun",
+      "Tun"
+    ],
+    "hints": [
+      "Quyosh chiqishi bilan boshlanadi.",
+      "Quyosh tepaga ko‘tarilganda tush bo‘ladi.",
+      "Oxirida hamma uxlaydi."
+    ],
+    "explanation": "To‘g‘ri ketma-ketlik: Ertalab → Tush (Kunduz) → Kechqurun → Tun."
+  },
+  {
+    "id": "w1_q4",
+    "worldId": 1,
+    "type": "sequence",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Maktab kunini ketma-ketlikda joylashtiring:",
+    "items": [
+      "Dars boshlanishi",
+      "Tanaffus",
+      "Uyga qaytish",
+      "Uy vazifasini bajarish"
+    ],
+    "answer": [
+      "Dars boshlanishi",
+      "Tanaffus",
+      "Uyga qaytish",
+      "Uy vazifasini bajarish"
+    ],
+    "hints": [
+      "Avval maktabda dars boshlanadi.",
+      "Darsdan so‘ng tanaffus bo‘ladi.",
+      "Uyga qaytgach uy vazifasi bajariladi."
+    ],
+    "explanation": "To‘g‘ri ketma-ketlik: Dars boshlanishi → Tanaffus → Uyga qaytish → Uy vazifasini bajarish."
+  },
+  {
+    "id": "w1_q5",
+    "worldId": 1,
+    "type": "sequence",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Hafta kunlarini ketma-ketlikda joylashtiring (Dushanbadan):",
+    "items": [
+      "Dushanba",
+      "Seshanba",
+      "Chorshanba",
+      "Payshanba"
+    ],
+    "answer": [
+      "Dushanba",
+      "Seshanba",
+      "Chorshanba",
+      "Payshanba"
+    ],
+    "hints": [
+      "1-kun — Dushanba.",
+      "2-kun — Seshanba.",
+      "3-kun — Chorshanba, 4-kun — Payshanba."
+    ],
+    "explanation": "To‘g‘ri ketma-ketlik: Dushanba → Seshanba → Chorshanba → Payshanba."
+  },
+  {
+    "id": "w1_q6",
+    "worldId": 1,
+    "type": "sequence",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Non pishirish bosqichlarini tartiblang:",
+    "items": [
+      "Un va suv aralashtirish",
+      "Xamir qorish",
+      "Tandirda yopish",
+      "Issiq nonni dasturxonga qo‘yish"
+    ],
+    "answer": [
+      "Un va suv aralashtirish",
+      "Xamir qorish",
+      "Tandirda yopish",
+      "Issiq nonni dasturxonga qo‘yish"
+    ],
+    "hints": [
+      "Avval masalliqlar aralashtiriladi.",
+      "Keyin xamir tayyorlanadi.",
+      "Pishgandan keyin dasturxonga qo‘yiladi."
+    ],
+    "explanation": "To‘g‘ri ketma-ketlik: Un va suv aralashtirish → Xamir qorish → Tandirda yopish → Issiq nonni dasturxonga qo‘yish."
+  },
+  {
+    "id": "w1_q7",
+    "worldId": 1,
+    "type": "sequence",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Fasllarni bahordan boshlab tartiblang:",
+    "items": [
+      "Bahor",
+      "Yoz",
+      "Kuz",
+      "Qish"
+    ],
+    "answer": [
+      "Bahor",
+      "Yoz",
+      "Kuz",
+      "Qish"
+    ],
+    "hints": [
+      "Bahorda gullar ochiladi.",
+      "Keyin issiq yoz keladi.",
+      "Kuzdan keyin sovuq qish keladi."
+    ],
+    "explanation": "To‘g‘ri ketma-ketlik: Bahor → Yoz → Kuz → Qish."
+  },
+  {
+    "id": "w1_q8",
+    "worldId": 1,
+    "type": "sequence",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Kitob o‘qish jarayonini tartiblang:",
+    "items": [
+      "Kitobni tanlash",
+      "Birinchi sahifani ochish",
+      "Hikoyani o‘qish",
+      "Kitobni yopib qo‘yish"
+    ],
+    "answer": [
+      "Kitobni tanlash",
+      "Birinchi sahifani ochish",
+      "Hikoyani o‘qish",
+      "Kitobni yopib qo‘yish"
+    ],
+    "hints": [
+      "Avval kitob tanlanadi.",
+      "O‘qish uchun sahifa ochiladi.",
+      "Tugatgach yopib qo‘yiladi."
+    ],
+    "explanation": "To‘g‘ri ketma-ketlik: Kitobni tanlash → Birinchi sahifani ochish → Hikoyani o‘qish → Kitobni yopib qo‘yish."
+  },
+  {
+    "id": "w1_q9",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Qaysi ish tezroq (kamroq vaqtda) bajariladi?",
+    "options": [
+      "Qo‘l yuvish",
+      "Daraxt o‘sishi",
+      "Kino ko‘rish",
+      "Tunda uxlash"
+    ],
+    "answer": "Qo‘l yuvish",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Qo‘l yuvish 20–30 sekundda bajariladi, qolganlari esa ancha uzoq davom etadi."
+  },
+  {
+    "id": "w1_q10",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Qaysi hodisa eng sekin sodir bo‘ladi?",
+    "options": [
+      "Chaqmoq chaqnashi",
+      "Ko‘z ochib yumish",
+      "Bola ulg‘ayishi",
+      "Salom berish"
+    ],
+    "answer": "Bola ulg‘ayishi",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Bola ulg‘ayishi yillar davom etadi, qolgan hodisalar bir necha sekundda o‘tadi."
+  },
+  {
+    "id": "w1_q11",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Bugun Chorshanba bo‘lsa, kecha qaysi kun edi?",
+    "options": [
+      "Seshanba",
+      "Payshanba",
+      "Juma",
+      "Dushanba"
+    ],
+    "answer": "Seshanba",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Chorshanbadan oldingi kun — Seshanba."
+  },
+  {
+    "id": "w1_q12",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Bugun Juma bo‘lsa, ertaga qaysi kun bo‘ladi?",
+    "options": [
+      "Shanba",
+      "Payshanba",
+      "Yakshanba",
+      "Dushanba"
+    ],
+    "answer": "Shanba",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Jumadan keyingi kun — Shanba."
+  },
+  {
+    "id": "w1_q13",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "«Kecha, bugun, ertaga» so‘zlaridan qaysi biri hozirgi vaqtni bildiradi?",
+    "options": [
+      "Bugun",
+      "Kecha",
+      "Ertaga",
+      "O‘tgan yil"
+    ],
+    "answer": "Bugun",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "«Bugun» — hozir yashayotgan kunimiz."
+  },
+  {
+    "id": "w1_q14",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Maktabda tanaffus odatda nimadan KEYIN bo‘ladi?",
+    "options": [
+      "Darsdan keyin",
+      "Tungi uyqudan keyin",
+      "Yozgi ta’tildan keyin",
+      "Yil oxiridan keyin"
+    ],
+    "answer": "Darsdan keyin",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Har bir dars tugaganidan keyin tanaffus beriladi."
+  },
+  {
+    "id": "w1_q15",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Qaysi faoliyat uzoqroq davom etadi?",
+    "options": [
+      "Bir stakan suv ichish",
+      "Futbol o‘yini",
+      "Tugma qadash",
+      "Chiroqni yoqish"
+    ],
+    "answer": "Futbol o‘yini",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Futbol o‘yini 90 minut atrofida davom etadi."
+  },
+  {
+    "id": "w1_q16",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Quyosh qaysi vaqtda botadi?",
+    "options": [
+      "Kechqurun",
+      "Ertalab",
+      "Tushda",
+      "Yarim tunda"
+    ],
+    "answer": "Kechqurun",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Quyosh ertalab chiqadi va kechqurun botadi."
+  },
+  {
+    "id": "w1_q17",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Tushlik ovqatini odatda qachon yeymiz?",
+    "options": [
+      "Kunduzi (tushda)",
+      "Yarim tunda",
+      "Saharda",
+      "Uxlayotganda"
+    ],
+    "answer": "Kunduzi (tushda)",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Tushlik kunduzi soat 12:00–14:00 oralig‘ida bo‘ladi."
+  },
+  {
+    "id": "w1_q18",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Qaysi biri vaqtni o‘lchash asbobi EMAS?",
+    "options": [
+      "Lineyka (chizg‘ich)",
+      "Soat",
+      "Sekundomer",
+      "Qumsoat"
+    ],
+    "answer": "Lineyka (chizg‘ich)",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Lineyka uzunlikni o‘lchaydi, qolganlari esa vaqtni o‘lchaydi."
+  },
+  {
+    "id": "w1_q19",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "1 ta dars (45 minut) va 1 ta tanaffus (10 minut) dan qaysi biri qisqaroq?",
+    "options": [
+      "Tanaffus",
+      "Dars",
+      "Ikkalasi teng",
+      "Aniqlab bo‘lmaydi"
+    ],
+    "answer": "Tanaffus",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "10 minut < 45 minut, demak tanaffus qisqaroq."
+  },
+  {
+    "id": "w1_q20",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Maktabga borishdan OLDIN nima qilasiz?",
+    "options": [
+      "Nonushta qilamiz",
+      "Darsdan qaytamiz",
+      "Tungi uyquga yotamiz",
+      "Kechki ovqat yeymiz"
+    ],
+    "answer": "Nonushta qilamiz",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Ertalab maktabga ketishdan oldin nonushta qilinadi."
+  },
+  {
+    "id": "w1_q21",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Qaysi harakatga 1 minutdan kam vaqt ketadi?",
+    "options": [
+      "10 gacha sanash",
+      "2 km yugurish",
+      "Rasm chizib bo‘yash",
+      "Multfilm ko‘rish"
+    ],
+    "answer": "10 gacha sanash",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "10 gacha sanashga bor-yo‘g‘i 5–10 sekund ketadi."
+  },
+  {
+    "id": "w1_q22",
+    "worldId": 1,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Bahordan KEYIN qaysi fasl keladi?",
+    "options": [
+      "Yoz",
+      "Qish",
+      "Kuz",
+      "Yanvar"
+    ],
+    "answer": "Yoz",
+    "hints": [
+      "Kundalik hayotingizdagi odatlarni eslang.",
+      "Qaysi hodisa kamroq yoki ko‘proq vaqt olishini solishtiring.",
+      "Mantiqan o‘ylab ko‘ring."
+    ],
+    "explanation": "Fasllar tartibi: Bahor → Yoz → Kuz → Qish."
+  },
+  {
+    "id": "w2_q23",
+    "worldId": 2,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Analog soatdagi KALTA strelka nimani ko‘rsatadi?",
+    "options": [
+      "Soatni",
+      "Minutni",
+      "Sekundni",
+      "Hafta kunini"
+    ],
+    "answer": "Soatni",
+    "hints": [
+      "Soat siferblatini ko‘z oldingizga keltiring.",
+      "Har bir raqam orasi 5 minutga teng.",
+      "Kalta strelka — soat, uzun strelka — minut."
+    ],
+    "explanation": "Kalta (qisqa) strelka soatni ko‘rsatadi."
+  },
+  {
+    "id": "w2_q24",
+    "worldId": 2,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Analog soatdagi UZUN strelka nimani ko‘rsatadi?",
+    "options": [
+      "Minutni",
+      "Soatni",
+      "Yilni",
+      "Oyni"
+    ],
+    "answer": "Minutni",
+    "hints": [
+      "Soat siferblatini ko‘z oldingizga keltiring.",
+      "Har bir raqam orasi 5 minutga teng.",
+      "Kalta strelka — soat, uzun strelka — minut."
+    ],
+    "explanation": "Uzun strelka minutni ko‘rsatadi."
+  },
+  {
+    "id": "w2_q25",
+    "worldId": 2,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Soat siferblatida nechta asosiy raqam bor?",
+    "options": [
+      "12 ta",
+      "10 ta",
+      "24 ta",
+      "60 ta"
+    ],
+    "answer": "12 ta",
+    "hints": [
+      "Soat siferblatini ko‘z oldingizga keltiring.",
+      "Har bir raqam orasi 5 minutga teng.",
+      "Kalta strelka — soat, uzun strelka — minut."
+    ],
+    "explanation": "Oddiy analog soat siferblatida 1 dan 12 gacha 12 ta raqam bo‘ladi."
+  },
+  {
+    "id": "w2_q26",
+    "worldId": 2,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Minut strelkasi 12 da, soat strelkasi 4 da tursa, soat necha bo‘ladi?",
+    "options": [
+      "04:00",
+      "12:04",
+      "04:12",
+      "06:00"
+    ],
+    "answer": "04:00",
+    "hints": [
+      "Soat siferblatini ko‘z oldingizga keltiring.",
+      "Har bir raqam orasi 5 minutga teng.",
+      "Kalta strelka — soat, uzun strelka — minut."
+    ],
+    "explanation": "Minut strelkasi 12 da bo‘lsa — 00 minut. Soat strelkasi 4 da — soat 4:00."
+  },
+  {
+    "id": "w2_q27",
+    "worldId": 2,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Minut strelkasi 6 raqamida tursa, necha minut o‘tgan bo‘ladi?",
+    "options": [
+      "30 minut",
+      "6 minut",
+      "15 minut",
+      "45 minut"
+    ],
+    "answer": "30 minut",
+    "hints": [
+      "Soat siferblatini ko‘z oldingizga keltiring.",
+      "Har bir raqam orasi 5 minutga teng.",
+      "Kalta strelka — soat, uzun strelka — minut."
+    ],
+    "explanation": "6 × 5 = 30 minut (yarim soat)."
+  },
+  {
+    "id": "w2_q28",
+    "worldId": 2,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Minut strelkasi 3 raqamida tursa, necha minut bo‘ladi?",
+    "options": [
+      "15 minut",
+      "3 minut",
+      "30 minut",
+      "45 minut"
+    ],
+    "answer": "15 minut",
+    "hints": [
+      "Soat siferblatini ko‘z oldingizga keltiring.",
+      "Har bir raqam orasi 5 minutga teng.",
+      "Kalta strelka — soat, uzun strelka — minut."
+    ],
+    "explanation": "Har bir raqam orasi 5 minut: 3 × 5 = 15 minut."
+  },
+  {
+    "id": "w2_q29",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 03:00 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 3,
+      "minutes": 0
+    },
+    "answer": "03:00",
+    "hints": [
+      "Kalta (soat) strelkasini 3 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 0 minutga (12 raqamiga) qo‘ying.",
+      "03:00 — soat 3, minut 0."
+    ],
+    "explanation": "Soat strelkasi 3 da, minut strelkasi 0 minutda (03:00)."
+  },
+  {
+    "id": "w2_q30",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 07:00 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 7,
+      "minutes": 0
+    },
+    "answer": "07:00",
+    "hints": [
+      "Kalta (soat) strelkasini 7 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 0 minutga (12 raqamiga) qo‘ying.",
+      "07:00 — soat 7, minut 0."
+    ],
+    "explanation": "Soat strelkasi 7 da, minut strelkasi 0 minutda (07:00)."
+  },
+  {
+    "id": "w2_q31",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 10:00 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 10,
+      "minutes": 0
+    },
+    "answer": "10:00",
+    "hints": [
+      "Kalta (soat) strelkasini 10 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 0 minutga (12 raqamiga) qo‘ying.",
+      "10:00 — soat 10, minut 0."
+    ],
+    "explanation": "Soat strelkasi 10 da, minut strelkasi 0 minutda (10:00)."
+  },
+  {
+    "id": "w2_q32",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 12:00 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 12,
+      "minutes": 0
+    },
+    "answer": "12:00",
+    "hints": [
+      "Kalta (soat) strelkasini 12 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 0 minutga (12 raqamiga) qo‘ying.",
+      "12:00 — soat 12, minut 0."
+    ],
+    "explanation": "Soat strelkasi 12 da, minut strelkasi 0 minutda (12:00)."
+  },
+  {
+    "id": "w2_q33",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 02:30 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 2,
+      "minutes": 30
+    },
+    "answer": "02:30",
+    "hints": [
+      "Kalta (soat) strelkasini 2 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 30 minutga (6 raqamiga) qo‘ying.",
+      "02:30 — soat 2, minut 30."
+    ],
+    "explanation": "Soat strelkasi 2 da, minut strelkasi 30 minutda (02:30)."
+  },
+  {
+    "id": "w2_q34",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 05:30 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 5,
+      "minutes": 30
+    },
+    "answer": "05:30",
+    "hints": [
+      "Kalta (soat) strelkasini 5 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 30 minutga (6 raqamiga) qo‘ying.",
+      "05:30 — soat 5, minut 30."
+    ],
+    "explanation": "Soat strelkasi 5 da, minut strelkasi 30 minutda (05:30)."
+  },
+  {
+    "id": "w2_q35",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 08:15 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 8,
+      "minutes": 15
+    },
+    "answer": "08:15",
+    "hints": [
+      "Kalta (soat) strelkasini 8 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 15 minutga (3 raqamiga) qo‘ying.",
+      "08:15 — soat 8, minut 15."
+    ],
+    "explanation": "Soat strelkasi 8 da, minut strelkasi 15 minutda (08:15)."
+  },
+  {
+    "id": "w2_q36",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 11:45 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 11,
+      "minutes": 45
+    },
+    "answer": "11:45",
+    "hints": [
+      "Kalta (soat) strelkasini 11 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 45 minutga (9 raqamiga) qo‘ying.",
+      "11:45 — soat 11, minut 45."
+    ],
+    "explanation": "Soat strelkasi 11 da, minut strelkasi 45 minutda (11:45)."
+  },
+  {
+    "id": "w2_q37",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 04:20 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 4,
+      "minutes": 20
+    },
+    "answer": "04:20",
+    "hints": [
+      "Kalta (soat) strelkasini 4 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 20 minutga (4 raqamiga) qo‘ying.",
+      "04:20 — soat 4, minut 20."
+    ],
+    "explanation": "Soat strelkasi 4 da, minut strelkasi 20 minutda (04:20)."
+  },
+  {
+    "id": "w2_q38",
+    "worldId": 2,
+    "type": "set-clock",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Analog soat ko‘rsatkichlarini aylantirib 09:10 vaqtini ko‘rsating.",
+    "target": {
+      "hours": 9,
+      "minutes": 10
+    },
+    "answer": "09:10",
+    "hints": [
+      "Kalta (soat) strelkasini 9 ga yaqinlashtiring.",
+      "Uzun (minut) strelkasini 10 minutga (2 raqamiga) qo‘ying.",
+      "09:10 — soat 9, minut 10."
+    ],
+    "explanation": "Soat strelkasi 9 da, minut strelkasi 10 minutda (09:10)."
+  },
+  {
+    "id": "w2_q39",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 1,
+      "minutes": 0
+    },
+    "answer": "01:00",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 1, minut 00."
+    ],
+    "explanation": "Soatda 01:00 ko‘rsatilgan."
+  },
+  {
+    "id": "w2_q40",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 6,
+      "minutes": 0
+    },
+    "answer": "06:00",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 6, minut 00."
+    ],
+    "explanation": "Soatda 06:00 ko‘rsatilgan."
+  },
+  {
+    "id": "w2_q41",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 9,
+      "minutes": 0
+    },
+    "answer": "09:00",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 9, minut 00."
+    ],
+    "explanation": "Soatda 09:00 ko‘rsatilgan."
+  },
+  {
+    "id": "w2_q42",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 3,
+      "minutes": 30
+    },
+    "answer": "03:30",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 3, minut 30."
+    ],
+    "explanation": "Soatda 03:30 ko‘rsatilgan."
+  },
+  {
+    "id": "w2_q43",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 7,
+      "minutes": 30
+    },
+    "answer": "07:30",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 7, minut 30."
+    ],
+    "explanation": "Soatda 07:30 ko‘rsatilgan."
+  },
+  {
+    "id": "w2_q44",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 10,
+      "minutes": 15
+    },
+    "answer": "10:15",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 10, minut 15."
+    ],
+    "explanation": "Soatda 10:15 ko‘rsatilgan."
+  },
+  {
+    "id": "w2_q45",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 2,
+      "minutes": 45
+    },
+    "answer": "02:45",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 2, minut 45."
+    ],
+    "explanation": "Soatda 02:45 ko‘rsatilgan."
+  },
+  {
+    "id": "w2_q46",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 5,
+      "minutes": 25
+    },
+    "answer": "05:25",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 5, minut 25."
+    ],
+    "explanation": "Soatda 05:25 ko‘rsatilgan."
+  },
+  {
+    "id": "w2_q47",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 8,
+      "minutes": 40
+    },
+    "answer": "08:40",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 8, minut 40."
+    ],
+    "explanation": "Soatda 08:40 ko‘rsatilgan."
+  },
+  {
+    "id": "w2_q48",
+    "worldId": 2,
+    "type": "read-clock",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Soatda ko‘rsatilgan vaqtni raqamli shaklda yozing (masalan: 03:30):",
+    "clock": {
+      "hours": 11,
+      "minutes": 5
+    },
+    "answer": "11:05",
+    "hints": [
+      "Avval kalta strelkaga qarang — u qaysi soatni ko‘rsatyapti?",
+      "Keyin uzun strelka turgan raqamni 5 ga ko‘paytiring.",
+      "Soat 11, minut 05."
+    ],
+    "explanation": "Soatda 11:05 ko‘rsatilgan."
+  },
+  {
+    "id": "w3_q49",
+    "worldId": 3,
+    "type": "minute-wheel",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Minut doirasida 15 minutni (chorak soatni) belgilang:",
+    "answer": 15,
+    "hints": [
+      "Doira 60 ta bo‘lakka bo‘lingan (har bir katta bo‘lak 5 minut).",
+      "Jami 15 ta minut bo‘lagini belgilang.",
+      "1 soat = 60 minut."
+    ],
+    "explanation": "15 minut to‘g‘ri belgilandi!"
+  },
+  {
+    "id": "w3_q50",
+    "worldId": 3,
+    "type": "minute-wheel",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Minut doirasida 30 minutni (yarim soatni) belgilang:",
+    "answer": 30,
+    "hints": [
+      "Doira 60 ta bo‘lakka bo‘lingan (har bir katta bo‘lak 5 minut).",
+      "Jami 30 ta minut bo‘lagini belgilang.",
+      "1 soat = 60 minut."
+    ],
+    "explanation": "30 minut to‘g‘ri belgilandi!"
+  },
+  {
+    "id": "w3_q51",
+    "worldId": 3,
+    "type": "minute-wheel",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Minut doirasida 45 minutni belgilang:",
+    "answer": 45,
+    "hints": [
+      "Doira 60 ta bo‘lakka bo‘lingan (har bir katta bo‘lak 5 minut).",
+      "Jami 45 ta minut bo‘lagini belgilang.",
+      "1 soat = 60 minut."
+    ],
+    "explanation": "45 minut to‘g‘ri belgilandi!"
+  },
+  {
+    "id": "w3_q52",
+    "worldId": 3,
+    "type": "minute-wheel",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "1 soat necha minutga teng? Doirani to‘liq belgilang:",
+    "answer": 60,
+    "hints": [
+      "Doira 60 ta bo‘lakka bo‘lingan (har bir katta bo‘lak 5 minut).",
+      "Jami 60 ta minut bo‘lagini belgilang.",
+      "1 soat = 60 minut."
+    ],
+    "explanation": "60 minut to‘g‘ri belgilandi!"
+  },
+  {
+    "id": "w3_q53",
+    "worldId": 3,
+    "type": "minute-wheel",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Minut doirasida 20 minutni belgilang:",
+    "answer": 20,
+    "hints": [
+      "Doira 60 ta bo‘lakka bo‘lingan (har bir katta bo‘lak 5 minut).",
+      "Jami 20 ta minut bo‘lagini belgilang.",
+      "1 soat = 60 minut."
+    ],
+    "explanation": "20 minut to‘g‘ri belgilandi!"
+  },
+  {
+    "id": "w3_q54",
+    "worldId": 3,
+    "type": "minute-wheel",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Minut doirasida 50 minutni belgilang:",
+    "answer": 50,
+    "hints": [
+      "Doira 60 ta bo‘lakka bo‘lingan (har bir katta bo‘lak 5 minut).",
+      "Jami 50 ta minut bo‘lagini belgilang.",
+      "1 soat = 60 minut."
+    ],
+    "explanation": "50 minut to‘g‘ri belgilandi!"
+  },
+  {
+    "id": "w3_q55",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "1 soat necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 60,
+    "answerUnit": "minut",
+    "equivalents": [
+      {
+        "value": 1,
+        "unit": "soat"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 60 minut."
+  },
+  {
+    "id": "w3_q56",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "2 soat necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 120,
+    "answerUnit": "minut",
+    "equivalents": [
+      {
+        "value": 2,
+        "unit": "soat"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 120 minut."
+  },
+  {
+    "id": "w3_q57",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "3 soat necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 180,
+    "answerUnit": "minut",
+    "equivalents": [
+      {
+        "value": 3,
+        "unit": "soat"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 180 minut."
+  },
+  {
+    "id": "w3_q58",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Yarim soat necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 30,
+    "answerUnit": "minut",
+    "equivalents": [],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 30 minut."
+  },
+  {
+    "id": "w3_q59",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "1 soat 20 minut jami necha minut bo‘ladi?",
+    "expectedUnit": "minut",
+    "answerValue": 80,
+    "answerUnit": "minut",
+    "equivalents": [],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 80 minut."
+  },
+  {
+    "id": "w3_q60",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "1 soat 45 minut jami necha minut bo‘ladi?",
+    "expectedUnit": "minut",
+    "answerValue": 105,
+    "answerUnit": "minut",
+    "equivalents": [],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 105 minut."
+  },
+  {
+    "id": "w3_q61",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "120 minut necha soatga teng?",
+    "expectedUnit": "soat",
+    "answerValue": 2,
+    "answerUnit": "soat",
+    "equivalents": [
+      {
+        "value": 120,
+        "unit": "minut"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda soat birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 2 soat."
+  },
+  {
+    "id": "w3_q62",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "240 minut necha soatga teng?",
+    "expectedUnit": "soat",
+    "answerValue": 4,
+    "answerUnit": "soat",
+    "equivalents": [
+      {
+        "value": 240,
+        "unit": "minut"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda soat birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 4 soat."
+  },
+  {
+    "id": "w3_q63",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "300 minut necha soatga teng?",
+    "expectedUnit": "soat",
+    "answerValue": 5,
+    "answerUnit": "soat",
+    "equivalents": [
+      {
+        "value": 300,
+        "unit": "minut"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda soat birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 5 soat."
+  },
+  {
+    "id": "w3_q64",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2 soat 15 minut jami necha minut bo‘ladi?",
+    "expectedUnit": "minut",
+    "answerValue": 135,
+    "answerUnit": "minut",
+    "equivalents": [],
+    "hints": [
+      "1 soat = 60 minut ekanligini eslang.",
+      "Soatni minutga aylantirish uchun 60 ga ko‘paytiring, aksincha bo‘lsa 60 ga bo‘ling.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 135 minut."
+  },
+  {
+    "id": "w3_q65",
+    "worldId": 3,
+    "type": "interval",
+    "difficulty": 2,
+    "points": 20,
+    "prompt": "Matematika darsi 09:00 da boshlanib 09:45 da tugadi. Dars necha minut davom etdi?",
+    "startTime": "09:00",
+    "endTime": "09:45",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 09:00, Tugash: 09:45.",
+      "Agar soat o‘zgarsa, avval keyingi to‘liq soatgacha necha minut borligini toping, keyin qolgan minutni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "09:00 dan 09:45 gacha 45 minut o‘tadi."
+  },
+  {
+    "id": "w3_q66",
+    "worldId": 3,
+    "type": "interval",
+    "difficulty": 2,
+    "points": 20,
+    "prompt": "O‘yin 10:10 da boshlandi va 10:50 da tugadi. U necha minut davom etdi?",
+    "startTime": "10:10",
+    "endTime": "10:50",
+    "answerValue": 40,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 10:10, Tugash: 10:50.",
+      "Agar soat o‘zgarsa, avval keyingi to‘liq soatgacha necha minut borligini toping, keyin qolgan minutni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "10:10 dan 10:50 gacha 40 minut o‘tadi."
+  },
+  {
+    "id": "w3_q67",
+    "worldId": 3,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Rasm darsi 08:30 dan 09:15 gacha bo‘ldi. Dars necha minut davom etdi?",
+    "startTime": "08:30",
+    "endTime": "09:15",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 08:30, Tugash: 09:15.",
+      "Agar soat o‘zgarsa, avval keyingi to‘liq soatgacha necha minut borligini toping, keyin qolgan minutni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "08:30 dan 09:15 gacha 45 minut o‘tadi."
+  },
+  {
+    "id": "w3_q68",
+    "worldId": 3,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Sayr 11:15 da boshlanib 12:00 da tugadi. Sayr necha minut davom etdi?",
+    "startTime": "11:15",
+    "endTime": "12:00",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 11:15, Tugash: 12:00.",
+      "Agar soat o‘zgarsa, avval keyingi to‘liq soatgacha necha minut borligini toping, keyin qolgan minutni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "11:15 dan 12:00 gacha 45 minut o‘tadi."
+  },
+  {
+    "id": "w3_q69",
+    "worldId": 3,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Mashg‘ulot 14:20 da boshlanib 15:10 da tugadi. Necha minut davom etdi?",
+    "startTime": "14:20",
+    "endTime": "15:10",
+    "answerValue": 50,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 14:20, Tugash: 15:10.",
+      "Agar soat o‘zgarsa, avval keyingi to‘liq soatgacha necha minut borligini toping, keyin qolgan minutni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "14:20 dan 15:10 gacha 50 minut o‘tadi."
+  },
+  {
+    "id": "w3_q70",
+    "worldId": 3,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Multfilm 16:40 da boshlanib 17:25 da tugadi. U necha minut davom etdi?",
+    "startTime": "16:40",
+    "endTime": "17:25",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 16:40, Tugash: 17:25.",
+      "Agar soat o‘zgarsa, avval keyingi to‘liq soatgacha necha minut borligini toping, keyin qolgan minutni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "16:40 dan 17:25 gacha 45 minut o‘tadi."
+  },
+  {
+    "id": "w3_q71",
+    "worldId": 3,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Ekskursiya 13:00 da boshlanib 14:30 da tugadi. Jami necha minut davom etdi?",
+    "startTime": "13:00",
+    "endTime": "14:30",
+    "answerValue": 90,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 13:00, Tugash: 14:30.",
+      "Agar soat o‘zgarsa, avval keyingi to‘liq soatgacha necha minut borligini toping, keyin qolgan minutni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "13:00 dan 14:30 gacha 90 minut o‘tadi."
+  },
+  {
+    "id": "w3_q72",
+    "worldId": 3,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Musobaqa 09:25 da boshlanib 10:05 da tugadi. Necha minut davom etdi?",
+    "startTime": "09:25",
+    "endTime": "10:05",
+    "answerValue": 40,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 09:25, Tugash: 10:05.",
+      "Agar soat o‘zgarsa, avval keyingi to‘liq soatgacha necha minut borligini toping, keyin qolgan minutni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "09:25 dan 10:05 gacha 40 minut o‘tadi."
+  },
+  {
+    "id": "w4_q73",
+    "worldId": 4,
+    "type": "stopwatch",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Sekundomerni ishga tushiring va roppa-rosa 3 sekundda to‘xtating (±1 sekund ruxsat etiladi).",
+    "targetSeconds": 3,
+    "tolerance": 1,
+    "answer": 3,
+    "hints": [
+      "«Boshlash» tugmasini bosing va ichingizda sanang.",
+      "Ko‘rsatkich 3.0 s ga yaqinlashganda «To‘xtatish» tugmasini bosing.",
+      "Diqqatingizni sekundomer raqamlariga qarating."
+    ],
+    "explanation": "Siz sekundomer yordamida 3 sekundni amalda o‘lchadingiz!"
+  },
+  {
+    "id": "w4_q74",
+    "worldId": 4,
+    "type": "stopwatch",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Sekundomerni ishga tushiring va roppa-rosa 5 sekundda to‘xtating (±1 sekund ruxsat etiladi).",
+    "targetSeconds": 5,
+    "tolerance": 1,
+    "answer": 5,
+    "hints": [
+      "«Boshlash» tugmasini bosing va ichingizda sanang.",
+      "Ko‘rsatkich 5.0 s ga yaqinlashganda «To‘xtatish» tugmasini bosing.",
+      "Diqqatingizni sekundomer raqamlariga qarating."
+    ],
+    "explanation": "Siz sekundomer yordamida 5 sekundni amalda o‘lchadingiz!"
+  },
+  {
+    "id": "w4_q75",
+    "worldId": 4,
+    "type": "stopwatch",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Sekundomerni ishga tushiring va roppa-rosa 7 sekundda to‘xtating (±1 sekund ruxsat etiladi).",
+    "targetSeconds": 7,
+    "tolerance": 1,
+    "answer": 7,
+    "hints": [
+      "«Boshlash» tugmasini bosing va ichingizda sanang.",
+      "Ko‘rsatkich 7.0 s ga yaqinlashganda «To‘xtatish» tugmasini bosing.",
+      "Diqqatingizni sekundomer raqamlariga qarating."
+    ],
+    "explanation": "Siz sekundomer yordamida 7 sekundni amalda o‘lchadingiz!"
+  },
+  {
+    "id": "w4_q76",
+    "worldId": 4,
+    "type": "stopwatch",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Sekundomerni ishga tushiring va roppa-rosa 10 sekundda to‘xtating (±1 sekund ruxsat etiladi).",
+    "targetSeconds": 10,
+    "tolerance": 1,
+    "answer": 10,
+    "hints": [
+      "«Boshlash» tugmasini bosing va ichingizda sanang.",
+      "Ko‘rsatkich 10.0 s ga yaqinlashganda «To‘xtatish» tugmasini bosing.",
+      "Diqqatingizni sekundomer raqamlariga qarating."
+    ],
+    "explanation": "Siz sekundomer yordamida 10 sekundni amalda o‘lchadingiz!"
+  },
+  {
+    "id": "w4_q77",
+    "worldId": 4,
+    "type": "stopwatch",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Sekundomerni ishga tushiring va roppa-rosa 4 sekundda to‘xtating (±1 sekund ruxsat etiladi).",
+    "targetSeconds": 4,
+    "tolerance": 1,
+    "answer": 4,
+    "hints": [
+      "«Boshlash» tugmasini bosing va ichingizda sanang.",
+      "Ko‘rsatkich 4.0 s ga yaqinlashganda «To‘xtatish» tugmasini bosing.",
+      "Diqqatingizni sekundomer raqamlariga qarating."
+    ],
+    "explanation": "Siz sekundomer yordamida 4 sekundni amalda o‘lchadingiz!"
+  },
+  {
+    "id": "w4_q78",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "1 minut necha sekundga teng?",
+    "expectedUnit": "sekund",
+    "answerValue": 60,
+    "answerUnit": "sekund",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 60 sekund."
+  },
+  {
+    "id": "w4_q79",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "2 minut necha sekundga teng?",
+    "expectedUnit": "sekund",
+    "answerValue": 120,
+    "answerUnit": "sekund",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 120 sekund."
+  },
+  {
+    "id": "w4_q80",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "3 minut necha sekundga teng?",
+    "expectedUnit": "sekund",
+    "answerValue": 180,
+    "answerUnit": "sekund",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 180 sekund."
+  },
+  {
+    "id": "w4_q81",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "5 minut necha sekundga teng?",
+    "expectedUnit": "sekund",
+    "answerValue": 300,
+    "answerUnit": "sekund",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 300 sekund."
+  },
+  {
+    "id": "w4_q82",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 1,
+    "points": 15,
+    "prompt": "Yarim minut necha sekundga teng?",
+    "expectedUnit": "sekund",
+    "answerValue": 30,
+    "answerUnit": "sekund",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 30 sekund."
+  },
+  {
+    "id": "w4_q83",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "1 minut 15 sekund jami necha sekund bo‘ladi?",
+    "expectedUnit": "sekund",
+    "answerValue": 75,
+    "answerUnit": "sekund",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 75 sekund."
+  },
+  {
+    "id": "w4_q84",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "1 minut 40 sekund jami necha sekund bo‘ladi?",
+    "expectedUnit": "sekund",
+    "answerValue": 100,
+    "answerUnit": "sekund",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 100 sekund."
+  },
+  {
+    "id": "w4_q85",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "120 sekund necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 2,
+    "answerUnit": "minut",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 2 minut."
+  },
+  {
+    "id": "w4_q86",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "180 sekund necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 3,
+    "answerUnit": "minut",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 3 minut."
+  },
+  {
+    "id": "w4_q87",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "360 sekund necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 6,
+    "answerUnit": "minut",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 6 minut."
+  },
+  {
+    "id": "w4_q88",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2 minut 30 sekund jami necha sekund bo‘ladi?",
+    "expectedUnit": "sekund",
+    "answerValue": 150,
+    "answerUnit": "sekund",
+    "hints": [
+      "1 minut = 60 sekund.",
+      "Minutni sekundga aylantirish uchun 60 ga ko‘paytiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 150 sekund."
+  },
+  {
+    "id": "w4_q89",
+    "worldId": 4,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Ali 100 metrga 18 sekundda, Vali esa 22 sekundda yugurdi. Kim tezroq yugurdi?",
+    "options": [
+      "Ali",
+      "Vali",
+      "Ikkalasi teng",
+      "Aniqlab bo‘lmaydi"
+    ],
+    "answer": "Ali",
+    "hints": [
+      "1 minut = 60 sekund ekanligini eslang.",
+      "Poygada kamroq vaqt sarflagan g‘olib bo‘ladi.",
+      "Sekundlarni qo‘shib yoki ayirib solishtiring."
+    ],
+    "explanation": "Kim kamroq vaqt sarflasa, o‘sha tezroq bo‘ladi: 18 sekund < 22 sekund."
+  },
+  {
+    "id": "w4_q90",
+    "worldId": 4,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Qaysi vaqt birligi eng kichik?",
+    "options": [
+      "Sekund",
+      "Minut",
+      "Soat",
+      "Sutka"
+    ],
+    "answer": "Sekund",
+    "hints": [
+      "1 minut = 60 sekund ekanligini eslang.",
+      "Poygada kamroq vaqt sarflagan g‘olib bo‘ladi.",
+      "Sekundlarni qo‘shib yoki ayirib solishtiring."
+    ],
+    "explanation": "Sekund — minut, soat va sutkadan kichik."
+  },
+  {
+    "id": "w4_q91",
+    "worldId": 4,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "45 sekund va 1 minutdan qaysi biri ko‘proq?",
+    "options": [
+      "1 minut",
+      "45 sekund",
+      "Teng",
+      "Farqi yo‘q"
+    ],
+    "answer": "1 minut",
+    "hints": [
+      "1 minut = 60 sekund ekanligini eslang.",
+      "Poygada kamroq vaqt sarflagan g‘olib bo‘ladi.",
+      "Sekundlarni qo‘shib yoki ayirib solishtiring."
+    ],
+    "explanation": "1 minut = 60 sekund. 60 sekund > 45 sekund."
+  },
+  {
+    "id": "w4_q92",
+    "worldId": 4,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Sekund strelkasi soat yuzasini bir marta to‘liq aylanib chiqsa, necha minut o‘tadi?",
+    "options": [
+      "1 minut",
+      "60 minut",
+      "12 minut",
+      "5 minut"
+    ],
+    "answer": "1 minut",
+    "hints": [
+      "1 minut = 60 sekund ekanligini eslang.",
+      "Poygada kamroq vaqt sarflagan g‘olib bo‘ladi.",
+      "Sekundlarni qo‘shib yoki ayirib solishtiring."
+    ],
+    "explanation": "To‘liq aylanish 60 sekund = 1 minut."
+  },
+  {
+    "id": "w4_q93",
+    "worldId": 4,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "90 sekund necha minut va necha sekundga teng?",
+    "options": [
+      "1 minut 30 sekund",
+      "1 minut 20 sekund",
+      "2 minut",
+      "1 minut 45 sekund"
+    ],
+    "answer": "1 minut 30 sekund",
+    "hints": [
+      "1 minut = 60 sekund ekanligini eslang.",
+      "Poygada kamroq vaqt sarflagan g‘olib bo‘ladi.",
+      "Sekundlarni qo‘shib yoki ayirib solishtiring."
+    ],
+    "explanation": "90 = 60 + 30, demak 1 minut 30 sekund."
+  },
+  {
+    "id": "w4_q94",
+    "worldId": 4,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Svetoforning yashil chirog‘i 30 sekund yonadi. 2 marta yonsa jami necha minut bo‘ladi?",
+    "options": [
+      "1 minut",
+      "2 minut",
+      "30 sekund",
+      "3 minut"
+    ],
+    "answer": "1 minut",
+    "hints": [
+      "1 minut = 60 sekund ekanligini eslang.",
+      "Poygada kamroq vaqt sarflagan g‘olib bo‘ladi.",
+      "Sekundlarni qo‘shib yoki ayirib solishtiring."
+    ],
+    "explanation": "30 + 30 = 60 sekund = 1 minut."
+  },
+  {
+    "id": "w5_q95",
+    "worldId": 5,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "1 sutkada nechta soat bor?",
+    "options": [
+      "24 soat",
+      "12 soat",
+      "60 soat",
+      "7 soat"
+    ],
+    "answer": "24 soat",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Tushdan keyingi soatlarga 12 qo‘shiladi (masalan, 1 + 12 = 13).",
+      "00:00 — yarim tun, 12:00 — qoq tush."
+    ],
+    "explanation": "1 sutka = 24 soat."
+  },
+  {
+    "id": "w5_q96",
+    "worldId": 5,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "24 soatlik formatda kunduzgi soat 2:00 qanday yoziladi?",
+    "options": [
+      "14:00",
+      "02:00",
+      "12:00",
+      "20:00"
+    ],
+    "answer": "14:00",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Tushdan keyingi soatlarga 12 qo‘shiladi (masalan, 1 + 12 = 13).",
+      "00:00 — yarim tun, 12:00 — qoq tush."
+    ],
+    "explanation": "12 + 2 = 14:00."
+  },
+  {
+    "id": "w5_q97",
+    "worldId": 5,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "24 soatlik formatda kechki soat 7:00 qanday yoziladi?",
+    "options": [
+      "19:00",
+      "07:00",
+      "17:00",
+      "21:00"
+    ],
+    "answer": "19:00",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Tushdan keyingi soatlarga 12 qo‘shiladi (masalan, 1 + 12 = 13).",
+      "00:00 — yarim tun, 12:00 — qoq tush."
+    ],
+    "explanation": "12 + 7 = 19:00."
+  },
+  {
+    "id": "w5_q98",
+    "worldId": 5,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "16:30 vaqti 12 soatlik formatda qaysi vaqtga to‘g‘ri keladi?",
+    "options": [
+      "Kunduzgi 4:30",
+      "Ertalabki 4:30",
+      "Kechki 6:30",
+      "Tungi 12:30"
+    ],
+    "answer": "Kunduzgi 4:30",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Tushdan keyingi soatlarga 12 qo‘shiladi (masalan, 1 + 12 = 13).",
+      "00:00 — yarim tun, 12:00 — qoq tush."
+    ],
+    "explanation": "16 − 12 = 4, ya’ni kunduzgi 4:30."
+  },
+  {
+    "id": "w5_q99",
+    "worldId": 5,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "21:00 vaqti kunning qaysi qismiga to‘g‘ri keladi?",
+    "options": [
+      "Kechqurun",
+      "Ertalab",
+      "Tush",
+      "Sahar"
+    ],
+    "answer": "Kechqurun",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Tushdan keyingi soatlarga 12 qo‘shiladi (masalan, 1 + 12 = 13).",
+      "00:00 — yarim tun, 12:00 — qoq tush."
+    ],
+    "explanation": "21:00 — kechki soat 9:00."
+  },
+  {
+    "id": "w5_q100",
+    "worldId": 5,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Yarim tun soat nechada boshlanadi?",
+    "options": [
+      "00:00",
+      "12:00",
+      "06:00",
+      "18:00"
+    ],
+    "answer": "00:00",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Tushdan keyingi soatlarga 12 qo‘shiladi (masalan, 1 + 12 = 13).",
+      "00:00 — yarim tun, 12:00 — qoq tush."
+    ],
+    "explanation": "Yangi sutka yarim tunda 00:00 da boshlanadi."
+  },
+  {
+    "id": "w5_q101",
+    "worldId": 5,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Soat 07:30 — kunning qaysi qismi?",
+    "options": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "answer": "Ertalab",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Tushdan keyingi soatlarga 12 qo‘shiladi (masalan, 1 + 12 = 13).",
+      "00:00 — yarim tun, 12:00 — qoq tush."
+    ],
+    "explanation": "07:30 — ertalabki vaqt."
+  },
+  {
+    "id": "w5_q102",
+    "worldId": 5,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Soat 13:00 — kunning qaysi qismi?",
+    "options": [
+      "Tush (Kunduz)",
+      "Ertalab",
+      "Kechqurun",
+      "Tun"
+    ],
+    "answer": "Tush (Kunduz)",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Tushdan keyingi soatlarga 12 qo‘shiladi (masalan, 1 + 12 = 13).",
+      "00:00 — yarim tun, 12:00 — qoq tush."
+    ],
+    "explanation": "13:00 — kunduzgi soat 1:00."
+  },
+  {
+    "id": "w5_q103",
+    "worldId": 5,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2 sutka necha soatga teng?",
+    "expectedUnit": "soat",
+    "answerValue": 48,
+    "answerUnit": "soat",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Sutkani soatga aylantirish uchun 24 ga ko‘paytiring.",
+      "Javob birligi: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 48 soat."
+  },
+  {
+    "id": "w5_q104",
+    "worldId": 5,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "3 sutka necha soatga teng?",
+    "expectedUnit": "soat",
+    "answerValue": 72,
+    "answerUnit": "soat",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Sutkani soatga aylantirish uchun 24 ga ko‘paytiring.",
+      "Javob birligi: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 72 soat."
+  },
+  {
+    "id": "w5_q105",
+    "worldId": 5,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "48 soat necha sutkaga teng?",
+    "expectedUnit": "sutka",
+    "answerValue": 2,
+    "answerUnit": "sutka",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Sutkani soatga aylantirish uchun 24 ga ko‘paytiring.",
+      "Javob birligi: sutka."
+    ],
+    "explanation": "To‘g‘ri javob: 2 sutka."
+  },
+  {
+    "id": "w5_q106",
+    "worldId": 5,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "72 soat necha sutkaga teng?",
+    "expectedUnit": "sutka",
+    "answerValue": 3,
+    "answerUnit": "sutka",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Sutkani soatga aylantirish uchun 24 ga ko‘paytiring.",
+      "Javob birligi: sutka."
+    ],
+    "explanation": "To‘g‘ri javob: 3 sutka."
+  },
+  {
+    "id": "w5_q107",
+    "worldId": 5,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "1 sutka 6 soat jami necha soat bo‘ladi?",
+    "expectedUnit": "soat",
+    "answerValue": 30,
+    "answerUnit": "soat",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Sutkani soatga aylantirish uchun 24 ga ko‘paytiring.",
+      "Javob birligi: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 30 soat."
+  },
+  {
+    "id": "w5_q108",
+    "worldId": 5,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Yarim sutka necha soatga teng?",
+    "expectedUnit": "soat",
+    "answerValue": 12,
+    "answerUnit": "soat",
+    "hints": [
+      "1 sutka = 24 soat.",
+      "Sutkani soatga aylantirish uchun 24 ga ko‘paytiring.",
+      "Javob birligi: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 12 soat."
+  },
+  {
+    "id": "w5_q109",
+    "worldId": 5,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Bola kechqurun 22:00 da uxlab, ertalab 06:00 da uyg‘ondi. U necha soat uxladi?",
+    "startTime": "22:00",
+    "endTime": "06:00",
+    "answerValue": 8,
+    "answerUnit": "soat",
+    "hints": [
+      "Avval 22:00 dan yarim tun 24:00 (00:00) gacha necha soat borligini toping.",
+      "Keyin 00:00 dan 06:00 gacha bo‘lgan soatlarni qo‘shing.",
+      "(24 − 22) + 6 = ?"
+    ],
+    "explanation": "Yarim tungacha 2 soat va undan keyin 6 soat, jami 8 soat."
+  },
+  {
+    "id": "w5_q110",
+    "worldId": 5,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Poyezd 21:00 da jo‘nab, ertasi kuni 07:00 da yetib keldi. Yo‘l necha soat davom etdi?",
+    "startTime": "21:00",
+    "endTime": "07:00",
+    "answerValue": 10,
+    "answerUnit": "soat",
+    "hints": [
+      "Avval 21:00 dan yarim tun 24:00 (00:00) gacha necha soat borligini toping.",
+      "Keyin 00:00 dan 07:00 gacha bo‘lgan soatlarni qo‘shing.",
+      "(24 − 21) + 7 = ?"
+    ],
+    "explanation": "Yarim tungacha 3 soat va undan keyin 7 soat, jami 10 soat."
+  },
+  {
+    "id": "w5_q111",
+    "worldId": 5,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Soat 23:00 dan ertasi ertalab 07:00 gacha necha soat o‘tadi?",
+    "startTime": "23:00",
+    "endTime": "07:00",
+    "answerValue": 8,
+    "answerUnit": "soat",
+    "hints": [
+      "Avval 23:00 dan yarim tun 24:00 (00:00) gacha necha soat borligini toping.",
+      "Keyin 00:00 dan 07:00 gacha bo‘lgan soatlarni qo‘shing.",
+      "(24 − 23) + 7 = ?"
+    ],
+    "explanation": "Yarim tungacha 1 soat va undan keyin 7 soat, jami 8 soat."
+  },
+  {
+    "id": "w5_q112",
+    "worldId": 5,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Soat 20:00 dan ertasi 08:00 gacha necha soat bor?",
+    "startTime": "20:00",
+    "endTime": "08:00",
+    "answerValue": 12,
+    "answerUnit": "soat",
+    "hints": [
+      "Avval 20:00 dan yarim tun 24:00 (00:00) gacha necha soat borligini toping.",
+      "Keyin 00:00 dan 08:00 gacha bo‘lgan soatlarni qo‘shing.",
+      "(24 − 20) + 8 = ?"
+    ],
+    "explanation": "Yarim tungacha 4 soat va undan keyin 8 soat, jami 12 soat."
+  },
+  {
+    "id": "w5_q113",
+    "worldId": 5,
+    "type": "schedule",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Faoliyatlarni kunning mos qismiga joylashtiring:",
+    "slots": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "items": [
+      {
+        "label": "Badantarbiya va nonushta",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "Tushlik ovqati",
+        "slot": "Tush"
+      },
+      {
+        "label": "Kechki sayr",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "Shirin uyqu",
+        "slot": "Tun"
+      }
+    ],
+    "answer": [
+      {
+        "label": "Badantarbiya va nonushta",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "Tushlik ovqati",
+        "slot": "Tush"
+      },
+      {
+        "label": "Kechki sayr",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "Shirin uyqu",
+        "slot": "Tun"
+      }
+    ],
+    "hints": [
+      "Har bir faoliyat kunning qaysi qismida bo‘lishini o‘ylang.",
+      "Ertalab 06:00–11:59, Tush 12:00–17:59, Kechqurun 18:00–21:59, Tun 22:00–05:59.",
+      "Har bir qutiga bitta mos kartochkani tanlang."
+    ],
+    "explanation": "Barcha faoliyatlar kunning to‘g‘ri qismlariga joylashtirildi!"
+  },
+  {
+    "id": "w5_q114",
+    "worldId": 5,
+    "type": "schedule",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Vaqtlarni kunning mos qismiga moslashtiring:",
+    "slots": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "items": [
+      {
+        "label": "07:00",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "13:00",
+        "slot": "Tush"
+      },
+      {
+        "label": "19:30",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "01:00",
+        "slot": "Tun"
+      }
+    ],
+    "answer": [
+      {
+        "label": "07:00",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "13:00",
+        "slot": "Tush"
+      },
+      {
+        "label": "19:30",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "01:00",
+        "slot": "Tun"
+      }
+    ],
+    "hints": [
+      "Har bir faoliyat kunning qaysi qismida bo‘lishini o‘ylang.",
+      "Ertalab 06:00–11:59, Tush 12:00–17:59, Kechqurun 18:00–21:59, Tun 22:00–05:59.",
+      "Har bir qutiga bitta mos kartochkani tanlang."
+    ],
+    "explanation": "Barcha faoliyatlar kunning to‘g‘ri qismlariga joylashtirildi!"
+  },
+  {
+    "id": "w5_q115",
+    "worldId": 5,
+    "type": "schedule",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Kun tartibi ishlarini to‘g‘ri vaqtga qo‘ying:",
+    "slots": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "items": [
+      {
+        "label": "Maktabga chiqish (08:00)",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "Maktabdan qaytish (12:30)",
+        "slot": "Tush"
+      },
+      {
+        "label": "Oila bilan kechki ovqat (19:00)",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "Chiroqlarni o‘chirib uxlash (22:30)",
+        "slot": "Tun"
+      }
+    ],
+    "answer": [
+      {
+        "label": "Maktabga chiqish (08:00)",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "Maktabdan qaytish (12:30)",
+        "slot": "Tush"
+      },
+      {
+        "label": "Oila bilan kechki ovqat (19:00)",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "Chiroqlarni o‘chirib uxlash (22:30)",
+        "slot": "Tun"
+      }
+    ],
+    "hints": [
+      "Har bir faoliyat kunning qaysi qismida bo‘lishini o‘ylang.",
+      "Ertalab 06:00–11:59, Tush 12:00–17:59, Kechqurun 18:00–21:59, Tun 22:00–05:59.",
+      "Har bir qutiga bitta mos kartochkani tanlang."
+    ],
+    "explanation": "Barcha faoliyatlar kunning to‘g‘ri qismlariga joylashtirildi!"
+  },
+  {
+    "id": "w5_q116",
+    "worldId": 5,
+    "type": "schedule",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Tabiat hodisalarini kun qismiga joylashtiring:",
+    "slots": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "items": [
+      {
+        "label": "Quyosh chiqishi",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "Quyosh eng balandda",
+        "slot": "Tush"
+      },
+      {
+        "label": "Quyosh botishi",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "Oy va yulduzlar porlashi",
+        "slot": "Tun"
+      }
+    ],
+    "answer": [
+      {
+        "label": "Quyosh chiqishi",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "Quyosh eng balandda",
+        "slot": "Tush"
+      },
+      {
+        "label": "Quyosh botishi",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "Oy va yulduzlar porlashi",
+        "slot": "Tun"
+      }
+    ],
+    "hints": [
+      "Har bir faoliyat kunning qaysi qismida bo‘lishini o‘ylang.",
+      "Ertalab 06:00–11:59, Tush 12:00–17:59, Kechqurun 18:00–21:59, Tun 22:00–05:59.",
+      "Har bir qutiga bitta mos kartochkani tanlang."
+    ],
+    "explanation": "Barcha faoliyatlar kunning to‘g‘ri qismlariga joylashtirildi!"
+  },
+  {
+    "id": "w6_q117",
+    "worldId": 6,
+    "type": "sequence",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Haftaning barcha 7 kunini Dushanbadan boshlab tartiblang:",
+    "items": [
+      "Dushanba",
+      "Seshanba",
+      "Chorshanba",
+      "Payshanba",
+      "Juma",
+      "Shanba",
+      "Yakshanba"
+    ],
+    "answer": [
+      "Dushanba",
+      "Seshanba",
+      "Chorshanba",
+      "Payshanba",
+      "Juma",
+      "Shanba",
+      "Yakshanba"
+    ],
+    "hints": [
+      "1-kun Dushanba, 2-kun Seshanba.",
+      "O‘rtada Chorshanba, Payshanba, Juma.",
+      "Dam olish kunlari: Shanba va Yakshanba."
+    ],
+    "explanation": "Hafta kunlari: Dushanba, Seshanba, Chorshanba, Payshanba, Juma, Shanba, Yakshanba."
+  },
+  {
+    "id": "w6_q118",
+    "worldId": 6,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "1 haftada nechta kun bor?",
+    "options": [
+      "7 kun",
+      "5 kun",
+      "10 kun",
+      "12 kun"
+    ],
+    "answer": "7 kun",
+    "hints": [
+      "Hafta Dushanbadan boshlanadi.",
+      "1 hafta = 7 kun.",
+      "Barmoqlaringizda sanab ko‘ring."
+    ],
+    "explanation": "1 hafta = 7 kun."
+  },
+  {
+    "id": "w6_q119",
+    "worldId": 6,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Haftaning 5-kuni qaysi?",
+    "options": [
+      "Juma",
+      "Payshanba",
+      "Shanba",
+      "Chorshanba"
+    ],
+    "answer": "Juma",
+    "hints": [
+      "Hafta Dushanbadan boshlanadi.",
+      "1 hafta = 7 kun.",
+      "Barmoqlaringizda sanab ko‘ring."
+    ],
+    "explanation": "1-Dushanba, 2-Seshanba, 3-Chorshanba, 4-Payshanba, 5-Juma."
+  },
+  {
+    "id": "w6_q120",
+    "worldId": 6,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Yakshanbadan keyin qaysi hafta kuni keladi?",
+    "options": [
+      "Dushanba",
+      "Shanba",
+      "Seshanba",
+      "Juma"
+    ],
+    "answer": "Dushanba",
+    "hints": [
+      "Hafta Dushanbadan boshlanadi.",
+      "1 hafta = 7 kun.",
+      "Barmoqlaringizda sanab ko‘ring."
+    ],
+    "explanation": "Yakshanba haftaning oxirgi kuni, undan keyin yana Dushanba keladi."
+  },
+  {
+    "id": "w6_q121",
+    "worldId": 6,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Agar bugun Dushanba bo‘lsa, 7 kundan keyin qaysi kun bo‘ladi?",
+    "options": [
+      "Dushanba",
+      "Seshanba",
+      "Yakshanba",
+      "Juma"
+    ],
+    "answer": "Dushanba",
+    "hints": [
+      "Hafta Dushanbadan boshlanadi.",
+      "1 hafta = 7 kun.",
+      "Barmoqlaringizda sanab ko‘ring."
+    ],
+    "explanation": "1 hafta = 7 kun, shuning uchun 7 kundan keyin yana Dushanba keladi."
+  },
+  {
+    "id": "w6_q122",
+    "worldId": 6,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Agar bugun Seshanba bo‘lsa, 3 kundan keyin qaysi kun bo‘ladi?",
+    "options": [
+      "Juma",
+      "Payshanba",
+      "Shanba",
+      "Chorshanba"
+    ],
+    "answer": "Juma",
+    "hints": [
+      "Hafta Dushanbadan boshlanadi.",
+      "1 hafta = 7 kun.",
+      "Barmoqlaringizda sanab ko‘ring."
+    ],
+    "explanation": "Seshanba + 1 = Chorshanba, +2 = Payshanba, +3 = Juma."
+  },
+  {
+    "id": "w6_q123",
+    "worldId": 6,
+    "type": "choice",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Odatda haftaning qaysi kunlari dam olish kuni hisoblanadi?",
+    "options": [
+      "Shanba va Yakshanba",
+      "Dushanba va Seshanba",
+      "Chorshanba va Payshanba",
+      "Faqat Juma"
+    ],
+    "answer": "Shanba va Yakshanba",
+    "hints": [
+      "Hafta Dushanbadan boshlanadi.",
+      "1 hafta = 7 kun.",
+      "Barmoqlaringizda sanab ko‘ring."
+    ],
+    "explanation": "Shanba va Yakshanba dam olish kunlaridir."
+  },
+  {
+    "id": "w6_q124",
+    "worldId": 6,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2 hafta necha kunga teng?",
+    "expectedUnit": "kun",
+    "answerValue": 14,
+    "answerUnit": "kun",
+    "hints": [
+      "1 hafta = 7 kun.",
+      "Haftani kunga aylantirish uchun 7 ga ko‘paytiring.",
+      "Javob birligi: kun."
+    ],
+    "explanation": "To‘g‘ri javob: 14 kun."
+  },
+  {
+    "id": "w6_q125",
+    "worldId": 6,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "3 hafta necha kunga teng?",
+    "expectedUnit": "kun",
+    "answerValue": 21,
+    "answerUnit": "kun",
+    "hints": [
+      "1 hafta = 7 kun.",
+      "Haftani kunga aylantirish uchun 7 ga ko‘paytiring.",
+      "Javob birligi: kun."
+    ],
+    "explanation": "To‘g‘ri javob: 21 kun."
+  },
+  {
+    "id": "w6_q126",
+    "worldId": 6,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "4 hafta necha kunga teng?",
+    "expectedUnit": "kun",
+    "answerValue": 28,
+    "answerUnit": "kun",
+    "hints": [
+      "1 hafta = 7 kun.",
+      "Haftani kunga aylantirish uchun 7 ga ko‘paytiring.",
+      "Javob birligi: kun."
+    ],
+    "explanation": "To‘g‘ri javob: 28 kun."
+  },
+  {
+    "id": "w6_q127",
+    "worldId": 6,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "21 kun necha haftaga teng?",
+    "expectedUnit": "hafta",
+    "answerValue": 3,
+    "answerUnit": "hafta",
+    "hints": [
+      "1 hafta = 7 kun.",
+      "Haftani kunga aylantirish uchun 7 ga ko‘paytiring.",
+      "Javob birligi: hafta."
+    ],
+    "explanation": "To‘g‘ri javob: 3 hafta."
+  },
+  {
+    "id": "w6_q128",
+    "worldId": 6,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "35 kun necha haftaga teng?",
+    "expectedUnit": "hafta",
+    "answerValue": 5,
+    "answerUnit": "hafta",
+    "hints": [
+      "1 hafta = 7 kun.",
+      "Haftani kunga aylantirish uchun 7 ga ko‘paytiring.",
+      "Javob birligi: hafta."
+    ],
+    "explanation": "To‘g‘ri javob: 5 hafta."
+  },
+  {
+    "id": "w6_q129",
+    "worldId": 6,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "1 hafta 3 kun jami necha kun bo‘ladi?",
+    "expectedUnit": "kun",
+    "answerValue": 10,
+    "answerUnit": "kun",
+    "hints": [
+      "1 hafta = 7 kun.",
+      "Haftani kunga aylantirish uchun 7 ga ko‘paytiring.",
+      "Javob birligi: kun."
+    ],
+    "explanation": "To‘g‘ri javob: 10 kun."
+  },
+  {
+    "id": "w6_q130",
+    "worldId": 6,
+    "type": "calendar-pick",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2026-yil Mart kalendaridan 8-mart sanasini topib bosing:",
+    "year": 2026,
+    "month": 3,
+    "answer": 8,
+    "hints": [
+      "Kalendardagi ustunlarga (Du, Se, Ch, Pa, Ju, Sh, Ya) e’tibor bering.",
+      "1 hafta = 7 kun (bir qator pastga tushsangiz +7 kun bo‘ladi).",
+      "Kerakli sanani kalendarda bosing."
+    ],
+    "explanation": "To‘g‘ri sana: 8-kun."
+  },
+  {
+    "id": "w6_q131",
+    "worldId": 6,
+    "type": "calendar-pick",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2026-yil Mart kalendaridan 21-mart (Navro‘z) sanasini belgilang:",
+    "year": 2026,
+    "month": 3,
+    "answer": 21,
+    "hints": [
+      "Kalendardagi ustunlarga (Du, Se, Ch, Pa, Ju, Sh, Ya) e’tibor bering.",
+      "1 hafta = 7 kun (bir qator pastga tushsangiz +7 kun bo‘ladi).",
+      "Kerakli sanani kalendarda bosing."
+    ],
+    "explanation": "To‘g‘ri sana: 21-kun."
+  },
+  {
+    "id": "w6_q132",
+    "worldId": 6,
+    "type": "calendar-pick",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2026-yil Mart oyining 3-Dushanbasi qaysi sana? Kalendardan bosing:",
+    "year": 2026,
+    "month": 3,
+    "answer": 16,
+    "hints": [
+      "Kalendardagi ustunlarga (Du, Se, Ch, Pa, Ju, Sh, Ya) e’tibor bering.",
+      "1 hafta = 7 kun (bir qator pastga tushsangiz +7 kun bo‘ladi).",
+      "Kerakli sanani kalendarda bosing."
+    ],
+    "explanation": "To‘g‘ri sana: 16-kun."
+  },
+  {
+    "id": "w6_q133",
+    "worldId": 6,
+    "type": "calendar-pick",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2026-yil Aprel kalendaridan 10-aprel sanasini belgilang:",
+    "year": 2026,
+    "month": 4,
+    "answer": 10,
+    "hints": [
+      "Kalendardagi ustunlarga (Du, Se, Ch, Pa, Ju, Sh, Ya) e’tibor bering.",
+      "1 hafta = 7 kun (bir qator pastga tushsangiz +7 kun bo‘ladi).",
+      "Kerakli sanani kalendarda bosing."
+    ],
+    "explanation": "To‘g‘ri sana: 10-kun."
+  },
+  {
+    "id": "w6_q134",
+    "worldId": 6,
+    "type": "calendar-pick",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2026-yil 8-apreldan 1 hafta (7 kun) keyingi sanani kalendardan bosing:",
+    "year": 2026,
+    "month": 4,
+    "answer": 15,
+    "hints": [
+      "Kalendardagi ustunlarga (Du, Se, Ch, Pa, Ju, Sh, Ya) e’tibor bering.",
+      "1 hafta = 7 kun (bir qator pastga tushsangiz +7 kun bo‘ladi).",
+      "Kerakli sanani kalendarda bosing."
+    ],
+    "explanation": "To‘g‘ri sana: 15-kun."
+  },
+  {
+    "id": "w6_q135",
+    "worldId": 6,
+    "type": "calendar-pick",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2026-yil May kalendaridan 9-may sanasini belgilang:",
+    "year": 2026,
+    "month": 5,
+    "answer": 9,
+    "hints": [
+      "Kalendardagi ustunlarga (Du, Se, Ch, Pa, Ju, Sh, Ya) e’tibor bering.",
+      "1 hafta = 7 kun (bir qator pastga tushsangiz +7 kun bo‘ladi).",
+      "Kerakli sanani kalendarda bosing."
+    ],
+    "explanation": "To‘g‘ri sana: 9-kun."
+  },
+  {
+    "id": "w6_q136",
+    "worldId": 6,
+    "type": "calendar-pick",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2026-yil May oyida 18-maydan 1 hafta keyingi sanani bosing:",
+    "year": 2026,
+    "month": 5,
+    "answer": 25,
+    "hints": [
+      "Kalendardagi ustunlarga (Du, Se, Ch, Pa, Ju, Sh, Ya) e’tibor bering.",
+      "1 hafta = 7 kun (bir qator pastga tushsangiz +7 kun bo‘ladi).",
+      "Kerakli sanani kalendarda bosing."
+    ],
+    "explanation": "To‘g‘ri sana: 25-kun."
+  },
+  {
+    "id": "w6_q137",
+    "worldId": 6,
+    "type": "calendar-pick",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2026-yil Sentabr kalendaridan 1-sentabr (Mustaqillik kuni) sanasini bosing:",
+    "year": 2026,
+    "month": 9,
+    "answer": 1,
+    "hints": [
+      "Kalendardagi ustunlarga (Du, Se, Ch, Pa, Ju, Sh, Ya) e’tibor bering.",
+      "1 hafta = 7 kun (bir qator pastga tushsangiz +7 kun bo‘ladi).",
+      "Kerakli sanani kalendarda bosing."
+    ],
+    "explanation": "To‘g‘ri sana: 1-kun."
+  },
+  {
+    "id": "w6_q138",
+    "worldId": 6,
+    "type": "calendar-pick",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2026-yil Sentabr kalendaridan 2-sentabr (Bilimlar kuni) sanasini bosing:",
+    "year": 2026,
+    "month": 9,
+    "answer": 2,
+    "hints": [
+      "Kalendardagi ustunlarga (Du, Se, Ch, Pa, Ju, Sh, Ya) e’tibor bering.",
+      "1 hafta = 7 kun (bir qator pastga tushsangiz +7 kun bo‘ladi).",
+      "Kerakli sanani kalendarda bosing."
+    ],
+    "explanation": "To‘g‘ri sana: 2-kun."
+  },
+  {
+    "id": "w7_q139",
+    "worldId": 7,
+    "type": "sequence",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Yilning dastlabki 6 oyini ketma-ketlikda joylashtiring:",
+    "items": [
+      "Yanvar",
+      "Fevral",
+      "Mart",
+      "Aprel",
+      "May",
+      "Iyun"
+    ],
+    "answer": [
+      "Yanvar",
+      "Fevral",
+      "Mart",
+      "Aprel",
+      "May",
+      "Iyun"
+    ],
+    "hints": [
+      "Yil Yanvardan boshlanadi.",
+      "Qish oylari: Yanvar, Fevral.",
+      "Bahor oylari: Mart, Aprel, May, keyin Iyun."
+    ],
+    "explanation": "1-6 oylar: Yanvar, Fevral, Mart, Aprel, May, Iyun."
+  },
+  {
+    "id": "w7_q140",
+    "worldId": 7,
+    "type": "sequence",
+    "difficulty": 1,
+    "points": 10,
+    "prompt": "Yilning ikkinchi yarmidagi 6 oyni ketma-ketlikda joylashtiring:",
+    "items": [
+      "Iyul",
+      "Avgust",
+      "Sentabr",
+      "Oktabr",
+      "Noyabr",
+      "Dekabr"
+    ],
+    "answer": [
+      "Iyul",
+      "Avgust",
+      "Sentabr",
+      "Oktabr",
+      "Noyabr",
+      "Dekabr"
+    ],
+    "hints": [
+      "Iyundan keyin Iyul keladi.",
+      "Kuz oylari: Sentabr, Oktabr, Noyabr.",
+      "Yil Dekabr bilan tugaydi."
+    ],
+    "explanation": "7-12 oylar: Iyul, Avgust, Sentabr, Oktabr, Noyabr, Dekabr."
+  },
+  {
+    "id": "w7_q141",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "1 yilda nechta oy bor?",
+    "options": [
+      "12 oy",
+      "10 oy",
+      "7 oy",
+      "365 oy"
+    ],
+    "answer": "12 oy",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "1 yil = 12 oy."
+  },
+  {
+    "id": "w7_q142",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Oddiy yilda nechta kun bor?",
+    "options": [
+      "365 kun",
+      "366 kun",
+      "360 kun",
+      "300 kun"
+    ],
+    "answer": "365 kun",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Oddiy yil 365 kun, kabisa yili 366 kun."
+  },
+  {
+    "id": "w7_q143",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Kabisa yilida nechta kun bor?",
+    "options": [
+      "366 kun",
+      "365 kun",
+      "364 kun",
+      "360 kun"
+    ],
+    "answer": "366 kun",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Kabisa yilida Fevral 29 kun bo‘lgani uchun jami 366 kun bo‘ladi."
+  },
+  {
+    "id": "w7_q144",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Qaysi oyda kunlar soni 28 yoki 29 kun bo‘ladi?",
+    "options": [
+      "Fevral",
+      "Yanvar",
+      "Mart",
+      "Aprel"
+    ],
+    "answer": "Fevral",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Fevral — eng qisqa oy: oddiy yilda 28, kabisa yilida 29 kun."
+  },
+  {
+    "id": "w7_q145",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Aprel oyida nechta kun bor?",
+    "options": [
+      "30 kun",
+      "31 kun",
+      "28 kun",
+      "29 kun"
+    ],
+    "answer": "30 kun",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Aprel, Iyun, Sentabr, Noyabr oylarida 30 kun bor."
+  },
+  {
+    "id": "w7_q146",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Yanvar oyida nechta kun bor?",
+    "options": [
+      "31 kun",
+      "30 kun",
+      "28 kun",
+      "29 kun"
+    ],
+    "answer": "31 kun",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Yanvar 31 kundan iborat."
+  },
+  {
+    "id": "w7_q147",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Sentabr oyi qaysi faslga kiradi?",
+    "options": [
+      "Kuz",
+      "Bahor",
+      "Yoz",
+      "Qish"
+    ],
+    "answer": "Kuz",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Kuz oylari: Sentabr, Oktabr, Noyabr."
+  },
+  {
+    "id": "w7_q148",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Mart, Aprel, May qaysi fasl oylari?",
+    "options": [
+      "Bahor",
+      "Yoz",
+      "Kuz",
+      "Qish"
+    ],
+    "answer": "Bahor",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Mart, Aprel, May — Bahor fasli oylari."
+  },
+  {
+    "id": "w7_q149",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Iyun, Iyul, Avgust qaysi fasl oylari?",
+    "options": [
+      "Yoz",
+      "Bahor",
+      "Kuz",
+      "Qish"
+    ],
+    "answer": "Yoz",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Iyun, Iyul, Avgust — Yoz fasli oylari."
+  },
+  {
+    "id": "w7_q150",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Dekabr, Yanvar, Fevral qaysi fasl oylari?",
+    "options": [
+      "Qish",
+      "Bahor",
+      "Yoz",
+      "Kuz"
+    ],
+    "answer": "Qish",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Dekabr, Yanvar, Fevral — Qish fasli oylari."
+  },
+  {
+    "id": "w7_q151",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 2,
+    "points": 10,
+    "prompt": "Quyidagi yillardan qaysi biri KABISA yili? (2024, 2025, 2026, 2027)",
+    "options": [
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "answer": "2024",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "2024 ÷ 4 = 506 (qoldiqsiz bo‘linadi), demak 2024-yil kabisa yili!"
+  },
+  {
+    "id": "w7_q152",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Quyidagi yillardan qaysi biri KABISA yili EMAS? (1900, 2000, 2024, 2028)",
+    "options": [
+      "1900",
+      "2000",
+      "2024",
+      "2028"
+    ],
+    "answer": "1900",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "1900 soni 100 ga bo‘linadi, lekin 400 ga bo‘linmaydi! Gregorian qoidasiga ko‘ra u kabisa yili emas."
+  },
+  {
+    "id": "w7_q153",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "2000-yil kabisa yilimi?",
+    "options": [
+      "Ha, chunki 400 ga bo‘linadi",
+      "Yo‘q, chunki 100 ga bo‘linadi",
+      "Yo‘q, 2000 oddiy yil",
+      "Bilmayman"
+    ],
+    "answer": "Ha, chunki 400 ga bo‘linadi",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "2000 ÷ 400 = 5. 400 ga bo‘linadigan yillar kabisa yili hisoblanadi."
+  },
+  {
+    "id": "w7_q154",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "2100-yil kabisa yili bo‘ladimi?",
+    "options": [
+      "Yo‘q, chunki 100 ga bo‘linadi, lekin 400 ga bo‘linmaydi",
+      "Ha, chunki 4 ga bo‘linadi",
+      "Ha, har 100 yil kabisa",
+      "Faqat juft yillar kabisa"
+    ],
+    "answer": "Yo‘q, chunki 100 ga bo‘linadi, lekin 400 ga bo‘linmaydi",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "2100 ÷ 100 = 21, lekin 2100 ÷ 400 qoldiqli. Demak kabisa yili emas."
+  },
+  {
+    "id": "w7_q155",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Oktabr oyidan keyin qaysi oy keladi?",
+    "options": [
+      "Noyabr",
+      "Sentabr",
+      "Dekabr",
+      "Avgust"
+    ],
+    "answer": "Noyabr",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Oktabr (10) → Noyabr (11) → Dekabr (12)."
+  },
+  {
+    "id": "w7_q156",
+    "worldId": 7,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 15,
+    "prompt": "Iyun oyida nechta kun bor?",
+    "options": [
+      "30 kun",
+      "31 kun",
+      "29 kun",
+      "28 kun"
+    ],
+    "answer": "30 kun",
+    "hints": [
+      "1 yil = 12 oy; 4 fasl bor.",
+      "Kabisa yili 4 ga bo‘linadi, lekin 100 ga bo‘linadigan yillar 400 ga ham bo‘linishi shart.",
+      "Oylar kunlarini eslang: Fevral 28/29, Aprel/Iyun/Sentabr/Noyabr 30, qolganlari 31."
+    ],
+    "explanation": "Iyun oyi 30 kundan iborat."
+  },
+  {
+    "id": "w7_q157",
+    "worldId": 7,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2 yil necha oyga teng?",
+    "expectedUnit": "oy",
+    "answerValue": 24,
+    "answerUnit": "oy",
+    "hints": [
+      "1 yil = 12 oy.",
+      "Yilni oyga aylantirish uchun 12 ga ko‘paytiring.",
+      "Javob birligi: oy."
+    ],
+    "explanation": "To‘g‘ri javob: 24 oy."
+  },
+  {
+    "id": "w7_q158",
+    "worldId": 7,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "3 yil necha oyga teng?",
+    "expectedUnit": "oy",
+    "answerValue": 36,
+    "answerUnit": "oy",
+    "hints": [
+      "1 yil = 12 oy.",
+      "Yilni oyga aylantirish uchun 12 ga ko‘paytiring.",
+      "Javob birligi: oy."
+    ],
+    "explanation": "To‘g‘ri javob: 36 oy."
+  },
+  {
+    "id": "w7_q159",
+    "worldId": 7,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "24 oy necha yilga teng?",
+    "expectedUnit": "yil",
+    "answerValue": 2,
+    "answerUnit": "yil",
+    "hints": [
+      "1 yil = 12 oy.",
+      "Yilni oyga aylantirish uchun 12 ga ko‘paytiring.",
+      "Javob birligi: yil."
+    ],
+    "explanation": "To‘g‘ri javob: 2 yil."
+  },
+  {
+    "id": "w7_q160",
+    "worldId": 7,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "48 oy necha yilga teng?",
+    "expectedUnit": "yil",
+    "answerValue": 4,
+    "answerUnit": "yil",
+    "hints": [
+      "1 yil = 12 oy.",
+      "Yilni oyga aylantirish uchun 12 ga ko‘paytiring.",
+      "Javob birligi: yil."
+    ],
+    "explanation": "To‘g‘ri javob: 4 yil."
+  },
+  {
+    "id": "w7_q161",
+    "worldId": 7,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "1 yil 5 oy jami necha oy bo‘ladi?",
+    "expectedUnit": "oy",
+    "answerValue": 17,
+    "answerUnit": "oy",
+    "hints": [
+      "1 yil = 12 oy.",
+      "Yilni oyga aylantirish uchun 12 ga ko‘paytiring.",
+      "Javob birligi: oy."
+    ],
+    "explanation": "To‘g‘ri javob: 17 oy."
+  },
+  {
+    "id": "w7_q162",
+    "worldId": 7,
+    "type": "convert",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Yarim yil necha oyga teng?",
+    "expectedUnit": "oy",
+    "answerValue": 6,
+    "answerUnit": "oy",
+    "hints": [
+      "1 yil = 12 oy.",
+      "Yilni oyga aylantirish uchun 12 ga ko‘paytiring.",
+      "Javob birligi: oy."
+    ],
+    "explanation": "To‘g‘ri javob: 6 oy."
+  },
+  {
+    "id": "w8_q163",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "4 soat necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 240,
+    "answerUnit": "minut",
+    "equivalents": [
+      {
+        "value": 4,
+        "unit": "soat"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 240 minut."
+  },
+  {
+    "id": "w8_q164",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "5 soat necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 300,
+    "answerUnit": "minut",
+    "equivalents": [
+      {
+        "value": 5,
+        "unit": "soat"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 300 minut."
+  },
+  {
+    "id": "w8_q165",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "4 minut necha sekundga teng?",
+    "expectedUnit": "sekund",
+    "answerValue": 240,
+    "answerUnit": "sekund",
+    "equivalents": [
+      {
+        "value": 4,
+        "unit": "minut"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda sekund birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 240 sekund."
+  },
+  {
+    "id": "w8_q166",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "6 minut necha sekundga teng?",
+    "expectedUnit": "sekund",
+    "answerValue": 360,
+    "answerUnit": "sekund",
+    "equivalents": [
+      {
+        "value": 6,
+        "unit": "minut"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda sekund birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 360 sekund."
+  },
+  {
+    "id": "w8_q167",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "3 soat 30 minut jami necha minut bo‘ladi?",
+    "expectedUnit": "minut",
+    "answerValue": 210,
+    "answerUnit": "minut",
+    "equivalents": [],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 210 minut."
+  },
+  {
+    "id": "w8_q168",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "420 minut necha soatga teng?",
+    "expectedUnit": "soat",
+    "answerValue": 7,
+    "answerUnit": "soat",
+    "equivalents": [
+      {
+        "value": 420,
+        "unit": "minut"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda soat birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 7 soat."
+  },
+  {
+    "id": "w8_q169",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "480 sekund necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 8,
+    "answerUnit": "minut",
+    "equivalents": [
+      {
+        "value": 480,
+        "unit": "sekund"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda minut birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 8 minut."
+  },
+  {
+    "id": "w8_q170",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "1 soat necha sekundga teng?",
+    "expectedUnit": "sekund",
+    "answerValue": 3600,
+    "answerUnit": "sekund",
+    "equivalents": [
+      {
+        "value": 60,
+        "unit": "minut"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda sekund birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 3600 sekund."
+  },
+  {
+    "id": "w8_q171",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "4 sutka necha soatga teng?",
+    "expectedUnit": "soat",
+    "answerValue": 96,
+    "answerUnit": "soat",
+    "equivalents": [
+      {
+        "value": 4,
+        "unit": "sutka"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda soat birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 96 soat."
+  },
+  {
+    "id": "w8_q172",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "96 soat necha sutkaga teng?",
+    "expectedUnit": "sutka",
+    "answerValue": 4,
+    "answerUnit": "sutka",
+    "equivalents": [
+      {
+        "value": 96,
+        "unit": "soat"
+      }
+    ],
+    "hints": [
+      "1 soat = 60 minut, 1 minut = 60 sekund, 1 sutka = 24 soat.",
+      "Katta birlikdan kichigiga ko‘paytiramiz, kichigidan kattasiga bo‘lamiz.",
+      "Javobda sutka birligini tanlang."
+    ],
+    "explanation": "To‘g‘ri javob: 4 sutka."
+  },
+  {
+    "id": "w8_q173",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Dars soat 09:20 da boshlandi va 10:05 da tugadi. Dars necha minut davom etdi?",
+    "startTime": "09:20",
+    "endTime": "10:05",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 09:20, Tugash: 10:05.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "09:20 dan 10:05 gacha 45 minut."
+  },
+  {
+    "id": "w8_q174",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Mashg‘ulot 08:45 da boshlanib 09:30 da tugadi. U necha minut davom etdi?",
+    "startTime": "08:45",
+    "endTime": "09:30",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 08:45, Tugash: 09:30.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "08:45 dan 09:30 gacha 45 minut."
+  },
+  {
+    "id": "w8_q175",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Avtobus 10:15 da yo‘lga chiqib 11:10 da manzilga yetdi. Yo‘l necha minut davom etdi?",
+    "startTime": "10:15",
+    "endTime": "11:10",
+    "answerValue": 55,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 10:15, Tugash: 11:10.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "10:15 dan 11:10 gacha 55 minut."
+  },
+  {
+    "id": "w8_q176",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Film 13:40 da boshlanib 14:55 da tugadi. Film necha minut davom etdi?",
+    "startTime": "13:40",
+    "endTime": "14:55",
+    "answerValue": 75,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 13:40, Tugash: 14:55.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "13:40 dan 14:55 gacha 75 minut."
+  },
+  {
+    "id": "w8_q177",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "To‘garak 15:30 dan 17:00 gacha davom etdi. Necha minut davom etdi?",
+    "startTime": "15:30",
+    "endTime": "17:00",
+    "answerValue": 90,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 15:30, Tugash: 17:00.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "15:30 dan 17:00 gacha 90 minut."
+  },
+  {
+    "id": "w8_q178",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Nonushta 07:50 da boshlanib 08:25 da tugadi. Necha minut davom etdi?",
+    "startTime": "07:50",
+    "endTime": "08:25",
+    "answerValue": 35,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 07:50, Tugash: 08:25.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "07:50 dan 08:25 gacha 35 minut."
+  },
+  {
+    "id": "w8_q179",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Sport mashqi 16:10 da boshlanib 17:40 da tugadi. Jami necha minut davom etdi?",
+    "startTime": "16:10",
+    "endTime": "17:40",
+    "answerValue": 90,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 16:10, Tugash: 17:40.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "16:10 dan 17:40 gacha 90 minut."
+  },
+  {
+    "id": "w8_q180",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Kitob o‘qish 11:35 dan 12:20 gacha davom etdi. Necha minut davom etdi?",
+    "startTime": "11:35",
+    "endTime": "12:20",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 11:35, Tugash: 12:20.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "11:35 dan 12:20 gacha 45 minut."
+  },
+  {
+    "id": "w8_q181",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Piyoda sayr 18:05 da boshlanib 19:00 da tugadi. Necha minut davom etdi?",
+    "startTime": "18:05",
+    "endTime": "19:00",
+    "answerValue": 55,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 18:05, Tugash: 19:00.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "18:05 dan 19:00 gacha 55 minut."
+  },
+  {
+    "id": "w8_q182",
+    "worldId": 8,
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Labaratoriya ishi 12:25 da boshlanib 13:50 da tugadi. Necha minut davom etdi?",
+    "startTime": "12:25",
+    "endTime": "13:50",
+    "answerValue": 85,
+    "answerUnit": "minut",
+    "hints": [
+      "Boshlanish: 12:25, Tugash: 13:50.",
+      "Avval keyingi soatgacha necha minut borligini toping, so‘ng qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘i ustida qadam-baqadam hisoblang."
+    ],
+    "explanation": "12:25 dan 13:50 gacha 85 minut."
+  },
+  {
+    "id": "w8_q183",
+    "worldId": 8,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "2 soat 25 minut + 1 soat 35 minut = ?",
+    "options": [
+      "4 soat",
+      "3 soat 50 minut",
+      "3 soat 60 minut",
+      "4 soat 10 minut"
+    ],
+    "answer": "4 soat",
+    "hints": [
+      "60 minut = 1 soat, 60 sekund = 1 minut.",
+      "Qo‘shishda 60 dan oshsa, 1 katta birlikka o‘tkazing.",
+      "Ayirishda 1 soatni 60 minutga maydalab oling."
+    ],
+    "explanation": "25 + 35 = 60 minut = 1 soat. 2 + 1 + 1 = 4 soat."
+  },
+  {
+    "id": "w8_q184",
+    "worldId": 8,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "3 soat 10 minut − 40 minut = ?",
+    "options": [
+      "2 soat 30 minut",
+      "2 soat 70 minut",
+      "3 soat 30 minut",
+      "2 soat 20 minut"
+    ],
+    "answer": "2 soat 30 minut",
+    "hints": [
+      "60 minut = 1 soat, 60 sekund = 1 minut.",
+      "Qo‘shishda 60 dan oshsa, 1 katta birlikka o‘tkazing.",
+      "Ayirishda 1 soatni 60 minutga maydalab oling."
+    ],
+    "explanation": "1 soatni 60 minutga maydalaymiz: 2 soat 70 minut − 40 minut = 2 soat 30 minut."
+  },
+  {
+    "id": "w8_q185",
+    "worldId": 8,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "Dars 08:30 da boshlanadi va 45 minut davom etadi. Dars qachon tugaydi?",
+    "options": [
+      "09:15",
+      "09:05",
+      "09:25",
+      "08:75"
+    ],
+    "answer": "09:15",
+    "hints": [
+      "60 minut = 1 soat, 60 sekund = 1 minut.",
+      "Qo‘shishda 60 dan oshsa, 1 katta birlikka o‘tkazing.",
+      "Ayirishda 1 soatni 60 minutga maydalab oling."
+    ],
+    "explanation": "08:30 + 30 min = 09:00, yana + 15 min = 09:15."
+  },
+  {
+    "id": "w8_q186",
+    "worldId": 8,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "Poyezd 14:45 da keladi, ammo 20 minut kechikdi. Poyezd qachon keldi?",
+    "options": [
+      "15:05",
+      "15:15",
+      "14:65",
+      "15:00"
+    ],
+    "answer": "15:05",
+    "hints": [
+      "60 minut = 1 soat, 60 sekund = 1 minut.",
+      "Qo‘shishda 60 dan oshsa, 1 katta birlikka o‘tkazing.",
+      "Ayirishda 1 soatni 60 minutga maydalab oling."
+    ],
+    "explanation": "14:45 + 15 min = 15:00, yana + 5 min = 15:05."
+  },
+  {
+    "id": "w8_q187",
+    "worldId": 8,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "Multfilm 17:15 da tugadi. U 50 minut davom etgan bo‘lsa, qachon boshlangan?",
+    "options": [
+      "16:25",
+      "16:35",
+      "16:15",
+      "17:65"
+    ],
+    "answer": "16:25",
+    "hints": [
+      "60 minut = 1 soat, 60 sekund = 1 minut.",
+      "Qo‘shishda 60 dan oshsa, 1 katta birlikka o‘tkazing.",
+      "Ayirishda 1 soatni 60 minutga maydalab oling."
+    ],
+    "explanation": "17:15 − 15 min = 17:00, yana − 35 min = 16:25."
+  },
+  {
+    "id": "w8_q188",
+    "worldId": 8,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "3 minut 40 sekund + 1 minut 20 sekund = ?",
+    "options": [
+      "5 minut",
+      "4 minut 60 sekund",
+      "4 minut 50 sekund",
+      "5 minut 20 sekund"
+    ],
+    "answer": "5 minut",
+    "hints": [
+      "60 minut = 1 soat, 60 sekund = 1 minut.",
+      "Qo‘shishda 60 dan oshsa, 1 katta birlikka o‘tkazing.",
+      "Ayirishda 1 soatni 60 minutga maydalab oling."
+    ],
+    "explanation": "40 + 20 = 60 sekund = 1 minut. 3 + 1 + 1 = 5 minut."
+  },
+  {
+    "id": "w8_q189",
+    "worldId": 8,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "5 soat − 1 soat 25 minut = ?",
+    "options": [
+      "3 soat 35 minut",
+      "4 soat 25 minut",
+      "3 soat 25 minut",
+      "4 soat 35 minut"
+    ],
+    "answer": "3 soat 35 minut",
+    "hints": [
+      "60 minut = 1 soat, 60 sekund = 1 minut.",
+      "Qo‘shishda 60 dan oshsa, 1 katta birlikka o‘tkazing.",
+      "Ayirishda 1 soatni 60 minutga maydalab oling."
+    ],
+    "explanation": "4 soat 60 minut − 1 soat 25 minut = 3 soat 35 minut."
+  },
+  {
+    "id": "w8_q190",
+    "worldId": 8,
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "150 sekund necha minut va necha sekund?",
+    "options": [
+      "2 minut 30 sekund",
+      "2 minut 50 sekund",
+      "1 minut 90 sekund",
+      "3 minut"
+    ],
+    "answer": "2 minut 30 sekund",
+    "hints": [
+      "60 minut = 1 soat, 60 sekund = 1 minut.",
+      "Qo‘shishda 60 dan oshsa, 1 katta birlikka o‘tkazing.",
+      "Ayirishda 1 soatni 60 minutga maydalab oling."
+    ],
+    "explanation": "150 = 120 + 30 = 2 minut 30 sekund."
+  },
+  {
+    "id": "w9_q191",
+    "worldId": 9,
+    "category": "Soatni o‘qish",
+    "type": "read-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Chempionat sinovi: Soatdagi vaqtni raqamli shaklda yozing:",
+    "clock": {
+      "hours": 3,
+      "minutes": 0
+    },
+    "answer": "03:00",
+    "hints": [
+      "Kalta strelka soatni, uzun strelka minutni ko‘rsatadi.",
+      "Uzun strelka raqamini 5 ga ko‘paytiring.",
+      "03:00 ko‘rinishida yozing."
+    ],
+    "explanation": "Soatda 03:00 ko‘rsatilgan."
+  },
+  {
+    "id": "w9_q192",
+    "worldId": 9,
+    "category": "Soatni o‘qish",
+    "type": "read-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Chempionat sinovi: Soatdagi vaqtni raqamli shaklda yozing:",
+    "clock": {
+      "hours": 6,
+      "minutes": 30
+    },
+    "answer": "06:30",
+    "hints": [
+      "Kalta strelka soatni, uzun strelka minutni ko‘rsatadi.",
+      "Uzun strelka raqamini 5 ga ko‘paytiring.",
+      "06:30 ko‘rinishida yozing."
+    ],
+    "explanation": "Soatda 06:30 ko‘rsatilgan."
+  },
+  {
+    "id": "w9_q193",
+    "worldId": 9,
+    "category": "Soatni o‘qish",
+    "type": "read-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Chempionat sinovi: Soatdagi vaqtni raqamli shaklda yozing:",
+    "clock": {
+      "hours": 9,
+      "minutes": 15
+    },
+    "answer": "09:15",
+    "hints": [
+      "Kalta strelka soatni, uzun strelka minutni ko‘rsatadi.",
+      "Uzun strelka raqamini 5 ga ko‘paytiring.",
+      "09:15 ko‘rinishida yozing."
+    ],
+    "explanation": "Soatda 09:15 ko‘rsatilgan."
+  },
+  {
+    "id": "w9_q194",
+    "worldId": 9,
+    "category": "Soatni o‘qish",
+    "type": "read-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Chempionat sinovi: Soatdagi vaqtni raqamli shaklda yozing:",
+    "clock": {
+      "hours": 11,
+      "minutes": 45
+    },
+    "answer": "11:45",
+    "hints": [
+      "Kalta strelka soatni, uzun strelka minutni ko‘rsatadi.",
+      "Uzun strelka raqamini 5 ga ko‘paytiring.",
+      "11:45 ko‘rinishida yozing."
+    ],
+    "explanation": "Soatda 11:45 ko‘rsatilgan."
+  },
+  {
+    "id": "w9_q195",
+    "worldId": 9,
+    "category": "Soatni o‘qish",
+    "type": "read-clock",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Chempionat sinovi: Soatdagi vaqtni raqamli shaklda yozing:",
+    "clock": {
+      "hours": 4,
+      "minutes": 20
+    },
+    "answer": "04:20",
+    "hints": [
+      "Kalta strelka soatni, uzun strelka minutni ko‘rsatadi.",
+      "Uzun strelka raqamini 5 ga ko‘paytiring.",
+      "04:20 ko‘rinishida yozing."
+    ],
+    "explanation": "Soatda 04:20 ko‘rsatilgan."
+  },
+  {
+    "id": "w9_q196",
+    "worldId": 9,
+    "category": "Birliklarni aylantirish",
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "3 soat necha minutga teng?",
+    "expectedUnit": "minut",
+    "answerValue": 180,
+    "answerUnit": "minut",
+    "hints": [
+      "1 soat=60 min, 1 min=60 sek, 1 sutka=24 soat, 1 hafta=7 kun, 1 yil=12 oy.",
+      "Ko‘paytirish yoki bo‘lishni to‘g‘ri bajaring.",
+      "Birlik: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 180 minut."
+  },
+  {
+    "id": "w9_q197",
+    "worldId": 9,
+    "category": "Birliklarni aylantirish",
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "4 minut necha sekundga teng?",
+    "expectedUnit": "sekund",
+    "answerValue": 240,
+    "answerUnit": "sekund",
+    "hints": [
+      "1 soat=60 min, 1 min=60 sek, 1 sutka=24 soat, 1 hafta=7 kun, 1 yil=12 oy.",
+      "Ko‘paytirish yoki bo‘lishni to‘g‘ri bajaring.",
+      "Birlik: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 240 sekund."
+  },
+  {
+    "id": "w9_q198",
+    "worldId": 9,
+    "category": "Birliklarni aylantirish",
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "2 sutka necha soatga teng?",
+    "expectedUnit": "soat",
+    "answerValue": 48,
+    "answerUnit": "soat",
+    "hints": [
+      "1 soat=60 min, 1 min=60 sek, 1 sutka=24 soat, 1 hafta=7 kun, 1 yil=12 oy.",
+      "Ko‘paytirish yoki bo‘lishni to‘g‘ri bajaring.",
+      "Birlik: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 48 soat."
+  },
+  {
+    "id": "w9_q199",
+    "worldId": 9,
+    "category": "Birliklarni aylantirish",
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "3 hafta necha kunga teng?",
+    "expectedUnit": "kun",
+    "answerValue": 21,
+    "answerUnit": "kun",
+    "hints": [
+      "1 soat=60 min, 1 min=60 sek, 1 sutka=24 soat, 1 hafta=7 kun, 1 yil=12 oy.",
+      "Ko‘paytirish yoki bo‘lishni to‘g‘ri bajaring.",
+      "Birlik: kun."
+    ],
+    "explanation": "To‘g‘ri javob: 21 kun."
+  },
+  {
+    "id": "w9_q200",
+    "worldId": 9,
+    "category": "Birliklarni aylantirish",
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "36 oy necha yilga teng?",
+    "expectedUnit": "yil",
+    "answerValue": 3,
+    "answerUnit": "yil",
+    "hints": [
+      "1 soat=60 min, 1 min=60 sek, 1 sutka=24 soat, 1 hafta=7 kun, 1 yil=12 oy.",
+      "Ko‘paytirish yoki bo‘lishni to‘g‘ri bajaring.",
+      "Birlik: yil."
+    ],
+    "explanation": "To‘g‘ri javob: 3 yil."
+  },
+  {
+    "id": "w9_q201",
+    "worldId": 9,
+    "category": "Kalendar",
+    "type": "choice",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2028-yil kabisa yili bo‘ladimi?",
+    "options": [
+      "Ha, 366 kun",
+      "Yo‘q, 365 kun",
+      "Faqat 360 kun",
+      "Aniqlab bo‘lmaydi"
+    ],
+    "answer": "Ha, 366 kun",
+    "hints": [
+      "Kalendar qoidalarini eslang.",
+      "1 hafta = 7 kun, 1 yil = 12 oy.",
+      "Kabisa yili 4 ga bo‘linadi."
+    ],
+    "explanation": "2028 ÷ 4 = 507, demak 2028-yil kabisa yili (366 kun)."
+  },
+  {
+    "id": "w9_q202",
+    "worldId": 9,
+    "category": "Kalendar",
+    "type": "choice",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Fevral oyi oddiy yilda necha kun bo‘ladi?",
+    "options": [
+      "28 kun",
+      "29 kun",
+      "30 kun",
+      "31 kun"
+    ],
+    "answer": "28 kun",
+    "hints": [
+      "Kalendar qoidalarini eslang.",
+      "1 hafta = 7 kun, 1 yil = 12 oy.",
+      "Kabisa yili 4 ga bo‘linadi."
+    ],
+    "explanation": "Oddiy yilda Fevral 28 kun."
+  },
+  {
+    "id": "w9_q203",
+    "worldId": 9,
+    "category": "Kalendar",
+    "type": "choice",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Noyabr oyida nechta kun bor?",
+    "options": [
+      "30 kun",
+      "31 kun",
+      "28 kun",
+      "29 kun"
+    ],
+    "answer": "30 kun",
+    "hints": [
+      "Kalendar qoidalarini eslang.",
+      "1 hafta = 7 kun, 1 yil = 12 oy.",
+      "Kabisa yili 4 ga bo‘linadi."
+    ],
+    "explanation": "Noyabr 30 kundan iborat."
+  },
+  {
+    "id": "w9_q204",
+    "worldId": 9,
+    "category": "Kalendar",
+    "type": "choice",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Bugun Payshanba bo‘lsa, 7 kundan keyin qaysi kun bo‘ladi?",
+    "options": [
+      "Payshanba",
+      "Juma",
+      "Chorshanba",
+      "Shanba"
+    ],
+    "answer": "Payshanba",
+    "hints": [
+      "Kalendar qoidalarini eslang.",
+      "1 hafta = 7 kun, 1 yil = 12 oy.",
+      "Kabisa yili 4 ga bo‘linadi."
+    ],
+    "explanation": "7 kun = 1 hafta, demak yana Payshanba."
+  },
+  {
+    "id": "w9_q205",
+    "worldId": 9,
+    "category": "Kalendar",
+    "type": "choice",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "Qaysi oylar Bahor fasliga kiradi?",
+    "options": [
+      "Mart, Aprel, May",
+      "Iyun, Iyul, Avgust",
+      "Sentabr, Oktabr, Noyabr",
+      "Dekabr, Yanvar, Fevral"
+    ],
+    "answer": "Mart, Aprel, May",
+    "hints": [
+      "Kalendar qoidalarini eslang.",
+      "1 hafta = 7 kun, 1 yil = 12 oy.",
+      "Kabisa yili 4 ga bo‘linadi."
+    ],
+    "explanation": "Bahor oylari — Mart, Aprel, May."
+  },
+  {
+    "id": "w9_q206",
+    "worldId": 9,
+    "category": "Vaqt oralig‘i",
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Dars 08:15 da boshlanib 09:00 da tugadi. Necha minut davom etdi?",
+    "startTime": "08:15",
+    "endTime": "09:00",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Avval to‘liq soatgacha hisoblang.",
+      "Keyin qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "08:15 dan 09:00 gacha 45 minut."
+  },
+  {
+    "id": "w9_q207",
+    "worldId": 9,
+    "category": "Vaqt oralig‘i",
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Musiqa to‘garagi 10:40 dan 11:25 gacha bo‘ldi. Necha minut davom etdi?",
+    "startTime": "10:40",
+    "endTime": "11:25",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Avval to‘liq soatgacha hisoblang.",
+      "Keyin qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "10:40 dan 11:25 gacha 45 minut."
+  },
+  {
+    "id": "w9_q208",
+    "worldId": 9,
+    "category": "Vaqt oralig‘i",
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "O‘yin 14:20 da boshlanib 15:50 da tugadi. Necha minut davom etdi?",
+    "startTime": "14:20",
+    "endTime": "15:50",
+    "answerValue": 90,
+    "answerUnit": "minut",
+    "hints": [
+      "Avval to‘liq soatgacha hisoblang.",
+      "Keyin qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "14:20 dan 15:50 gacha 90 minut."
+  },
+  {
+    "id": "w9_q209",
+    "worldId": 9,
+    "category": "Vaqt oralig‘i",
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Velosiped sayri 16:45 dan 17:30 gacha davom etdi. Necha minut?",
+    "startTime": "16:45",
+    "endTime": "17:30",
+    "answerValue": 45,
+    "answerUnit": "minut",
+    "hints": [
+      "Avval to‘liq soatgacha hisoblang.",
+      "Keyin qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "16:45 dan 17:30 gacha 45 minut."
+  },
+  {
+    "id": "w9_q210",
+    "worldId": 9,
+    "category": "Vaqt oralig‘i",
+    "type": "interval",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "Imtihon 09:10 da boshlanib 10:05 da tugadi. Necha minut davom etdi?",
+    "startTime": "09:10",
+    "endTime": "10:05",
+    "answerValue": 55,
+    "answerUnit": "minut",
+    "hints": [
+      "Avval to‘liq soatgacha hisoblang.",
+      "Keyin qolgan minutlarni qo‘shing.",
+      "Vaqt chizig‘idan foydalaning."
+    ],
+    "explanation": "09:10 dan 10:05 gacha 55 minut."
+  },
+  {
+    "id": "w9_q211",
+    "worldId": 9,
+    "category": "Hayotiy masala",
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "Dilshod 08:20 da maktabga chiqdi. Yo‘lga 25 minut ketdi. U maktabga soat nechada yetib bordi?",
+    "options": [
+      "08:45",
+      "08:35",
+      "08:55",
+      "09:05"
+    ],
+    "answer": "08:45",
+    "hints": [
+      "Masalani bosqichma-bosqich yeching.",
+      "60 minut = 1 soat ekanligini unutmang.",
+      "Vaqt chizig‘ida tasavvur qiling."
+    ],
+    "explanation": "08:20 + 25 minut = 08:45."
+  },
+  {
+    "id": "w9_q212",
+    "worldId": 9,
+    "category": "Hayotiy masala",
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "Samolyot 11:40 da uchdi va 1 soat 30 minut parvoz qildi. U soat nechada qo‘ndi?",
+    "options": [
+      "13:10",
+      "12:70",
+      "13:00",
+      "12:50"
+    ],
+    "answer": "13:10",
+    "hints": [
+      "Masalani bosqichma-bosqich yeching.",
+      "60 minut = 1 soat ekanligini unutmang.",
+      "Vaqt chizig‘ida tasavvur qiling."
+    ],
+    "explanation": "11:40 + 1 soat = 12:40; 12:40 + 30 min = 13:10."
+  },
+  {
+    "id": "w9_q213",
+    "worldId": 9,
+    "category": "Hayotiy masala",
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "Anvar 1 soatda 6 ta masala yechdi. U har bir masalaga necha minut sarfladi?",
+    "options": [
+      "10 minut",
+      "6 minut",
+      "15 minut",
+      "12 minut"
+    ],
+    "answer": "10 minut",
+    "hints": [
+      "Masalani bosqichma-bosqich yeching.",
+      "60 minut = 1 soat ekanligini unutmang.",
+      "Vaqt chizig‘ida tasavvur qiling."
+    ],
+    "explanation": "1 soat = 60 minut. 60 ÷ 6 = 10 minut."
+  },
+  {
+    "id": "w9_q214",
+    "worldId": 9,
+    "category": "Hayotiy masala",
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "Kutubxona soat 09:00 da ochilib 18:00 da yopiladi. U bir kunda necha soat ishlaydi?",
+    "options": [
+      "9 soat",
+      "8 soat",
+      "10 soat",
+      "7 soat"
+    ],
+    "answer": "9 soat",
+    "hints": [
+      "Masalani bosqichma-bosqich yeching.",
+      "60 minut = 1 soat ekanligini unutmang.",
+      "Vaqt chizig‘ida tasavvur qiling."
+    ],
+    "explanation": "18 − 9 = 9 soat."
+  },
+  {
+    "id": "w9_q215",
+    "worldId": 9,
+    "category": "Hayotiy masala",
+    "type": "choice",
+    "difficulty": 3,
+    "points": 25,
+    "prompt": "Madina 19:50 da kitob o‘qishni boshlab, 40 minut o‘qidi. U soat nechada tugatdi?",
+    "options": [
+      "20:30",
+      "20:20",
+      "20:40",
+      "19:90"
+    ],
+    "answer": "20:30",
+    "hints": [
+      "Masalani bosqichma-bosqich yeching.",
+      "60 minut = 1 soat ekanligini unutmang.",
+      "Vaqt chizig‘ida tasavvur qiling."
+    ],
+    "explanation": "19:50 + 10 min = 20:00, yana + 30 min = 20:30."
+  },
+  {
+    "id": "w9_q216",
+    "worldId": 9,
+    "category": "Kun tartibi",
+    "type": "schedule",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "1-kun tartibi: Faoliyatlarni vaqtiga qarab joylashtiring:",
+    "slots": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "items": [
+      {
+        "label": "07:15 — Nonushta",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "13:00 — Tushlik",
+        "slot": "Tush"
+      },
+      {
+        "label": "18:30 — Sport",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "22:00 — Uyqu",
+        "slot": "Tun"
+      }
+    ],
+    "answer": [
+      {
+        "label": "07:15 — Nonushta",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "13:00 — Tushlik",
+        "slot": "Tush"
+      },
+      {
+        "label": "18:30 — Sport",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "22:00 — Uyqu",
+        "slot": "Tun"
+      }
+    ],
+    "hints": [
+      "Soatlarga qarab kun qismini aniqlang.",
+      "Ertalab 06–11, Tush 12–17, Kechqurun 18–21, Tun 22–05.",
+      "Har bir kartochkani mos qismga qo‘ying."
+    ],
+    "explanation": "Kun tartibi mukammal rejalashtirildi!"
+  },
+  {
+    "id": "w9_q217",
+    "worldId": 9,
+    "category": "Kun tartibi",
+    "type": "schedule",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "2-kun tartibi: O‘quvchining kunini to‘g‘ri tartiblang:",
+    "slots": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "items": [
+      {
+        "label": "Maktabga tayyorgarlik (07:30)",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "Tanaffus va tushlik (12:45)",
+        "slot": "Tush"
+      },
+      {
+        "label": "Uy vazifasini yakunlash (19:00)",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "Tungi dam olish (23:00)",
+        "slot": "Tun"
+      }
+    ],
+    "answer": [
+      {
+        "label": "Maktabga tayyorgarlik (07:30)",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "Tanaffus va tushlik (12:45)",
+        "slot": "Tush"
+      },
+      {
+        "label": "Uy vazifasini yakunlash (19:00)",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "Tungi dam olish (23:00)",
+        "slot": "Tun"
+      }
+    ],
+    "hints": [
+      "Soatlarga qarab kun qismini aniqlang.",
+      "Ertalab 06–11, Tush 12–17, Kechqurun 18–21, Tun 22–05.",
+      "Har bir kartochkani mos qismga qo‘ying."
+    ],
+    "explanation": "Kun tartibi mukammal rejalashtirildi!"
+  },
+  {
+    "id": "w9_q218",
+    "worldId": 9,
+    "category": "Kun tartibi",
+    "type": "schedule",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "3-kun tartibi: Dam olish kuni rejasini tuzing:",
+    "slots": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "items": [
+      {
+        "label": "08:30 — Yugurish",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "14:00 — Bog‘da sayr",
+        "slot": "Tush"
+      },
+      {
+        "label": "20:00 — Oila davrasi",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "22:30 — Uxlash",
+        "slot": "Tun"
+      }
+    ],
+    "answer": [
+      {
+        "label": "08:30 — Yugurish",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "14:00 — Bog‘da sayr",
+        "slot": "Tush"
+      },
+      {
+        "label": "20:00 — Oila davrasi",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "22:30 — Uxlash",
+        "slot": "Tun"
+      }
+    ],
+    "hints": [
+      "Soatlarga qarab kun qismini aniqlang.",
+      "Ertalab 06–11, Tush 12–17, Kechqurun 18–21, Tun 22–05.",
+      "Har bir kartochkani mos qismga qo‘ying."
+    ],
+    "explanation": "Kun tartibi mukammal rejalashtirildi!"
+  },
+  {
+    "id": "w9_q219",
+    "worldId": 9,
+    "category": "Kun tartibi",
+    "type": "schedule",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "4-kun tartibi: Vaqt oralig‘iga mos faoliyatlarni qo‘ying:",
+    "slots": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "items": [
+      {
+        "label": "06:45 — Uyg‘onish",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "15:00 — To‘garak",
+        "slot": "Tush"
+      },
+      {
+        "label": "19:30 — Kitob o‘qish",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "00:00 — Yarim tun",
+        "slot": "Tun"
+      }
+    ],
+    "answer": [
+      {
+        "label": "06:45 — Uyg‘onish",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "15:00 — To‘garak",
+        "slot": "Tush"
+      },
+      {
+        "label": "19:30 — Kitob o‘qish",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "00:00 — Yarim tun",
+        "slot": "Tun"
+      }
+    ],
+    "hints": [
+      "Soatlarga qarab kun qismini aniqlang.",
+      "Ertalab 06–11, Tush 12–17, Kechqurun 18–21, Tun 22–05.",
+      "Har bir kartochkani mos qismga qo‘ying."
+    ],
+    "explanation": "Kun tartibi mukammal rejalashtirildi!"
+  },
+  {
+    "id": "w9_q220",
+    "worldId": 9,
+    "category": "Kun tartibi",
+    "type": "schedule",
+    "difficulty": 2,
+    "points": 15,
+    "prompt": "5-kun tartibi: Sayohat kuni rejasini joylashtiring:",
+    "slots": [
+      "Ertalab",
+      "Tush",
+      "Kechqurun",
+      "Tun"
+    ],
+    "items": [
+      {
+        "label": "08:00 — Yo‘lga chiqish",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "13:30 — Muzey tomoshasi",
+        "slot": "Tush"
+      },
+      {
+        "label": "18:45 — Uyga qaytish",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "22:15 — Uyquga ketish",
+        "slot": "Tun"
+      }
+    ],
+    "answer": [
+      {
+        "label": "08:00 — Yo‘lga chiqish",
+        "slot": "Ertalab"
+      },
+      {
+        "label": "13:30 — Muzey tomoshasi",
+        "slot": "Tush"
+      },
+      {
+        "label": "18:45 — Uyga qaytish",
+        "slot": "Kechqurun"
+      },
+      {
+        "label": "22:15 — Uyquga ketish",
+        "slot": "Tun"
+      }
+    ],
+    "hints": [
+      "Soatlarga qarab kun qismini aniqlang.",
+      "Ertalab 06–11, Tush 12–17, Kechqurun 18–21, Tun 22–05.",
+      "Har bir kartochkani mos qismga qo‘ying."
+    ],
+    "explanation": "Kun tartibi mukammal rejalashtirildi!"
+  },
+  {
+    "id": "w3_q221",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "4 soat 10 minut necha minut?",
+    "expectedUnit": "minut",
+    "answerValue": 250,
+    "answerUnit": "minut",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 250 minut."
+  },
+  {
+    "id": "w3_q222",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "180 minut necha soat?",
+    "expectedUnit": "soat",
+    "answerValue": 3,
+    "answerUnit": "soat",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 3 soat."
+  },
+  {
+    "id": "w3_q223",
+    "worldId": 3,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "600 minut necha soat?",
+    "expectedUnit": "soat",
+    "answerValue": 10,
+    "answerUnit": "soat",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 10 soat."
+  },
+  {
+    "id": "w4_q224",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "4 minut 20 sekund necha sekund?",
+    "expectedUnit": "sekund",
+    "answerValue": 260,
+    "answerUnit": "sekund",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 260 sekund."
+  },
+  {
+    "id": "w4_q225",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "300 sekund necha minut?",
+    "expectedUnit": "minut",
+    "answerValue": 5,
+    "answerUnit": "minut",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 5 minut."
+  },
+  {
+    "id": "w4_q226",
+    "worldId": 4,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "420 sekund necha minut?",
+    "expectedUnit": "minut",
+    "answerValue": 7,
+    "answerUnit": "minut",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 7 minut."
+  },
+  {
+    "id": "w5_q227",
+    "worldId": 5,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "120 soat necha sutka?",
+    "expectedUnit": "sutka",
+    "answerValue": 5,
+    "answerUnit": "sutka",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: sutka."
+    ],
+    "explanation": "To‘g‘ri javob: 5 sutka."
+  },
+  {
+    "id": "w5_q228",
+    "worldId": 5,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "5 sutka necha soat?",
+    "expectedUnit": "soat",
+    "answerValue": 120,
+    "answerUnit": "soat",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 120 soat."
+  },
+  {
+    "id": "w6_q229",
+    "worldId": 6,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "5 hafta necha kun?",
+    "expectedUnit": "kun",
+    "answerValue": 35,
+    "answerUnit": "kun",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: kun."
+    ],
+    "explanation": "To‘g‘ri javob: 35 kun."
+  },
+  {
+    "id": "w6_q230",
+    "worldId": 6,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "49 kun necha hafta?",
+    "expectedUnit": "hafta",
+    "answerValue": 7,
+    "answerUnit": "hafta",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: hafta."
+    ],
+    "explanation": "To‘g‘ri javob: 7 hafta."
+  },
+  {
+    "id": "w7_q231",
+    "worldId": 7,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "5 yil necha oy?",
+    "expectedUnit": "oy",
+    "answerValue": 60,
+    "answerUnit": "oy",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: oy."
+    ],
+    "explanation": "To‘g‘ri javob: 60 oy."
+  },
+  {
+    "id": "w7_q232",
+    "worldId": 7,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "60 oy necha yil?",
+    "expectedUnit": "yil",
+    "answerValue": 5,
+    "answerUnit": "yil",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: yil."
+    ],
+    "explanation": "To‘g‘ri javob: 5 yil."
+  },
+  {
+    "id": "w8_q233",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "10 soat necha minut?",
+    "expectedUnit": "minut",
+    "answerValue": 600,
+    "answerUnit": "minut",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 600 minut."
+  },
+  {
+    "id": "w8_q234",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "10 minut necha sekund?",
+    "expectedUnit": "sekund",
+    "answerValue": 600,
+    "answerUnit": "sekund",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: sekund."
+    ],
+    "explanation": "To‘g‘ri javob: 600 sekund."
+  },
+  {
+    "id": "w8_q235",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "2 soat 45 minut necha minut?",
+    "expectedUnit": "minut",
+    "answerValue": 165,
+    "answerUnit": "minut",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 165 minut."
+  },
+  {
+    "id": "w8_q236",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "540 sekund necha minut?",
+    "expectedUnit": "minut",
+    "answerValue": 9,
+    "answerUnit": "minut",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: minut."
+    ],
+    "explanation": "To‘g‘ri javob: 9 minut."
+  },
+  {
+    "id": "w8_q237",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "360 minut necha soat?",
+    "expectedUnit": "soat",
+    "answerValue": 6,
+    "answerUnit": "soat",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 6 soat."
+  },
+  {
+    "id": "w8_q238",
+    "worldId": 8,
+    "type": "convert",
+    "difficulty": 3,
+    "points": 20,
+    "prompt": "1 hafta 2 kun necha soat? (9 × 24)",
+    "expectedUnit": "soat",
+    "answerValue": 216,
+    "answerUnit": "soat",
+    "hints": [
+      "Asosiy vaqt birliklari jadvalini eslang.",
+      "Ko‘paytirish yoki bo‘lishni tekshiring.",
+      "Javob birligi: soat."
+    ],
+    "explanation": "To‘g‘ri javob: 216 soat."
+  }
+]

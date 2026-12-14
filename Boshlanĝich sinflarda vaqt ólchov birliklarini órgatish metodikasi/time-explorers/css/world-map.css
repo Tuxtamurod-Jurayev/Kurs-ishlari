@@ -1,0 +1,91 @@
+.worlds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.world-card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.world-card:not(.world-card--locked):hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.world-card--locked {
+  opacity: 0.72;
+  filter: grayscale(0.35);
+}
+
+.world-card__banner {
+  padding: 20px;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.world-card__num {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.24);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+}
+
+.world-card__icon {
+  font-size: 2rem;
+}
+
+.world-card__body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.world-card__title {
+  font-size: 1.25rem;
+}
+
+.world-card__subtitle {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.world-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.world-card__stars {
+  color: var(--color-yellow);
+  display: flex;
+  gap: 4px;
+}
+
+.world-card__actions {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.world-card__actions .btn {
+  flex: 1;
+}

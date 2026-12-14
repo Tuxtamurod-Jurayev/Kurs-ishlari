@@ -1,0 +1,49 @@
+@keyframes popIn {
+  0% { transform: translateY(6px); opacity: 0.85; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes bounceSoft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes shakeWrong {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes starSpin {
+  0% { transform: scale(0.4) rotate(-25deg); opacity: 0; }
+  60% { transform: scale(1.18) rotate(8deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes mergePulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.12); background: #DCFCE7; }
+  100% { transform: scale(1); }
+}
+
+body:not(.no-animations) .view.active {
+  animation: popIn 0.24s ease-out;
+}
+
+body:not(.no-animations) .anim-bounce {
+  animation: bounceSoft 0.45s ease;
+}
+
+body:not(.no-animations) .anim-shake {
+  animation: shakeWrong 0.4s ease;
+}
+
+body:not(.no-animations) .anim-star {
+  animation: starSpin 0.5s ease-out;
+}
+
+body:not(.no-animations) .anim-merge {
+  animation: mergePulse 0.6s ease;
+}

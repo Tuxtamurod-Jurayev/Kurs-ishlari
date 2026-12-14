@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4361EE">
+  <meta name="description" content="«Vaqt sayohatchilari» — boshlang‘ich sinf (1–4-sinf) o‘quvchilari uchun vaqt o‘lchov birliklarini o‘rgatuvchi interaktiv matematik o‘yin.">
+  <title>Vaqt sayohatchilari — Interaktiv matematik o‘yin</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg">
+  <link rel="apple-touch-icon" href="assets/icons/icon.svg">
+
+  <!-- Google Fonts: Nunito, Poppins, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Free -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/world-map.css">
+  <link rel="stylesheet" href="css/gameplay.css">
+  <link rel="stylesheet" href="css/clock.css">
+  <link rel="stylesheet" href="css/calendar.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <link rel="stylesheet" href="css/mini-games.css">
+  <link rel="stylesheet" href="css/rewards.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Persistent Top Bar (hidden or compact on home) -->
+    <header id="top-bar" class="top-bar" aria-label="Asosiy boshqaruv paneli">
+      <div class="top-bar__left">
+        <button id="btn-back" class="btn-icon btn-back" type="button" aria-label="Orqaga qaytish" title="Orqaga">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <a href="#home" class="brand-mini" aria-label="Bosh sahifa">
+          <span class="brand-mini__icon"><i class="fa-solid fa-clock"></i></span>
+          <span class="brand-mini__text">Vaqt sayohatchilari</span>
+        </a>
+      </div>
+
+      <div class="top-bar__center" id="top-bar-context">
+        <span id="context-title" class="context-title">Bosh sahifa</span>
+        <span id="context-badge" class="context-badge hidden">1-bosqich</span>
+      </div>
+
+      <div class="top-bar__right">
+        <div class="stat-pill stat-pill--score" title="Umumiy ball">
+          <i class="fa-solid fa-star"></i>
+          <span id="hud-score">0</span>
+        </div>
+        <div class="stat-pill stat-pill--crystals" title="Vaqt kristallari">
+          <i class="fa-solid fa-gem"></i>
+          <span id="hud-crystals">0</span>
+        </div>
+        <button id="btn-sound-toggle" class="btn-icon" type="button" aria-label="Ovozni yoqish yoki o‘chirish" title="Ovoz">
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+        <button id="btn-home-nav" class="btn-icon" type="button" aria-label="Bosh sahifa" title="Bosh sahifa">
+          <i class="fa-solid fa-house"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View Container -->
+    <main id="view-container" class="view-container" tabindex="-1">
+      <div class="loading-screen">
+        <div class="spinner-clock">
+          <i class="fa-solid fa-hourglass-half fa-spin"></i>
+        </div>
+        <p>Vaqt mashinasi ishga tushmoqda...</p>
+      </div>
+    </main>
+
+    <!-- Bottom Mobile Quick Navigation -->
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Tezkor menyu">
+      <button class="bottom-nav__item" data-route="home" type="button">
+        <i class="fa-solid fa-house"></i>
+        <span>Bosh sahifa</span>
+      </button>
+      <button class="bottom-nav__item" data-route="map" type="button">
+        <i class="fa-solid fa-map"></i>
+        <span>Xarita</span>
+      </button>
+      <button class="bottom-nav__item" data-route="mini-games" type="button">
+        <i class="fa-solid fa-gamepad"></i>
+        <span>O‘yinlar</span>
+      </button>
+      <button class="bottom-nav__item" data-route="rewards" type="button">
+        <i class="fa-solid fa-trophy"></i>
+        <span>Yutuqlar</span>
+      </button>
+      <button class="bottom-nav__item" data-route="settings" type="button">
+        <i class="fa-solid fa-gear"></i>
+        <span>Sozlamalar</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Modal Overlay -->
+  <div id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card" id="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-title" class="modal-title">Ma’lumot</h2>
+        <button id="modal-close" class="btn-icon btn-close" type="button" aria-label="Yopish">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Offline Status Indicator -->
+  <div id="offline-banner" class="offline-banner hidden">
+    <i class="fa-solid fa-wifi"></i>
+    <span>Oflayn rejim: barcha natijalar qurilmada saqlanmoqda</span>
+  </div>
+
+  <!-- Application Entry Point -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

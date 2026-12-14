@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1e40af">
+  <meta name="description" content="Faol maktab — sinfdan tashqari ishlarni tashkil etishni o‘rgatuvchi interaktiv ta’limiy o‘yin">
+  <title>Faol maktab — Sinfdan tashqari ishlar simulyatori</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/games.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Menyuni ochish">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="brand">
+          <div class="brand-logo">
+            <i class="fa-solid fa-school-flag"></i>
+          </div>
+          <div class="brand-text">
+            <h1>Faol maktab</h1>
+            <span class="brand-subtitle">Sinfdan tashqari ishlar simulyatori</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-stats">
+        <div class="stat-pill" title="Joriy daraja">
+          <i class="fa-solid fa-graduation-cap text-primary"></i>
+          <div>
+            <small>Daraja</small>
+            <strong id="hudLevel">1 — Yosh tashkilotchi</strong>
+          </div>
+        </div>
+        <div class="stat-pill" title="Umumiy ball">
+          <i class="fa-solid fa-star text-amber"></i>
+          <div>
+            <small>Ball (XP)</small>
+            <strong id="hudScore">0</strong>
+          </div>
+        </div>
+        <div class="stat-pill" title="Bajarilgan topshiriqlar">
+          <i class="fa-solid fa-list-check text-emerald"></i>
+          <div>
+            <small>Topshiriqlar</small>
+            <strong id="hudTasks">0 / 200</strong>
+          </div>
+        </div>
+        <div class="stat-pill offline-pill" id="networkStatusPill" title="Tarmoq holati">
+          <i class="fa-solid fa-wifi"></i>
+          <span id="networkStatusText">Onlayn</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="app-body">
+      <!-- Sidebar Navigation -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header mobile-only">
+          <span>Bo‘limlar</span>
+          <button id="closeSidebarBtn" class="icon-btn" aria-label="Menyuni yopish">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <nav class="nav-menu" aria-label="Asosiy menyu">
+          <button class="nav-item active" data-view="dashboard">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>Maktab xaritasi (8 hudud)</span>
+          </button>
+          <button class="nav-item" data-view="minigames">
+            <i class="fa-solid fa-gamepad"></i>
+            <span>10 ta mini-o‘yin</span>
+          </button>
+          <button class="nav-item" data-view="planner">
+            <i class="fa-solid fa-calendar-days"></i>
+            <span>Tadbirlar rejasi</span>
+          </button>
+          <button class="nav-item" data-view="clubs">
+            <i class="fa-solid fa-people-group"></i>
+            <span>To‘garaklar va O‘quvchilar</span>
+          </button>
+          <button class="nav-item" data-view="achievements">
+            <i class="fa-solid fa-trophy"></i>
+            <span>Yutuqlar va Statistika</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-progress">
+          <div class="progress-head">
+            <span>Umumiy o‘zlashtirish</span>
+            <strong id="sidebarProgressPct">0%</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="sidebarProgressFill" style="width: 0%"></div>
+          </div>
+          <p class="progress-note" id="saveStatusNote">
+            <i class="fa-solid fa-cloud-arrow-up"></i> Avtomatik saqlash faol
+          </p>
+        </div>
+
+        <div class="sidebar-footer">
+          <button id="howToPlayBtn" class="btn btn-outline btn-sm btn-block">
+            <i class="fa-solid fa-circle-question"></i> Qo‘llanma
+          </button>
+          <button id="resetProgressBtn" class="btn btn-danger-outline btn-sm btn-block">
+            <i class="fa-solid fa-rotate-left"></i> Natijani yangilash
+          </button>
+        </div>
+      </aside>
+
+      <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+      <!-- Main Content Area -->
+      <main class="main-content" id="mainContent">
+        <!-- View 1: Dashboard / 8 Zones Map -->
+        <section class="view active" id="view-dashboard">
+          <div class="view-header">
+            <div>
+              <h2>Maktab xaritasi — 8 ta asosiy hudud</h2>
+              <p>Har bir hududda sinfdan tashqari ishlarni boshqarish bo‘yicha amaliy topshiriqlar va pedagogik vaziyatlar jamlangan.</p>
+            </div>
+            <button id="quickRandomTaskBtn" class="btn btn-primary">
+              <i class="fa-solid fa-bolt"></i> Tezkor topshiriq
+            </button>
+          </div>
+
+          <div class="zones-grid" id="zonesGrid">
+            <!-- Rendered dynamically by ui.js -->
+          </div>
+        </section>
+
+        <!-- View 2: 10 Mini-Games -->
+        <section class="view" id="view-minigames">
+          <div class="view-header">
+            <div>
+              <h2>10 ta interaktiv mini-o‘yin</h2>
+              <p>Rejalashtirish, to‘garaklarga joylashtirish, vazifa taqsimoti va pedagogik qarorlar bo‘yicha amaliy mashg‘ulotlar.</p>
+            </div>
+          </div>
+
+          <div class="minigames-grid" id="minigamesGrid">
+            <!-- Rendered dynamically by ui.js -->
+          </div>
+        </section>
+
+        <!-- View 3: Event Planner -->
+        <section class="view" id="view-planner">
+          <div class="view-header">
+            <div>
+              <h2>Tadbirlar va vazifalar rejasi</h2>
+              <p>Maktab tadbirlarini rejalashtiring, mas’ullarni biriktiring va ijro holatini kuzating.</p>
+            </div>
+            <button id="createEventBtn" class="btn btn-primary">
+              <i class="fa-solid fa-plus"></i> Yangi tadbir qo‘shish
+            </button>
+          </div>
+
+          <div class="planner-layout">
+            <div class="card">
+              <div class="card-header">
+                <h3><i class="fa-solid fa-calendar-check"></i> Rejalashtirilgan tadbirlar</h3>
+                <span class="badge badge-primary" id="plannerCountBadge">0 ta tadbir</span>
+              </div>
+              <div class="card-body" id="plannerEventsList">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3><i class="fa-solid fa-clipboard-list"></i> Tadbir yaratish / tahrirlash</h3>
+              </div>
+              <div class="card-body">
+                <form id="eventForm" class="stack-form">
+                  <div class="form-group">
+                    <label for="eventTitleInput">Tadbir nomi</label>
+                    <input type="text" id="eventTitleInput" placeholder="Masalan: Kitobxonlik haftaligi" required maxlength="80">
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="eventZoneSelect">Hudud</label>
+                      <select id="eventZoneSelect" required></select>
+                    </div>
+                    <div class="form-group">
+                      <label for="eventDateInput">Sana</label>
+                      <input type="date" id="eventDateInput" required>
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="eventLeadSelect">Mas’ul o‘quvchi / sardor</label>
+                      <select id="eventLeadSelect" required></select>
+                    </div>
+                    <div class="form-group">
+                      <label for="eventPrioritySelect">Muhimlik darajasi</label>
+                      <select id="eventPrioritySelect">
+                        <option value="Yuqori">Yuqori</option>
+                        <option value="O‘rta" selected>O‘rta</option>
+                        <option value="Oddiy">Oddiy</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="eventGoalInput">Pedagogik maqsad</label>
+                    <textarea id="eventGoalInput" rows="2" placeholder="O‘quvchilarda qanday ko‘nikma shakllanadi?" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-success btn-block">
+                    <i class="fa-solid fa-floppy-disk"></i> Tadbirni saqlash (+15 XP)
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- View 4: Clubs & Students -->
+        <section class="view" id="view-clubs">
+          <div class="view-header">
+            <div>
+              <h2>To‘garaklar va O‘quvchilar taqsimoti</h2>
+              <p>O‘quvchilarni qiziqishi va qobiliyatiga mos to‘garaklarga joylashtiring va moslik ballini oshiring.</p>
+            </div>
+            <button id="evaluateClubsBtn" class="btn btn-success">
+              <i class="fa-solid fa-check-double"></i> Taqsimotni baholash
+            </button>
+          </div>
+
+          <div class="clubs-summary" id="clubsSummary"></div>
+          <div class="clubs-workspace">
+            <div class="card">
+              <div class="card-header">
+                <h3><i class="fa-solid fa-user-graduate"></i> O‘quvchilar ro‘yxati</h3>
+              </div>
+              <div class="card-body students-list" id="studentsPoolList"></div>
+            </div>
+            <div class="clubs-grid" id="clubsGrid"></div>
+          </div>
+        </section>
+
+        <!-- View 5: Achievements & Statistics -->
+        <section class="view" id="view-achievements">
+          <div class="view-header">
+            <div>
+              <h2>Yutuqlar, mukofotlar va statistika</h2>
+              <p>Pedagogik faoliyatingiz natijalari, qo‘lga kiritilgan medallar va hududlar bo‘yicha o‘zlashtirish.</p>
+            </div>
+          </div>
+
+          <div class="stats-overview-grid" id="statsOverviewGrid"></div>
+
+          <h3 class="section-title"><i class="fa-solid fa-medal"></i> Mukofotlar va nishonlar</h3>
+          <div class="badges-grid" id="badgesGrid"></div>
+
+          <h3 class="section-title"><i class="fa-solid fa-clock-rotate-left"></i> So‘nggi faoliyat tarixi (IndexedDB)</h3>
+          <div class="card">
+            <div class="card-body" id="historyLogList"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Interactive Game / Task Modal -->
+  <div class="modal-overlay" id="gameModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="modal-badge" id="modalCategoryBadge">Hudud</span>
+          <h3 id="modalTitle">Topshiriq</h3>
+        </div>
+        <button id="closeModalBtn" class="icon-btn" aria-label="Yopish">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Dynamic task or mini-game content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Scripts in strict dependency order -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/data/students.js"></script>
+  <script defer src="js/data/tasks-core.js"></script>
+  <script defer src="js/data/tasks-extra.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/games/engines-planning.js"></script>
+  <script defer src="js/games/engines-pedagogy.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

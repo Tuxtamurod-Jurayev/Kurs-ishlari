@@ -1,0 +1,126 @@
+.clock-widget {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.analog-clock {
+  width: min(290px, 78vw);
+  height: min(290px, 78vw);
+  position: relative;
+  touch-action: none;
+  user-select: none;
+}
+
+.analog-clock svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.clock-face {
+  fill: #FFFFFF;
+  stroke: var(--color-primary);
+  stroke-width: 8;
+  filter: drop-shadow(0 8px 20px rgba(67, 97, 238, 0.16));
+}
+
+.clock-number {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 20px;
+  fill: var(--color-text);
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+
+.clock-hand {
+  stroke-linecap: round;
+  transition: transform 0.08s linear;
+}
+
+.clock-hand--interactive {
+  cursor: grab;
+}
+
+.clock-hand--interactive:active {
+  cursor: grabbing;
+}
+
+.clock-controls-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.digital-clock-box {
+  background: #1E293B;
+  color: #38BDF8;
+  font-family: 'Courier New', monospace;
+  font-size: 2.2rem;
+  font-weight: 800;
+  padding: 12px 26px;
+  border-radius: var(--radius-md);
+  letter-spacing: 3px;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.4);
+  border: 3px solid #334155;
+}
+
+.digital-time-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.digital-time-inputs input {
+  width: 84px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+/* 60-segment Minute Wheel */
+.minute-wheel-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.minute-wheel-svg {
+  width: min(280px, 76vw);
+  height: min(280px, 76vw);
+}
+
+.minute-slice {
+  cursor: pointer;
+  transition: fill 0.15s ease;
+}
+
+/* Stopwatch */
+.stopwatch-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 380px;
+}
+
+.stopwatch-display {
+  font-family: 'Courier New', monospace;
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: var(--color-primary);
+  background: #FFFFFF;
+  padding: 14px 28px;
+  border-radius: var(--radius-md);
+  border: 3px solid var(--color-primary-light);
+}

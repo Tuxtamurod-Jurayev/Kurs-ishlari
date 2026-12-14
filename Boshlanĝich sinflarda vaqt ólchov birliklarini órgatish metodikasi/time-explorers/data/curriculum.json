@@ -1,0 +1,33 @@
+{
+  "units": [
+    { "from": "1 minut", "to": "60 sekund", "factor": 60 },
+    { "from": "1 soat", "to": "60 minut", "factor": 60 },
+    { "from": "1 sutka", "to": "24 soat", "factor": 24 },
+    { "from": "1 hafta", "to": "7 kun", "factor": 7 },
+    { "from": "1 yil", "to": "12 oy", "factor": 12 },
+    { "from": "Oddiy yil", "to": "365 kun", "factor": 365 },
+    { "from": "Kabisa yili", "to": "366 kun", "factor": 366 }
+  ],
+  "grades": [
+    {
+      "grade": 1,
+      "title": "1-sinf",
+      "topics": ["Vaqt tushunchasi", "Oldin-hozir-keyin", "To‘liq soatlar", "Hafta kunlari"]
+    },
+    {
+      "grade": 2,
+      "title": "2-sinf",
+      "topics": ["Soat va minut", "Yarim va chorak soat", "Sutka va kun qismlari", "1 soat = 60 minut"]
+    },
+    {
+      "grade": 3,
+      "title": "3-sinf",
+      "topics": ["Sekund va sekundomer", "Kalendar va oylar", "24 soatlik format", "Oddiy vaqt masalalari"]
+    },
+    {
+      "grade": 4,
+      "title": "4-sinf",
+      "topics": ["Kabisa yili", "Birliklarni aylantirish", "Vaqt oralig‘ini hisoblash", "Murakkab hayotiy masalalar"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg512" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4361EE"/>
+      <stop offset="100%" stop-color="#7950D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="100" fill="url(#bg512)"/>
+  <circle cx="256" cy="256" r="185" fill="#FFFFFF" fill-opacity="0.14"/>
+  <text x="155" y="225" font-family="Arial, sans-serif" font-size="120" font-weight="bold" fill="#FFC857" text-anchor="middle">+</text>
+  <text x="357" y="225" font-family="Arial, sans-serif" font-size="120" font-weight="bold" fill="#22C55E" text-anchor="middle">−</text>
+  <text x="155" y="375" font-family="Arial, sans-serif" font-size="120" font-weight="bold" fill="#EF476F" text-anchor="middle">×</text>
+  <text x="357" y="375" font-family="Arial, sans-serif" font-size="120" font-weight="bold" fill="#F59E0B" text-anchor="middle">÷</text>
+</svg>

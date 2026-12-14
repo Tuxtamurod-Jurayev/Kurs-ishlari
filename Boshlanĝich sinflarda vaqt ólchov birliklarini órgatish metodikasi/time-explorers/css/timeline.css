@@ -1,0 +1,108 @@
+/* Sequence & Timeline */
+.sequence-board {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sequence-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--color-bg);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  cursor: grab;
+  transition: transform var(--transition), border-color var(--transition), background-color var(--transition);
+}
+
+.sequence-item:hover {
+  border-color: var(--color-primary);
+  background: #FFFFFF;
+}
+
+.sequence-item__order {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.sequence-item__label {
+  flex: 1;
+}
+
+.sequence-item__btns {
+  display: flex;
+  gap: 6px;
+}
+
+/* Schedule Slots */
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  width: 100%;
+}
+
+.schedule-slot-card {
+  background: var(--color-bg);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.schedule-slot-card__title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--color-primary);
+}
+
+/* Visual Interval Timeline */
+.interval-timeline {
+  width: 100%;
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.interval-timeline__track {
+  position: relative;
+  height: 16px;
+  background: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.interval-timeline__fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-green));
+  border-radius: var(--radius-full);
+}
+
+.interval-timeline__labels {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 0.95rem;
+}

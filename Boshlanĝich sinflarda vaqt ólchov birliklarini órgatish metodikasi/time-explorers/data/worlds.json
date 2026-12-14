@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "slug": "vaqt-qishlogi",
+    "name": "Vaqt qishlog‘i",
+    "subtitle": "Vaqt tushunchasi va hodisalar ketma-ketligi",
+    "grade": "1-sinf",
+    "color": "#22C55E",
+    "gradient": "linear-gradient(135deg, #22C55E 0%, #16A34A 100%)",
+    "icon": "fa-hourglass-half",
+    "crystalsRequired": 0,
+    "miniGameId": "timeline",
+    "lesson": {
+      "title": "Vaqt nima va u qanday o‘tadi?",
+      "points": [
+        "Vaqt doimo oldinga qarab o‘tadi: kecha → bugun → ertaga.",
+        "Har bir ishning boshlanishi va tugashi bor. Ba’zi ishlar tez (qo‘l yuvish), ba’zilari esa sekin (daraxt o‘sishi) sodir bo‘ladi.",
+        "Ertalab uyg‘onamiz, kunduzi o‘qiymiz, kechqurun dam olamiz, tunda uxlaymiz."
+      ],
+      "formula": "Oldin → Hozir → Keyin"
+    }
+  },
+  {
+    "id": 2,
+    "slug": "soatlar-shahri",
+    "name": "Soatlar shahri",
+    "subtitle": "Soat tuzilishi, analog va raqamli soat",
+    "grade": "1–2-sinf",
+    "color": "#4361EE",
+    "gradient": "linear-gradient(135deg, #4361EE 0%, #3B82F6 100%)",
+    "icon": "fa-clock",
+    "crystalsRequired": 1,
+    "miniGameId": "clock-master",
+    "lesson": {
+      "title": "Soat qanday ishlaydi?",
+      "points": [
+        "Soat yuzasi (siferblat) 1 dan 12 gacha raqamlarga bo‘lingan.",
+        "Kalta strelka — soat ko‘rsatkichi (soatni ko‘rsatadi). Uzun strelka — minut ko‘rsatkichi (minutni ko‘rsatadi).",
+        "Minut ko‘rsatkichi 12 da tursa — to‘liq soat bo‘ladi (masalan, 03:00). 6 da tursa — yarim soat (30 minut)."
+      ],
+      "formula": "Kalta strelka = Soat | Uzun strelka = Minut"
+    }
+  },
+  {
+    "id": 3,
+    "slug": "minutlar-laboratoriyasi",
+    "name": "Minutlar laboratoriyasi",
+    "subtitle": "Soat va minut orasidagi munosabat",
+    "grade": "2-sinf",
+    "color": "#7950D8",
+    "gradient": "linear-gradient(135deg, #7950D8 0%, #6D28D9 100%)",
+    "icon": "fa-clock-rotate-left",
+    "crystalsRequired": 2,
+    "miniGameId": "time-converter",
+    "lesson": {
+      "title": "1 soatda nechta minut bor?",
+      "points": [
+        "Soat siferblati atrofida 60 ta kichik bo‘lak bor. Har bir kichik bo‘lak — 1 minut.",
+        "Minut ko‘rsatkichi bir marta to‘liq aylansa, 60 minut o‘tadi va soat ko‘rsatkichi keyingi raqamga o‘tadi.",
+        "Demak, 1 soat = 60 minut. Yarim soat = 30 minut, chorak soat = 15 minut."
+      ],
+      "formula": "1 soat = 60 minut"
+    }
+  },
+  {
+    "id": 4,
+    "slug": "sekundlar-poygasi",
+    "name": "Sekundlar poygasi",
+    "subtitle": "Sekund va sekundomer bilan o‘lchash",
+    "grade": "2–3-sinf",
+    "color": "#EF476F",
+    "gradient": "linear-gradient(135deg, #EF476F 0%, #E11D48 100%)",
+    "icon": "fa-stopwatch",
+    "crystalsRequired": 3,
+    "miniGameId": "stopwatch-race",
+    "lesson": {
+      "title": "Eng kichik kundalik birlik — sekund",
+      "points": [
+        "Sekund juda tez o‘tadigan vaqt birligi. Masalan, yurak bir marta urishi yoki ko‘z ochib yumish taxminan 1 sekund.",
+        "Ingichka va eng tez aylanadigan strelka — sekund ko‘rsatkichi.",
+        "Sekund ko‘rsatkichi 60 ta bo‘lakni bosib o‘tsa, 1 minut o‘tadi."
+      ],
+      "formula": "1 minut = 60 sekund"
+    }
+  },
+  {
+    "id": 5,
+    "slug": "sutka-olami",
+    "name": "Sutka va kun-tun olami",
+    "subtitle": "Sutka, 24 soatlik vaqt va kun qismlari",
+    "grade": "2–3-sinf",
+    "color": "#F59E0B",
+    "gradient": "linear-gradient(135deg, #F59E0B 0%, #D97706 100%)",
+    "icon": "fa-sun",
+    "crystalsRequired": 4,
+    "miniGameId": "day-night",
+    "lesson": {
+      "title": "Bir sutkada nechta soat bor?",
+      "points": [
+        "Yer o‘z o‘qi atrofida bir marta to‘liq aylanganda 1 sutka o‘tadi.",
+        "1 sutka = 24 soat (kun va tun birgalikda).",
+        "24 soatlik formatda tushdan keyin soatlar 13:00 (1:00), 14:00 (2:00) ... 23:00 (11:00) va 00:00 (yarim tun) deb yoziladi."
+      ],
+      "formula": "1 sutka = 24 soat"
+    }
+  },
+  {
+    "id": 6,
+    "slug": "hafta-kalendar",
+    "name": "Hafta va kalendar shahri",
+    "subtitle": "Hafta kunlari va kalendar bilan ishlash",
+    "grade": "3-sinf",
+    "color": "#0EA5E9",
+    "gradient": "linear-gradient(135deg, #0EA5E9 0%, #0284C7 100%)",
+    "icon": "fa-calendar-days",
+    "crystalsRequired": 5,
+    "miniGameId": "calendar-detective",
+    "lesson": {
+      "title": "Hafta va kalendar qoidalari",
+      "points": [
+        "Bir haftada 7 kun bor: Dushanba, Seshanba, Chorshanba, Payshanba, Juma, Shanba, Yakshanba.",
+        "Kalendar yordamida oyning qaysi kuni qaysi hafta kuniga to‘g‘ri kelishini topamiz.",
+        "Bir haftadan keyin yana o‘sha hafta kuni keladi (masalan, Dushanbadan 7 kun keyin yana Dushanba)."
+      ],
+      "formula": "1 hafta = 7 kun"
+    }
+  },
+  {
+    "id": 7,
+    "slug": "oylar-yillar",
+    "name": "Oylar va yillar galaktikasi",
+    "subtitle": "12 oy, 4 fasl, oddiy va kabisa yili",
+    "grade": "3–4-sinf",
+    "color": "#8B5CF6",
+    "gradient": "linear-gradient(135deg, #8B5CF6 0%, #7C3AED 100%)",
+    "icon": "fa-earth-americas",
+    "crystalsRequired": 6,
+    "miniGameId": "months-caravan",
+    "lesson": {
+      "title": "Oy, yil va kabisa yili",
+      "points": [
+        "Bir yilda 12 ta oy va 4 ta fasl (Qish, Bahor, Yoz, Kuz) bor.",
+        "Oylar 28, 29, 30 yoki 31 kundan iborat bo‘ladi. Fevral oyi oddiy yilda 28 kun, kabisa yilida 29 kun bo‘ladi.",
+        "Oddiy yil 365 kun, kabisa yili 366 kun. Yil 4 ga bo‘linsa kabisa yili bo‘ladi (lekin 100 ga bo‘linib, 400 ga bo‘linmaydigan yillar bundan mustasno)."
+      ],
+      "formula": "1 yil = 12 oy | 365 yoki 366 kun"
+    }
+  },
+  {
+    "id": 8,
+    "slug": "vaqt-hisoblash-markazi",
+    "name": "Vaqt hisoblash markazi",
+    "subtitle": "Birliklarni aylantirish va vaqt oralig‘i masalalari",
+    "grade": "4-sinf",
+    "color": "#EC4899",
+    "gradient": "linear-gradient(135deg, #EC4899 0%, #DB2777 100%)",
+    "icon": "fa-calculator",
+    "crystalsRequired": 7,
+    "miniGameId": "time-interval",
+    "lesson": {
+      "title": "Vaqt oralig‘i va birliklarni aylantirish",
+      "points": [
+        "Katta birlikni kichik birlikka aylantirish uchun ko‘paytiramiz (2 soat = 2 × 60 = 120 minut).",
+        "Kichik birlikni katta birlikka aylantirish uchun bo‘lamiz (180 sekund = 180 ÷ 60 = 3 minut).",
+        "Vaqt oralig‘ini topish uchun tugash vaqtidan boshlanish vaqtini ayiramiz yoki vaqt chizig‘i bo‘ylab qo‘shib boramiz."
+      ],
+      "formula": "Davomiylik = Tugash − Boshlanish"
+    }
+  },
+  {
+    "id": 9,
+    "slug": "vaqt-chempionati",
+    "name": "Vaqt sayohati chempionati",
+    "subtitle": "Yakuniy 30 ta sinov va Vaqt mashinasini ishga tushirish",
+    "grade": "1–4-sinf",
+    "color": "#FFC857",
+    "gradient": "linear-gradient(135deg, #F59E0B 0%, #EF476F 100%)",
+    "icon": "fa-trophy",
+    "crystalsRequired": 8,
+    "miniGameId": "time-machine",
+    "lesson": {
+      "title": "Yakuniy chempionatga tayyormisiz?",
+      "points": [
+        "Bu hududda barcha 8 ta hududda o‘rgangan bilimlaringiz sinovdan o‘tkaziladi.",
+        "Jami 30 ta topshiriq: soat o‘qish, birlik aylantirish, kalendar, vaqt oralig‘i, hayotiy masalalar va kun tartibi.",
+        "Barcha sinovlardan muvaffaqiyatli o‘tsangiz, «Vaqt bilimdoni» unvoniga ega bo‘lasiz!"
+      ],
+      "formula": "Barcha vaqt bilimlari bir joyda!"
+    }
+  }
+]

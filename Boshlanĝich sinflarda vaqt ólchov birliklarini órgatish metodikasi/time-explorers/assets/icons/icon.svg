@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4361EE"/>
+      <stop offset="100%" stop-color="#7950D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <circle cx="128" cy="128" r="82" fill="#FFFFFF" stroke="#FFC857" stroke-width="10"/>
+  <circle cx="128" cy="128" r="8" fill="#1F2937"/>
+  <!-- Hour hand -->
+  <line x1="128" y1="128" x2="128" y2="78" stroke="#4361EE" stroke-width="10" stroke-linecap="round"/>
+  <!-- Minute hand -->
+  <line x1="128" y1="128" x2="168" y2="105" stroke="#EF476F" stroke-width="7" stroke-linecap="round"/>
+  <!-- Sparkle -->
+  <path d="M204 42 L209 54 L221 59 L209 64 L204 76 L199 64 L187 59 L199 54 Z" fill="#FFC857"/>
+</svg>

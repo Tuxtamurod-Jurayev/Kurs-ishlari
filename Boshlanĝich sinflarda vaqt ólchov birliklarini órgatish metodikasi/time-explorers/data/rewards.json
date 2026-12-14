@@ -1,0 +1,67 @@
+{
+  "scoring": {
+    "basicCorrect": 10,
+    "clockSet": 15,
+    "intervalCalc": 20,
+    "complexProblem": 25,
+    "firstAttemptBonus": 5,
+    "noHelpBonus": 5,
+    "miniGameComplete": 30
+  },
+  "stars": {
+    "three": 90,
+    "two": 70,
+    "one": 50
+  },
+  "badges": [
+    {
+      "id": "clock_master",
+      "title": "Soat ustasi",
+      "description": "2-hududni (Soatlar shahri) yoki «Soat ustasi» mini-o‘yinini muvaffaqiyatli yakunlang.",
+      "icon": "fa-clock",
+      "color": "#4361EE"
+    },
+    {
+      "id": "minutes_expert",
+      "title": "Minutlar bilimdoni",
+      "description": "3-hudud (Minutlar laboratoriyasi) topshiriqlarini bajaring.",
+      "icon": "fa-hourglass-half",
+      "color": "#7950D8"
+    },
+    {
+      "id": "seconds_racer",
+      "title": "Sekundlar poygachisi",
+      "description": "4-hududni (Sekundlar poygasi) yoki «Sekundomer poygasi» o‘yinini yakunlang.",
+      "icon": "fa-stopwatch",
+      "color": "#EF476F"
+    },
+    {
+      "id": "calendar_detective",
+      "title": "Kalendar detektivi",
+      "description": "6- va 7-hududlar (Kalendar va Oylar) topshiriqlarini bajaring.",
+      "icon": "fa-calendar-days",
+      "color": "#0EA5E9"
+    },
+    {
+      "id": "time_calculator",
+      "title": "Vaqt hisoblash ustasi",
+      "description": "8-hudud (Vaqt hisoblash markazi) masalalarini muvaffaqiyatli yeching.",
+      "icon": "fa-calculator",
+      "color": "#EC4899"
+    },
+    {
+      "id": "schedule_planner",
+      "title": "Kun tartibi rejalashtiruvchisi",
+      "description": "«Kun tartibi quruvchi» yoki «Vaqt chizig‘i» mini-o‘yinini yakunlang.",
+      "icon": "fa-list-check",
+      "color": "#22C55E"
+    },
+    {
+      "id": "time_champion",
+      "title": "Vaqt sayohatchisi chempioni",
+      "description": "9-hudud (Vaqt sayohati chempionati) da g‘olib bo‘lib, «Vaqt bilimdoni» unvonini oling!",
+      "icon": "fa-trophy",
+      "color": "#F59E0B"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4361EE">
+  <meta name="description" content="Matematika olami: Amallar sarguzashti — boshlang'ich sinf o'quvchilari uchun interaktiv ta'limiy o'yin">
+  <title>Matematika olami: Amallar sarguzashti</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon-192.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- ==================== BOSH SAHIFA ==================== -->
+    <section id="view-home" class="view active" aria-label="Bosh sahifa">
+      <header class="home-header card">
+        <div class="brand">
+          <div class="brand-logo" aria-hidden="true">
+            <img src="assets/icons/icon-192.svg" alt="Matematika olami logotipi">
+          </div>
+          <div class="brand-text">
+            <h1>Matematika olami</h1>
+            <p class="subtitle">Amallar sarguzashti</p>
+          </div>
+        </div>
+
+        <div class="profile-summary" id="home-profile-card">
+          <div class="avatar-frame" id="home-avatar-frame">
+            <span class="avatar-emoji" id="home-avatar">🦊</span>
+          </div>
+          <div class="profile-info">
+            <div class="profile-name-row">
+              <strong id="home-student-name">Yosh Matematik</strong>
+              <span class="badge badge-title" id="home-student-title">Boshlovchi</span>
+            </div>
+            <div class="profile-stats-row">
+              <span class="stat-pill stat-level">🎯 Daraja: <b id="home-level">1</b></span>
+              <span class="stat-pill stat-score">🏆 Ball: <b id="home-score">0</b></span>
+              <span class="stat-pill stat-stars">⭐ Yulduz: <b id="home-stars">0</b></span>
+            </div>
+          </div>
+          <button class="btn-icon" id="btn-open-settings" title="Sozlamalar va Profil" aria-label="Sozlamalar va Profil">⚙️</button>
+        </div>
+      </header>
+
+      <div class="home-actions">
+        <button class="action-card action-primary" id="btn-start-game">
+          <span class="action-icon">🚀</span>
+          <span class="action-title">O‘yinni boshlash</span>
+          <span class="action-desc">1-bosqichdan sarguzashtni boshlang</span>
+        </button>
+        <button class="action-card action-continue" id="btn-continue-game">
+          <span class="action-icon">▶️</span>
+          <span class="action-title">Davom ettirish</span>
+          <span class="action-desc" id="continue-desc">Oxirgi saqlangan bosqich</span>
+        </button>
+        <button class="action-card action-learn" id="btn-open-learn">
+          <span class="action-icon">📚</span>
+          <span class="action-title">Amallarni o‘rganish</span>
+          <span class="action-desc">Ko‘rgazmali modellar va qoidalar</span>
+        </button>
+        <button class="action-card action-practice" id="btn-open-practice">
+          <span class="action-icon">🎯</span>
+          <span class="action-title">Mashq qilish</span>
+          <span class="action-desc">Mashq, Sinov, Tezkor hisob, Taqqoslash</span>
+        </button>
+        <button class="action-card action-stats" id="btn-open-stats">
+          <span class="action-icon">📊</span>
+          <span class="action-title">Natijalarim</span>
+          <span class="action-desc">Statistika va mukofotlar</span>
+        </button>
+      </div>
+
+      <section class="map-section card">
+        <div class="section-header">
+          <div>
+            <h2>🗺️ Matematik hududlar xaritasi</h2>
+            <p class="muted">Har bir hududda 6 ta qiziqarli bosqich mavjud. Hududni tanlang!</p>
+          </div>
+          <button class="btn btn-outline btn-sm hidden" id="btn-install-pwa">📲 Ilovani o‘rnatish</button>
+        </div>
+        <div id="regions-map" class="regions-grid"></div>
+      </section>
+    </section>
+
+    <!-- ==================== O‘YIN SAHIFASI ==================== -->
+    <section id="view-game" class="view" aria-label="O‘yin maydoni">
+      <header class="game-hud card">
+        <div class="hud-left">
+          <button class="btn btn-outline btn-sm" id="btn-game-home" title="Bosh sahifaga qaytish">🏠 Bosh sahifa</button>
+          <div class="hud-location">
+            <span class="hud-region" id="hud-region">Qo‘shish bog‘i</span>
+            <span class="hud-stage" id="hud-stage">1-bosqich</span>
+          </div>
+        </div>
+
+        <div class="hud-center">
+          <div class="hud-progress-info">
+            <span>Topshiriq: <strong id="hud-task">1 / 6</strong></span>
+            <span id="hud-timer" class="hud-timer hidden">⏱️ 00:00</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="progress-fill" id="hud-progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <span class="hud-pill" title="Ball">🏆 <b id="hud-score">0</b></span>
+          <span class="hud-pill" title="Yulduzlar">⭐ <b id="hud-stars">0</b></span>
+          <span class="hud-pill" title="Urinishlar">🎯 <b id="hud-attempts">0</b></span>
+          <button class="btn-icon" id="btn-hud-sound" title="Ovozni yoqish/o‘chirish" aria-label="Ovoz">🔊</button>
+        </div>
+      </header>
+
+      <main class="game-main">
+        <div class="task-card card">
+          <div class="task-meta">
+            <span class="badge" id="task-mode-badge">O‘rganish rejimi</span>
+            <span class="badge badge-concept" id="task-concept-badge">Miqdorlarni birlashtirish</span>
+            <span class="streak-badge hidden" id="task-streak-badge">🔥 Ketma-ket: 0</span>
+          </div>
+
+          <p id="task-prompt" class="task-prompt"></p>
+
+          <!-- Hayotiy masala uchun amal tanlash -->
+          <div id="word-op-selector" class="word-op-selector hidden">
+            <p class="helper-label">1-qadam: Qaysi amalni bajarish kerak?</p>
+            <div class="op-buttons">
+              <button type="button" class="op-btn" data-op="+">➕ Qo‘shish</button>
+              <button type="button" class="op-btn" data-op="-">➖ Ayirish</button>
+              <button type="button" class="op-btn" data-op="*">✖️ Ko‘paytirish</button>
+              <button type="button" class="op-btn" data-op="/">➗ Bo‘lish</button>
+            </div>
+          </div>
+
+          <div id="task-expression" class="task-expression"></div>
+
+          <!-- Javob kiritish maydoni -->
+          <div id="answer-area" class="answer-area">
+            <div id="numeric-input-group" class="numeric-input-group">
+              <div class="input-wrapper">
+                <label for="answer-input" id="answer-label" class="sr-only">Javob</label>
+                <input type="text" inputmode="numeric" id="answer-input" class="answer-input" placeholder="?" autocomplete="off">
+              </div>
+              <div id="remainder-wrapper" class="input-wrapper hidden">
+                <span class="remainder-label">Qoldiq:</span>
+                <input type="text" inputmode="numeric" id="remainder-input" class="answer-input answer-input-sm" placeholder="0" autocomplete="off">
+              </div>
+            </div>
+
+            <!-- Variantlar (xossalar / teskari amallar / taqqoslash uchun) -->
+            <div id="choices-group" class="choices-group hidden"></div>
+
+            <!-- Taqqoslash rejimi uchun maxsus maydon -->
+            <div id="compare-group" class="compare-group hidden"></div>
+
+            <div class="answer-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="btn-submit-answer">Tekshirish ✓</button>
+              <button type="button" class="btn btn-secondary" id="btn-show-hint">💡 Tushuntirish</button>
+            </div>
+
+            <!-- Natija va tushuntirish banneri -->
+            <div id="feedback-banner" class="feedback-banner hidden" role="status" aria-live="polite" style="width:100%;">
+              <div class="feedback-content">
+                <span class="feedback-icon" id="feedback-icon">🎉</span>
+                <div>
+                  <strong id="feedback-title">Barakalla!</strong>
+                  <p id="feedback-text"></p>
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary hidden" id="btn-next-task">Keyingi topshiriq ➜</button>
+            </div>
+
+            <!-- Qulay raqamlar paneli -->
+            <div id="numpad" class="numpad" aria-label="Raqamlar paneli">
+              <button type="button" class="num-key" data-key="1">1</button>
+              <button type="button" class="num-key" data-key="2">2</button>
+              <button type="button" class="num-key" data-key="3">3</button>
+              <button type="button" class="num-key" data-key="4">4</button>
+              <button type="button" class="num-key" data-key="5">5</button>
+              <button type="button" class="num-key" data-key="6">6</button>
+              <button type="button" class="num-key" data-key="7">7</button>
+              <button type="button" class="num-key" data-key="8">8</button>
+              <button type="button" class="num-key" data-key="9">9</button>
+              <button type="button" class="num-key num-key-fn" data-key="clear">C</button>
+              <button type="button" class="num-key" data-key="0">0</button>
+              <button type="button" class="num-key num-key-fn" data-key="back">⌫</button>
+            </div>
+          </div>
+
+          <!-- Teskari amal bilan tekshirish paneli -->
+          <div id="inverse-check-box" class="inverse-check-box hidden">
+            <h4>🔄 Teskari amal bilan tekshirib ko‘ring!</h4>
+            <p id="inverse-check-prompt"></p>
+            <div class="inverse-check-row">
+              <span id="inverse-check-expr" class="inverse-expr"></span>
+              <input type="text" inputmode="numeric" id="inverse-check-input" class="answer-input answer-input-sm" placeholder="?">
+              <button type="button" class="btn btn-success btn-sm" id="btn-verify-inverse">Tekshirish</button>
+            </div>
+            <p id="inverse-check-msg" class="inverse-msg"></p>
+          </div>
+        </div>
+
+        <!-- Ko'rgazmali model maydoni -->
+        <aside class="visual-card card" aria-label="Ko‘rgazmali model">
+          <div class="visual-header">
+            <h3>👁️ Ko‘rgazmali model</h3>
+            <button type="button" class="btn btn-outline btn-xs" id="btn-animate-model">🔄 Qayta ko‘rsatish</button>
+          </div>
+          <div id="visual-model-area" class="visual-model-area"></div>
+          <div id="step-explanation-area" class="step-explanation-area"></div>
+        </aside>
+      </main>
+    </section>
+
+    <!-- ==================== O‘RGANISH MARKAZI ==================== -->
+    <section id="view-learn" class="view" aria-label="Amallarni o‘rganish">
+      <header class="subpage-header card">
+        <button class="btn btn-outline btn-sm" data-nav="home">⬅️ Bosh sahifa</button>
+        <h2>📚 Amallarni o‘rganish markazi</h2>
+        <div></div>
+      </header>
+
+      <div class="learn-tabs" id="learn-tabs">
+        <button class="tab-btn active" data-topic="add">➕ Qo‘shish</button>
+        <button class="tab-btn" data-topic="sub">➖ Ayirish</button>
+        <button class="tab-btn" data-topic="mul">✖️ Ko‘paytirish</button>
+        <button class="tab-btn" data-topic="div">➗ Bo‘lish</button>
+        <button class="tab-btn" data-topic="props">🧪 Amallar xossalari</button>
+        <button class="tab-btn" data-topic="inv">🔄 Teskari amallar</button>
+      </div>
+
+      <div id="learn-content" class="learn-content card"></div>
+    </section>
+
+    <!-- ==================== MASHQ VA REJIMLAR ==================== -->
+    <section id="view-practice" class="view" aria-label="Mashq qilish va rejimlar">
+      <header class="subpage-header card">
+        <button class="btn btn-outline btn-sm" data-nav="home">⬅️ Bosh sahifa</button>
+        <h2>🎯 Mashq va Sinov rejimlari</h2>
+        <div></div>
+      </header>
+
+      <div class="practice-grid">
+        <div class="card mode-config-card">
+          <h3>⚙️ Mashq sozlamalari</h3>
+          <div class="form-group">
+            <label>Rejimni tanlang:</label>
+            <div class="mode-pills" id="practice-mode-pills">
+              <button type="button" class="pill-btn active" data-mode="practice">📝 Mashq rejimi</button>
+              <button type="button" class="pill-btn" data-mode="test">🎓 Sinov rejimi</button>
+              <button type="button" class="pill-btn" data-mode="speed">⚡ Tezkor hisob</button>
+              <button type="button" class="pill-btn" data-mode="compare">⚖️ Taqqoslash</button>
+            </div>
+          </div>
+
+          <div class="form-group" id="group-operation">
+            <label for="practice-op">Arifmetik amal:</label>
+            <select id="practice-op" class="form-select">
+              <option value="add">➕ Qo‘shish</option>
+              <option value="sub">➖ Ayirish</option>
+              <option value="mul">✖️ Ko‘paytirish</option>
+              <option value="div">➗ Bo‘lish</option>
+              <option value="mixed">🎲 Aralash amallar</option>
+              <option value="word">🏙️ Hayotiy masalalar</option>
+            </select>
+          </div>
+
+          <div class="form-group" id="group-difficulty">
+            <label for="practice-diff">Qiyinlik darajasi:</label>
+            <select id="practice-diff" class="form-select">
+              <option value="1">1-daraja: 10 ichida</option>
+              <option value="2">2-daraja: 20 ichida</option>
+              <option value="3">3-daraja: 100 ichida</option>
+              <option value="4">4-daraja: 1 000 ichida</option>
+              <option value="5">5-daraja: Ko‘p xonali sonlar</option>
+              <option value="6">6-daraja: Aralash va murakkab</option>
+            </select>
+          </div>
+
+          <div class="form-group" id="group-count">
+            <label for="practice-count">Misollar soni:</label>
+            <select id="practice-count" class="form-select">
+              <option value="10">10 ta misol</option>
+              <option value="20">20 ta misol</option>
+              <option value="30">30 ta misol</option>
+            </select>
+          </div>
+
+          <div class="form-group" id="group-timer-toggle">
+            <label class="checkbox-label">
+              <input type="checkbox" id="practice-timed">
+              <span>⏱️ Vaqt cheklovini yoqish</span>
+            </label>
+          </div>
+
+          <div class="form-group hidden" id="group-speed-duration">
+            <label for="speed-duration">Vaqt davomiyligi:</label>
+            <select id="speed-duration" class="form-select">
+              <option value="60">60 soniya</option>
+              <option value="120">120 soniya</option>
+              <option value="180">180 soniya</option>
+            </select>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-lg btn-block" id="btn-launch-practice">Boshlash 🚀</button>
+        </div>
+
+        <div class="card mode-info-card">
+          <h3>ℹ️ Rejimlar haqida</h3>
+          <ul class="mode-info-list">
+            <li><strong>📝 Mashq rejimi:</strong> Tanlangan amal va daraja bo‘yicha misollar yechasiz. Xato qilsangiz, tushuntirish beriladi.</li>
+            <li><strong>🎓 Sinov rejimi:</strong> Bilimingizni mustaqil tekshiring. Barcha javoblar sinov yakunida foizda ko‘rsatiladi.</li>
+            <li><strong>⚡ Tezkor hisoblash:</strong> 60, 120 yoki 180 soniya ichida imkon qadar ko‘p misol yeching!</li>
+            <li><strong>⚖️ Amallarni taqqoslash:</strong> Bir xil sonlar bilan qo‘shish, ayirish, ko‘paytirish va bo‘lish natijalarini taqqoslang.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== NATIJALARIM VA STATISTIKA ==================== -->
+    <section id="view-stats" class="view" aria-label="Natijalarim">
+      <header class="subpage-header card">
+        <button class="btn btn-outline btn-sm" data-nav="home">⬅️ Bosh sahifa</button>
+        <h2>📊 Natijalarim va Mukofotlar</h2>
+        <div></div>
+      </header>
+
+      <div class="stats-overview" id="stats-overview"></div>
+
+      <div class="stats-grid">
+        <div class="card">
+          <h3>📈 Amallar bo‘yicha o‘zlashtirish</h3>
+          <div id="stats-by-op" class="stats-bars"></div>
+        </div>
+        <div class="card">
+          <h3>🏅 Yutuqlar va Unvonlar</h3>
+          <div id="rewards-gallery" class="rewards-gallery"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== MODALLAR ==================== -->
+  <!-- Bosqichlar tanlash modali -->
+  <div id="modal-stages" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-region-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content card">
+      <div class="modal-header">
+        <h3 id="modal-region-title">Hudud bosqichlari</h3>
+        <button type="button" class="btn-icon modal-close" data-close="modal-stages" aria-label="Yopish">✖️</button>
+      </div>
+      <p id="modal-region-desc" class="muted"></p>
+      <div id="stages-grid" class="stages-grid"></div>
+    </div>
+  </div>
+
+  <!-- Bosqich / Sinov yakuni modali -->
+  <div id="modal-summary" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="summary-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content card summary-modal">
+      <div class="summary-stars" id="summary-stars">⭐⭐⭐</div>
+      <h3 id="summary-title">Bosqich yakunlandi!</h3>
+      <p id="summary-subtitle" class="muted"></p>
+      <div id="summary-stats" class="summary-stats"></div>
+      <div id="summary-review" class="summary-review hidden"></div>
+      <div class="summary-actions">
+        <button type="button" class="btn btn-outline" id="btn-summary-home">🏠 Bosh sahifa</button>
+        <button type="button" class="btn btn-secondary" id="btn-summary-retry">🔄 Qayta o‘ynash</button>
+        <button type="button" class="btn btn-primary" id="btn-summary-next">Keyingi bosqich ➜</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sozlamalar va Profil modali -->
+  <div id="modal-settings" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content card">
+      <div class="modal-header">
+        <h3 id="settings-title">⚙️ Sozlamalar va Profil</h3>
+        <button type="button" class="btn-icon modal-close" data-close="modal-settings" aria-label="Yopish">✖️</button>
+      </div>
+      <div class="settings-body">
+        <div class="form-group">
+          <label for="input-student-name">O‘quvchi ismi:</label>
+          <input type="text" id="input-student-name" class="form-input" maxlength="24" placeholder="Ismingizni kiriting">
+        </div>
+        <div class="form-group">
+          <label>Avatarni tanlang:</label>
+          <div id="avatar-picker" class="picker-grid"></div>
+        </div>
+        <div class="form-group">
+          <label>Profil ramkasini tanlang:</label>
+          <div id="frame-picker" class="picker-grid"></div>
+        </div>
+        <div class="form-group toggles-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="toggle-sound" checked>
+            <span>🔊 Ovoz effektlari</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="toggle-animations" checked>
+            <span>✨ Animatsiyalar</span>
+          </label>
+        </div>
+        <div class="settings-footer">
+          <button type="button" class="btn btn-danger btn-sm" id="btn-reset-progress">🗑️ Natijalarni tozalash</button>
+          <button type="button" class="btn btn-primary" id="btn-save-settings">Saqlash ✓</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/storage.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/arithmetic.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/learning.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

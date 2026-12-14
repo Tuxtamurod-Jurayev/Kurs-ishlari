@@ -1,0 +1,90 @@
+@media (max-width: 960px) {
+  .home-actions-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stages-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .stats-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 10px;
+  }
+
+  .card {
+    padding: 14px;
+    border-radius: 16px;
+  }
+
+  .brand-title {
+    font-size: 1.18rem;
+  }
+
+  .regions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .col-cell, .digit-input {
+    width: 36px;
+    height: 40px;
+    font-size: 1.25rem;
+  }
+
+  .carry-input {
+    width: 36px;
+    height: 28px;
+    font-size: 0.9rem;
+  }
+
+  .col-grid {
+    font-size: 1.3rem;
+    gap: 4px;
+  }
+
+  .big-equation {
+    font-size: 1.55rem;
+  }
+
+  .pv-number-display {
+    font-size: 1.65rem;
+  }
+
+  .summary-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .home-actions-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .stages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .col-cell, .digit-input {
+    width: 30px;
+    height: 36px;
+    font-size: 1.05rem;
+  }
+
+  .carry-input {
+    width: 30px;
+    height: 24px;
+  }
+}

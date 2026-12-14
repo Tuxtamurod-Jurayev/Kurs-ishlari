@@ -1,0 +1,201 @@
+.gameplay-wrapper {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.gameplay-progress-header {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gameplay-progress-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.lesson-card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.lesson-formula {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 900;
+  text-align: center;
+}
+
+.lesson-points {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lesson-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 1.02rem;
+}
+
+.lesson-points i {
+  color: var(--color-green);
+  margin-top: 4px;
+}
+
+.task-card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.task-prompt {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.task-workspace {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+
+.option-btn {
+  min-height: 56px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background: #FFFFFF;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+  transition: all var(--transition);
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.option-btn.selected {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.option-btn.correct {
+  border-color: var(--color-green);
+  background: var(--color-green-light);
+  color: var(--color-green-dark);
+}
+
+.option-btn.wrong {
+  border-color: var(--color-red);
+  background: var(--color-red-light);
+  color: var(--color-red);
+}
+
+.convert-input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+  max-width: 460px;
+  align-items: center;
+}
+
+.convert-input-row .input {
+  flex: 1;
+  min-width: 140px;
+}
+
+.convert-input-row select {
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background: #FFFFFF;
+  font-family: var(--font-ui);
+  font-weight: 600;
+}
+
+.feedback-banner {
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.98rem;
+}
+
+.feedback-banner--success {
+  background: var(--color-green-light);
+  color: #14532D;
+  border: 1px solid #86EFAC;
+}
+
+.feedback-banner--error {
+  background: var(--color-red-light);
+  color: #881337;
+  border: 1px solid #FDA4AF;
+}
+
+.feedback-banner--hint {
+  background: var(--color-yellow-light);
+  color: #78350F;
+  border: 1px solid #FDE68A;
+}
+
+.gameplay-controls {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.gameplay-controls__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}

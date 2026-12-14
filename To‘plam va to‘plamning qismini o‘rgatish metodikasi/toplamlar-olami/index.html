@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To‘plamlar Olami — Interaktiv Ta’limiy O‘yin</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Konfetti konteyneri -->
+  <div id="confetti-container" aria-hidden="true"></div>
+
+  <!-- YUQORI NAVIGATSIYA PANELI (Xarita va O‘yin ekranlarida ko‘rinadi) -->
+  <header id="top-bar" class="top-bar hidden">
+    <div class="top-bar-left">
+      <button id="btn-home" class="icon-btn" title="Xaritaga qaytish" aria-label="Xaritaga qaytish">
+        🗺️ <span class="btn-label">Xarita</span>
+      </button>
+      <div class="player-pill" id="player-pill">
+        <span class="player-avatar" id="header-avatar">👦</span>
+        <span class="player-name" id="header-name">O‘quvchi</span>
+      </div>
+      <span id="teacher-badge" class="teacher-badge hidden">👩‍🏫 O‘qituvchi rejimi</span>
+    </div>
+
+    <div class="top-bar-right">
+      <div class="stat-pill star-pill" title="To‘plangan yulduzchalar">
+        ⭐ <span id="header-stars">0</span> / 21
+      </div>
+      <div class="stat-pill xp-pill" title="Tajriba ballari">
+        ✨ <span id="header-xp">0</span> XP
+      </div>
+      <button id="btn-sound" class="icon-btn" title="Ovozni yoqish / o‘chirish" aria-label="Ovoz">
+        🔊
+      </button>
+      <button id="btn-stats" class="icon-btn accent-btn" title="Natijalar va O‘qituvchi paneli">
+        📊 <span class="btn-label">Natijalar</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app-root" class="app-root">
+    <!-- ==================== 1. KIRISH EKRANI ==================== -->
+    <section id="screen-start" class="screen screen-start active">
+      <div class="start-card animate-pop-in">
+        <div class="start-logo">
+          <div class="owl-hero" aria-hidden="true">
+            <!-- Bilimdon Boyo‘g‘li inline SVG -->
+            <svg viewBox="0 0 160 160" class="owl-svg" xmlns="http://www.w3.org/2000/svg">
+              <!-- Tanasining orqa soyasi -->
+              <ellipse cx="80" cy="148" rx="44" ry="8" fill="rgba(59,130,246,0.15)"/>
+              <!-- Qanotlar -->
+              <ellipse cx="32" cy="96" rx="18" ry="30" transform="rotate(14 32 96)" fill="#5B4636"/>
+              <ellipse cx="128" cy="96" rx="18" ry="30" transform="rotate(-14 128 96)" fill="#5B4636"/>
+              <!-- Asosiy tana -->
+              <ellipse cx="80" cy="92" rx="46" ry="50" fill="#7C5E44"/>
+              <!-- Qorin -->
+              <ellipse cx="80" cy="108" rx="30" ry="30" fill="#FDE68A"/>
+              <path d="M66 102 Q73 108 80 102 Q87 108 94 102" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M62 115 Q71 122 80 115 Q89 122 98 115" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Quloq patlari -->
+              <polygon points="42,50 32,26 58,42" fill="#5B4636"/>
+              <polygon points="118,50 128,26 102,42" fill="#5B4636"/>
+              <!-- Akademik shapka -->
+              <polygon points="80,14 36,30 80,44 124,30" fill="#1E3A8A"/>
+              <rect x="58" y="34" width="44" height="10" rx="4" fill="#1D4ED8"/>
+              <line x1="118" y1="32" x2="124" y2="52" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="124" cy="54" r="4" fill="#F59E0B"/>
+              <!-- Ko‘zlar -->
+              <circle cx="62" cy="72" r="18" fill="#FFFFFF" stroke="#3B82F6" stroke-width="3.5"/>
+              <circle cx="98" cy="72" r="18" fill="#FFFFFF" stroke="#3B82F6" stroke-width="3.5"/>
+              <line x1="80" y1="72" x2="80" y2="72" stroke="#3B82F6" stroke-width="4"/>
+              <circle cx="64" cy="72" r="8" fill="#1E293B"/>
+              <circle cx="96" cy="72" r="8" fill="#1E293B"/>
+              <circle cx="67" cy="69" r="3" fill="#FFFFFF"/>
+              <circle cx="99" cy="69" r="3" fill="#FFFFFF"/>
+              <!-- Tumshuq -->
+              <polygon points="80,78 72,90 88,90" fill="#F59E0B"/>
+              <!-- Oyoqlar -->
+              <path d="M62 140 L56 148 M62 140 L62 149 M62 140 L68 148" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+              <path d="M98 140 L92 148 M98 140 L98 149 M98 140 L104 148" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="start-title-wrap">
+            <span class="badge-pill">1–4-sinf matematika</span>
+            <h1 class="game-title">To‘plamlar Olami</h1>
+            <p class="game-subtitle">
+              Salom, do‘stim! Men <strong>Bilimdon Boyo‘g‘li</strong>man. Birgalikda to‘plamlar, Venn doiralari va qiziqarli mantiqiy jumboqlarni kashf etamiz!
+            </p>
+          </div>
+        </div>
+
+        <form id="start-form" class="start-form" autocomplete="off">
+          <div class="form-group">
+            <label for="input-player-name">Ismingni yoz:</label>
+            <input
+              type="text"
+              id="input-player-name"
+              maxlength="24"
+              placeholder="Masalan: Ali yoki Madina"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label>Qahramoningni tanla:</label>
+            <div class="avatar-picker" role="radiogroup" aria-label="Avatar tanlash">
+              <button type="button" class="avatar-option selected" data-avatar="👦" aria-pressed="true">
+                <span class="avatar-emoji">👦</span>
+                <span class="avatar-text">O‘g‘il bola</span>
+              </button>
+              <button type="button" class="avatar-option" data-avatar="👧" aria-pressed="false">
+                <span class="avatar-emoji">👧</span>
+                <span class="avatar-text">Qiz bola</span>
+              </button>
+              <button type="button" class="avatar-option" data-avatar="🤖" aria-pressed="false">
+                <span class="avatar-emoji">🤖</span>
+                <span class="avatar-text">Robot</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="start-actions">
+            <button type="submit" class="btn btn-primary btn-lg" id="btn-start-game">
+              🚀 O‘yinni boshlash
+            </button>
+            <button type="button" class="btn btn-outline" id="btn-start-teacher">
+              👩‍🏫 O‘qituvchi / Statistika
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== 2. SARGUZASHT XARITASI ==================== -->
+    <section id="screen-map" class="screen screen-map hidden">
+      <div class="map-header">
+        <div>
+          <h2>🗺️ Sarguzasht xaritasi</h2>
+          <p class="muted">Har bir bosqichda 3 tagacha yulduzcha to‘pla va "To‘plamlar Akademigi" diplomini qo‘lga kirit!</p>
+        </div>
+        <div class="map-summary-badges">
+          <span class="mini-badge">📚 7 ta metodik bo‘lim (A–G)</span>
+        </div>
+      </div>
+
+      <div class="world-map-container" id="world-map-container">
+        <!-- SVG egri yo‘lakcha JS orqali dinamik chiziladi -->
+        <svg id="map-path-svg" class="map-path-svg" aria-hidden="true"></svg>
+        <div id="map-nodes" class="map-nodes"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. O‘YIN EKRANI ==================== -->
+    <section id="screen-game" class="screen screen-game hidden">
+      <div class="game-top-strip">
+        <div class="level-meta">
+          <span class="level-code-badge" id="game-level-code">A</span>
+          <div>
+            <h2 id="game-level-title">1-Bosqich: Saralash laboratoriyasi</h2>
+            <p class="muted" id="game-level-topic">To‘plam tushunchasi</p>
+          </div>
+        </div>
+        <div class="round-controls">
+          <div class="round-progress-wrap">
+            <span class="round-label" id="game-round-label">1 / 4</span>
+            <div class="progress-track">
+              <div class="progress-fill" id="game-progress-fill" style="width: 25%"></div>
+            </div>
+          </div>
+          <button id="btn-mini-lesson" class="btn btn-sm btn-soft" title="Qoidani qayta ko‘rish">
+            📖 Qoida
+          </button>
+          <button id="btn-hint" class="btn btn-sm btn-hint" title="Yordam olish">
+            💡 Yordam
+          </button>
+        </div>
+      </div>
+
+      <!-- Bilimdon Boyo‘g‘li izoh paneli -->
+      <div class="owl-bar" id="owl-bar">
+        <div class="owl-mini" aria-hidden="true">🦉</div>
+        <div class="owl-speech" id="owl-speech">
+          Tayyor bo‘lsang, topshiriqni bajarishni boshla!
+        </div>
+      </div>
+
+      <!-- Asosiy interaktiv o‘yin maydoni -->
+      <div id="game-stage" class="game-stage"></div>
+    </section>
+  </main>
+
+  <!-- ==================== MODALLAR ==================== -->
+
+  <!-- 1. Mini-dars (Bosqich oldi ko‘rsatma) -->
+  <div id="modal-intro" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-intro-card animate-pop-in">
+      <div class="modal-badge" id="intro-badge">A BO‘LIM • MINI-DARS</div>
+      <h3 id="intro-title">Saralash laboratoriyasi</h3>
+      <div class="intro-owl-box">
+        <div class="intro-owl-icon">🦉</div>
+        <p id="intro-text"></p>
+      </div>
+      <div id="intro-visual" class="intro-visual"></div>
+      <div class="modal-actions">
+        <button id="btn-intro-start" class="btn btn-primary btn-lg">Boshladik! 🚀</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Bosqich yakuni (Level Complete) -->
+  <div id="modal-complete" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="complete-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-complete-card animate-pop-in">
+      <div class="complete-stars" id="complete-stars">
+        <span class="big-star">⭐</span>
+        <span class="big-star">⭐</span>
+        <span class="big-star">⭐</span>
+      </div>
+      <h3 id="complete-title">Barakalla! Bosqich yakunlandi!</h3>
+      <p id="complete-message" class="muted"></p>
+      <div class="complete-stats">
+        <div class="complete-stat-box">
+          <span class="stat-val" id="complete-xp">+50 XP</span>
+          <span class="stat-lbl">Olingan ball</span>
+        </div>
+        <div class="complete-stat-box">
+          <span class="stat-val" id="complete-accuracy">100%</span>
+          <span class="stat-lbl">Aniqlik</span>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button id="btn-complete-next" class="btn btn-primary">Keyingi bosqich ➡️</button>
+        <button id="btn-complete-replay" class="btn btn-soft">🔄 Qayta o‘ynash</button>
+        <button id="btn-complete-map" class="btn btn-outline">🗺️ Xarita</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. O‘qituvchi va Statistika paneli -->
+  <div id="modal-stats" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="stats-title">
+    <div class="modal-backdrop" data-close-modal="modal-stats"></div>
+    <div class="modal-card modal-stats-card animate-pop-in">
+      <div class="modal-header">
+        <h3 id="stats-title">📊 Natijalar va O‘qituvchi paneli</h3>
+        <button class="modal-close" data-close-modal="modal-stats" aria-label="Yopish">✕</button>
+      </div>
+
+      <div class="stats-overview">
+        <div class="stats-profile">
+          <span id="stats-avatar" class="stats-avatar">👦</span>
+          <div>
+            <strong id="stats-name">O‘quvchi</strong>
+            <div class="muted small">To‘plamlar Olami tadqiqotchisi</div>
+          </div>
+        </div>
+        <div class="stats-numbers">
+          <div class="mini-stat"><span>⭐</span><strong id="stats-stars">0 / 21</strong></div>
+          <div class="mini-stat"><span>✨</span><strong id="stats-xp">0 XP</strong></div>
+        </div>
+      </div>
+
+      <div class="teacher-toggle-box">
+        <div>
+          <strong>👩‍🏫 O‘qituvchi rejimi</strong>
+          <p class="muted small">Yoqilganda barcha 7 bosqich qulfsiz ochiladi (darsda ko‘rsatish uchun).</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle-teacher-mode" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="section-progress-list" id="stats-section-list">
+        <!-- JS orqali A–G progress barlari to‘ldiriladi -->
+      </div>
+
+      <div class="modal-actions space-between">
+        <button id="btn-reset-progress" class="btn btn-danger-outline">🗑️ Qayta boshlash (Reset)</button>
+        <button class="btn btn-primary" data-close-modal="modal-stats">Yopish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Diplom modali -->
+  <div id="modal-diploma" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="diploma-heading">
+    <div class="modal-backdrop" data-close-modal="modal-diploma"></div>
+    <div class="modal-card modal-diploma-card animate-pop-in">
+      <div class="diploma-frame" id="diploma-printable">
+        <div class="diploma-corner tl"></div>
+        <div class="diploma-corner tr"></div>
+        <div class="diploma-corner bl"></div>
+        <div class="diploma-corner br"></div>
+        <div class="diploma-trophy" id="diploma-trophy">🏆</div>
+        <div class="diploma-subtitle">TO‘PLAMLAR OLAMI • RASMIY SERTIFIKAT</div>
+        <h2 id="diploma-heading" class="diploma-title">DIPLOM</h2>
+        <p class="diploma-award-text">Ushbu diplom bilan mukofotlanadi:</p>
+        <div class="diploma-student-name" id="diploma-student-name">O‘quvchi</div>
+        <p class="diploma-rank" id="diploma-rank">"To‘plamlar Akademigi"</p>
+        <p class="diploma-details" id="diploma-details">
+          "To‘plam va to‘plamning qismi" bo‘yicha barcha bosqichlarni muvaffaqiyatli yakunlab, yakuniy sinovda yuqori natija ko‘rsatdi.
+        </p>
+        <div class="diploma-metrics">
+          <div><span>Baho:</span> <strong id="diploma-grade">"5" (A’lo)</strong></div>
+          <div><span>Natija:</span> <strong id="diploma-percent">100%</strong></div>
+          <div><span>Sana:</span> <strong id="diploma-date"></strong></div>
+        </div>
+        <div class="diploma-footer">
+          <span>🦉 Bilimdon Boyo‘g‘li</span>
+          <span>⭐ To‘plamlar Olami</span>
+        </div>
+      </div>
+      <div class="modal-actions no-print">
+        <button id="btn-print-diploma" class="btn btn-primary">🖨️ Chop etish</button>
+        <button class="btn btn-outline" data-close-modal="modal-diploma">Yopish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skriptlar (qat’iy modul tartibida) -->
+  <script src="js/audio.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/venn.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

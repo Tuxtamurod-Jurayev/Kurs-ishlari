@@ -1,0 +1,63 @@
+@media (max-width: 1024px) {
+  .home-actions {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .regions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .game-main {
+    grid-template-columns: 1fr;
+  }
+  .stats-overview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 10px;
+  }
+  .home-actions {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .regions-grid {
+    grid-template-columns: 1fr;
+  }
+  .game-hud {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .hud-center {
+    order: 3;
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+  .practice-grid,
+  .stats-grid,
+  .choices-group,
+  .compare-group {
+    grid-template-columns: 1fr;
+  }
+  .op-buttons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .task-expression {
+    font-size: 1.9rem;
+    padding: 12px;
+  }
+  .stages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 440px) {
+  .home-actions {
+    grid-template-columns: 1fr;
+  }
+  .brand-text h1 {
+    font-size: 1.3rem;
+  }
+  .numpad {
+    grid-template-columns: repeat(3, 56px);
+  }
+}

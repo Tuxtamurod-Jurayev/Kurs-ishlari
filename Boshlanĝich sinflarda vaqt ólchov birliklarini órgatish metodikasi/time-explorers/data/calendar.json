@@ -1,0 +1,31 @@
+{
+  "weekdays": [
+    { "index": 0, "name": "Dushanba", "short": "Du" },
+    { "index": 1, "name": "Seshanba", "short": "Se" },
+    { "index": 2, "name": "Chorshanba", "short": "Ch" },
+    { "index": 3, "name": "Payshanba", "short": "Pa" },
+    { "index": 4, "name": "Juma", "short": "Ju" },
+    { "index": 5, "name": "Shanba", "short": "Sh" },
+    { "index": 6, "name": "Yakshanba", "short": "Ya" }
+  ],
+  "months": [
+    { "index": 0, "number": 1, "name": "Yanvar", "days": 31, "season": "Qish" },
+    { "index": 1, "number": 2, "name": "Fevral", "days": 28, "leapDays": 29, "season": "Qish" },
+    { "index": 2, "number": 3, "name": "Mart", "days": 31, "season": "Bahor" },
+    { "index": 3, "number": 4, "name": "Aprel", "days": 30, "season": "Bahor" },
+    { "index": 4, "number": 5, "name": "May", "days": 31, "season": "Bahor" },
+    { "index": 5, "number": 6, "name": "Iyun", "days": 30, "season": "Yoz" },
+    { "index": 6, "number": 7, "name": "Iyul", "days": 31, "season": "Yoz" },
+    { "index": 7, "number": 8, "name": "Avgust", "days": 31, "season": "Yoz" },
+    { "index": 8, "number": 9, "name": "Sentabr", "days": 30, "season": "Kuz" },
+    { "index": 9, "number": 10, "name": "Oktabr", "days": 31, "season": "Kuz" },
+    { "index": 10, "number": 11, "name": "Noyabr", "days": 30, "season": "Kuz" },
+    { "index": 11, "number": 12, "name": "Dekabr", "days": 31, "season": "Qish" }
+  ],
+  "seasons": [
+    { "name": "Qish", "months": ["Dekabr", "Yanvar", "Fevral"], "icon": "fa-snowflake", "color": "#0EA5E9" },
+    { "name": "Bahor", "months": ["Mart", "Aprel", "May"], "icon": "fa-seedling", "color": "#22C55E" },
+    { "name": "Yoz", "months": ["Iyun", "Iyul", "Avgust"], "icon": "fa-sun", "color": "#F59E0B" },
+    { "name": "Kuz", "months": ["Sentabr", "Oktabr", "Noyabr"], "icon": "fa-leaf", "color": "#EF476F" }
+  ]
+}

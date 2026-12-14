@@ -1,0 +1,17 @@
+{
+  "name": "Faol maktab — Sinfdan tashqari ishlar simulyatori",
+  "short_name": "Faol maktab",
+  "description": "Sinfdan tashqari ishlarni tashkil etishni o‘rgatuvchi interaktiv ta’limiy o‘yin",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1e40af",
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%231e40af'/%3E%3Cpath d='M96 36L28 74v8h136v-8L96 36zm-52 58v54h24v-36h56v36h24V94H44zm-16 62v12h136v-12H28z' fill='%23ffffff'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

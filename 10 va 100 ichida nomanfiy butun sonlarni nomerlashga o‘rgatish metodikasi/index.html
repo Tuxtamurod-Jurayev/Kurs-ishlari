@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonlar Shahri: 0 dan 100 gacha — Interaktiv Ta’limiy O‘yin</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Konfetti qatlami -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Asosiy ilova konteyneri -->
+  <div id="app" class="app-shell">
+    <!-- Yuqori navigatsiya paneli (Header) -->
+    <header id="app-header" class="app-header hidden">
+      <div class="header-left">
+        <button id="btn-home" class="icon-btn" title="Sarguzasht xaritasi" aria-label="Xarita">
+          <span id="icon-home-slot"></span>
+          <span class="btn-label">Xarita</span>
+        </button>
+        <div class="player-badge" id="player-badge">
+          <span class="player-avatar" id="header-avatar"></span>
+          <span class="player-name" id="header-name">O‘quvchi</span>
+        </div>
+      </div>
+
+      <div class="header-center" id="header-title-wrap">
+        <span id="header-zone-title" class="header-zone-title">Sonlar Shahri</span>
+      </div>
+
+      <div class="header-right">
+        <div class="stars-pill" title="Jami yulduzchalar">
+          <span id="icon-star-slot"></span>
+          <span id="header-stars">0</span>
+        </div>
+        <button id="btn-hint" class="icon-btn hint-btn hidden" title="Yordam" aria-label="Yordam">
+          <span id="icon-hint-slot"></span>
+          <span class="btn-label">Yordam</span>
+        </button>
+        <button id="btn-restart" class="icon-btn hidden" title="Qayta boshlash" aria-label="Qayta">
+          <span id="icon-restart-slot"></span>
+        </button>
+        <button id="btn-sound" class="icon-btn" title="Ovozni yoqish/o‘chirish" aria-label="Ovoz">
+          <span id="icon-sound-slot"></span>
+        </button>
+        <button id="btn-teacher" class="icon-btn teacher-btn" title="O‘qituvchi rejimi" aria-label="O‘qituvchi rejimi">
+          <span id="icon-teacher-slot"></span>
+          <span class="btn-label">O‘qituvchi</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- O'qituvchi tezkor navigatsiya paneli -->
+    <div id="teacher-bar" class="teacher-bar hidden">
+      <div class="teacher-bar-inner">
+        <span class="teacher-badge">👨‍🏫 O‘qituvchi rejimi faol (barcha bosqichlar ochiq)</span>
+        <div class="teacher-quick-links" id="teacher-quick-links"></div>
+      </div>
+    </div>
+
+    <!-- Asosiy ekranlar konteyneri -->
+    <main id="main-stage" class="main-stage"></main>
+
+    <!-- Robot yordamchi / Xabar paneli (Toast) -->
+    <div id="feedback-banner" class="feedback-banner hidden" role="status" aria-live="polite">
+      <div class="feedback-robot" id="feedback-robot"></div>
+      <div class="feedback-text" id="feedback-text"></div>
+    </div>
+  </div>
+
+  <!-- Bosqich yakunlash modali -->
+  <div id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modal-card"></div>
+  </div>
+
+  <!-- Chop etiladigan Diplom (faqat print paytida yoki 4-zonada ko'rinadi) -->
+  <div id="print-diploma-root" class="print-diploma-root"></div>
+
+  <!-- Skriptlar (file:// protokolida oflayn ishlashi uchun ketma-ket ulangan) -->
+  <script src="js/audio.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/dnd.js"></script>
+  <script src="js/zones/zone1.js"></script>
+  <script src="js/zones/zone2.js"></script>
+  <script src="js/zones/zone3.js"></script>
+  <script src="js/zones/zone4.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

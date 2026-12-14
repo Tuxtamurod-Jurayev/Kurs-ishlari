@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arifmetika Orollari: Konsentrlar Sarguzashti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Confetti Canvas Overlay -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Global Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" id="brand-btn" class="brand-btn" aria-label="Bosh sahifaga qaytish">
+        <span class="brand-logo">AO</span>
+        <span class="brand-text">
+          <span class="brand-title">Arifmetika Orollari</span>
+          <span class="brand-sub">Konsentrlar Sarguzashti (1–4-sinf)</span>
+        </span>
+      </button>
+
+      <div class="topbar-actions">
+        <div class="stars-pill" title="To‘plangan jami yulduzlar">
+          <span id="header-star-icon"></span>
+          <span id="total-stars-text" class="stars-pill-count">0 / 12</span>
+        </div>
+
+        <button
+          type="button"
+          id="teacher-mode-btn"
+          class="btn-3d btn-neutral"
+          title="O‘qituvchi rejimi: barcha 4 ta orolni darsda ko‘rsatish uchun ochish"
+        >
+          👩‍🏫 O‘qituvchi rejimi
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dynamic Main View (Island Map / Active Session / Summary) -->
+  <main id="app" class="container"></main>
+
+  <!-- Graph-Paper Scratchpad Modal (Qoralama doska) -->
+  <div id="scratchpad-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="scratchpad-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-header-left">
+          <span id="scratchpad-header-icon"></span>
+          <div>
+            <h3 id="scratchpad-title" class="modal-title">Qoralama doska</h3>
+            <p class="modal-sub">Katakli daftar • Ustun shaklida hisoblash</p>
+          </div>
+        </div>
+        <button type="button" id="scratchpad-close" class="btn-3d btn-close" aria-label="Qoralama doskani yopish">✕</button>
+      </div>
+
+      <div class="graph-paper scratchpad-body">
+        <div class="scratch-grid scratch-headers">
+          <div class="scratch-label">Xona</div>
+          <div class="place-badge place-m" title="Minglik">M</div>
+          <div class="place-badge place-y" title="Yuzlik">Y</div>
+          <div class="place-badge place-o" title="O‘nlik">O‘</div>
+          <div class="place-badge place-b" title="Birlik">B</div>
+        </div>
+
+        <div class="scratch-grid">
+          <div class="scratch-carry-label">Yodda:</div>
+          <input type="text" inputmode="numeric" maxlength="1" class="carry-input" data-carry="0" placeholder="·" aria-label="Minglik yoddagi son" />
+          <input type="text" inputmode="numeric" maxlength="1" class="carry-input" data-carry="1" placeholder="·" aria-label="Yuzlik yoddagi son" />
+          <input type="text" inputmode="numeric" maxlength="1" class="carry-input" data-carry="2" placeholder="·" aria-label="O‘nlik yoddagi son" />
+          <input type="text" inputmode="numeric" maxlength="1" class="carry-input" data-carry="3" placeholder="·" aria-label="Birlik yoddagi son" />
+        </div>
+
+        <div class="scratch-grid">
+          <div></div>
+          <input type="text" inputmode="numeric" maxlength="1" class="digit-input" data-rowa="0" aria-label="1-son minglik" />
+          <input type="text" inputmode="numeric" maxlength="1" class="digit-input" data-rowa="1" aria-label="1-son yuzlik" />
+          <input type="text" inputmode="numeric" maxlength="1" class="digit-input" data-rowa="2" aria-label="1-son o‘nlik" />
+          <input type="text" inputmode="numeric" maxlength="1" class="digit-input" data-rowa="3" aria-label="1-son birlik" />
+        </div>
+
+        <div class="scratch-grid">
+          <button type="button" id="scratch-op-toggle" class="scratch-op-btn" title="Amalni almashtirish (+ / −)">+</button>
+          <input type="text" inputmode="numeric" maxlength="1" class="digit-input" data-rowb="0" aria-label="2-son minglik" />
+          <input type="text" inputmode="numeric" maxlength="1" class="digit-input" data-rowb="1" aria-label="2-son yuzlik" />
+          <input type="text" inputmode="numeric" maxlength="1" class="digit-input" data-rowb="2" aria-label="2-son o‘nlik" />
+          <input type="text" inputmode="numeric" maxlength="1" class="digit-input" data-rowb="3" aria-label="2-son birlik" />
+        </div>
+
+        <hr class="scratch-divider" />
+
+        <div class="scratch-grid">
+          <div class="scratch-eq">=</div>
+          <input type="text" inputmode="numeric" maxlength="1" class="result-input" data-res="0" placeholder="?" aria-label="Natija minglik" />
+          <input type="text" inputmode="numeric" maxlength="1" class="result-input" data-res="1" placeholder="?" aria-label="Natija yuzlik" />
+          <input type="text" inputmode="numeric" maxlength="1" class="result-input" data-res="2" placeholder="?" aria-label="Natija o‘nlik" />
+          <input type="text" inputmode="numeric" maxlength="1" class="result-input" data-res="3" placeholder="?" aria-label="Natija birlik" />
+        </div>
+
+        <div class="scratch-footer">
+          <button type="button" id="scratchpad-clear" class="btn-3d btn-neutral">Tozalash</button>
+          <button type="button" id="scratchpad-done" class="btn-3d btn-blue">Tayyor ✓</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

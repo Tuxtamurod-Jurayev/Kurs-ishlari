@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaqt, Masofa va Tezlik — Interaktiv Ta’limiy O‘yin</title>
+  <meta name="description" content="Boshlang‘ich sinf o‘quvchilari (1–4-sinflar) uchun vaqt, masofa va tezlik tushunchalarini o‘rgatuvchi interaktiv ta’limiy o‘yin platformasi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Rubik:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Sky Decorations -->
+  <div class="sky-bg" aria-hidden="true">
+    <div class="sun"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+  </div>
+
+  <!-- Top Navigation Header -->
+  <header class="top-bar" id="top-bar">
+    <div class="top-bar-left">
+      <button class="brand-btn" id="btn-home" title="Bosh sahifa (Xarita)">
+        <span class="brand-icon">🧭</span>
+        <span class="brand-text">Vaqt, Masofa va Tezlik</span>
+      </button>
+    </div>
+
+    <div class="top-bar-center">
+      <div class="stat-pill star-pill" title="Yulduzchalar">
+        <span class="stat-emoji">⭐</span>
+        <span id="header-stars">0</span>
+      </div>
+      <div class="stat-pill coin-pill" title="Tangalar">
+        <span class="stat-emoji">🪙</span>
+        <span id="header-coins">0</span>
+      </div>
+      <button class="stat-pill badge-pill" id="btn-open-badges" title="Mening nishonlarim">
+        <span class="stat-emoji">🏅</span>
+        <span id="header-badges">0</span>
+      </button>
+    </div>
+
+    <div class="top-bar-right">
+      <button class="icon-btn" id="btn-sound-toggle" title="Ovoz va o‘qib berishni yoqish/o‘chirish" aria-label="Ovoz sozlamasi">
+        🔊
+      </button>
+      <button class="teacher-btn" id="btn-teacher-panel" title="O‘qituvchi paneli va Jamoaviy o‘yin">
+        👩‍🏫 <span class="hide-sm">O‘qituvchi</span>
+      </button>
+      <button class="profile-chip" id="btn-open-profile" title="Profilni tahrirlash">
+        <span class="profile-avatar" id="header-avatar">🧑‍🚀</span>
+        <span class="profile-name" id="header-name">Mehmon</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="app-main" id="app-main">
+    <!-- VIEW 1: Adventure Map (Home) -->
+    <section class="view active" id="view-map">
+      <div class="hero-banner">
+        <div class="hero-greeting">
+          <h1 id="map-greeting">Salom, Sayohatchi! 👋</h1>
+          <p>Sarguzasht orollaridan birini tanla va bilimlar olamiga yo‘l ol!</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-tts" id="btn-map-speak">
+            🔊 Vazifani eshitish
+          </button>
+          <button class="btn btn-secondary" id="btn-team-quick">
+            🏆 Jamoaviy o‘yin
+          </button>
+        </div>
+      </div>
+
+      <!-- Overall Progress Bar -->
+      <div class="progress-card">
+        <div class="progress-header">
+          <span class="progress-label">🗺️ Umumiy sarguzasht yo‘li</span>
+          <span class="progress-percent" id="overall-progress-text">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="overall-progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- 4 Adventure Islands + Final Championship -->
+      <div class="islands-grid">
+        <!-- Module 1 -->
+        <article class="island-card island-time" data-module="mod1">
+          <div class="island-badge-num">1-MODUL</div>
+          <div class="island-illustration">⏰</div>
+          <h2 class="island-title">Vaqt Qo‘riqchisi</h2>
+          <p class="island-desc">Soat strelkalarini to‘g‘rila, vaqt tarozisini tenglashtir va davomiylikni taqqosla!</p>
+          <div class="island-games-tags">
+            <span>🕒 Soat</span>
+            <span>⚖️ Tarozi</span>
+            <span>⏱️ Tartib</span>
+          </div>
+          <div class="island-footer">
+            <div class="island-stars" id="stars-mod1">☆☆☆</div>
+            <button class="btn btn-primary btn-play" data-start="mod1">Boshlash ▶</button>
+          </div>
+        </article>
+
+        <!-- Module 2 -->
+        <article class="island-card island-distance" data-module="mod2">
+          <div class="island-badge-num">2-MODUL</div>
+          <div class="island-illustration">📏</div>
+          <h2 class="island-title">O‘lchov Ustasi</h2>
+          <p class="island-desc">Virtual chizg‘ich bilan o‘lcha, birliklarni chamala va uzilgan ko‘prikni ula!</p>
+          <div class="island-games-tags">
+            <span>📐 Chizg‘ich</span>
+            <span>👀 Chamala</span>
+            <span>🌉 Ko‘prik</span>
+          </div>
+          <div class="island-footer">
+            <div class="island-stars" id="stars-mod2">☆☆☆</div>
+            <button class="btn btn-primary btn-play" data-start="mod2">Boshlash ▶</button>
+          </div>
+        </article>
+
+        <!-- Module 3 -->
+        <article class="island-card island-speed" data-module="mod3">
+          <div class="island-badge-num">3-MODUL</div>
+          <div class="island-illustration">🏎️</div>
+          <h2 class="island-title">Tezlik Poygasi</h2>
+          <p class="island-desc">Piyoda, velosiped va avtomobil poygasini kuzat hamda spidometrni boshqar!</p>
+          <div class="island-games-tags">
+            <span>🏁 Poyga</span>
+            <span>🎛️ Spidometr</span>
+          </div>
+          <div class="island-footer">
+            <div class="island-stars" id="stars-mod3">☆☆☆</div>
+            <button class="btn btn-primary btn-play" data-start="mod3">Boshlash ▶</button>
+          </div>
+        </article>
+
+        <!-- Module 4 -->
+        <article class="island-card island-journey" data-module="mod4">
+          <div class="island-badge-num">4-MODUL</div>
+          <div class="island-illustration">🗺️</div>
+          <h2 class="island-title">Katta Sayohat</h2>
+          <p class="island-desc">Interaktiv xaritada S = v · t formulasi bilan masofa, tezlik va vaqtni top!</p>
+          <div class="island-games-tags">
+            <span>📍 S = v · t</span>
+            <span>⚡ v = S : t</span>
+            <span>⏳ t = S : v</span>
+          </div>
+          <div class="island-footer">
+            <div class="island-stars" id="stars-mod4">☆☆☆</div>
+            <button class="btn btn-primary btn-play" data-start="mod4">Boshlash ▶</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Final Championship Banner -->
+      <article class="championship-card" id="card-championship">
+        <div class="champ-left">
+          <div class="champ-trophy">🏆</div>
+          <div>
+            <span class="champ-tag">YAKUNIY BOSQICH</span>
+            <h2>Katta Musobaqa</h2>
+            <p>Barcha 4 oroldan saralangan qiziqarli sinovlarda qatnashib, "Oltin Kubok"ni qo‘lga kirit!</p>
+          </div>
+        </div>
+        <div class="champ-right">
+          <div class="island-stars champ-stars" id="stars-final">☆☆☆</div>
+          <button class="btn btn-gold btn-lg" data-start="final">Musobaqaga kirish 🚀</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- VIEW 2: Active Module / Game Stage -->
+    <section class="view" id="view-game">
+      <div class="game-top-nav">
+        <button class="btn btn-back" id="btn-back-map">⬅ Xaritaga qaytish</button>
+        <div class="game-title-wrap">
+          <span class="game-module-pill" id="game-module-pill">1-MODUL</span>
+          <h2 id="game-title">Vaqt Qo‘riqchisi</h2>
+        </div>
+        <div class="game-progress-wrap">
+          <span id="game-step-counter">1 / 6</span>
+          <div class="mini-progress-bar">
+            <div class="mini-progress-fill" id="game-progress-fill" style="width: 16%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-game Selector Tabs (when module has multiple mini-games) -->
+      <div class="subgame-tabs" id="subgame-tabs"></div>
+
+      <!-- Dynamic Game Canvas / Workspace -->
+      <div class="game-stage-card" id="game-stage">
+        <!-- Populated dynamically by module JS -->
+      </div>
+
+      <!-- Feedback & Hint Drawer -->
+      <div class="feedback-box hidden" id="feedback-box" role="status" aria-live="polite">
+        <div class="feedback-icon" id="feedback-icon">💡</div>
+        <div class="feedback-content">
+          <h3 id="feedback-title">Ajoyib!</h3>
+          <p id="feedback-text">To‘g‘ri javob berding!</p>
+        </div>
+        <button class="btn btn-primary hidden" id="btn-next-question">Keyingisi ➡</button>
+      </div>
+    </section>
+
+    <!-- VIEW 3: Team Game (Interactive Whiteboard Mode) -->
+    <section class="view" id="view-team">
+      <div class="game-top-nav">
+        <button class="btn btn-back" id="btn-team-back">⬅ Xaritaga qaytish</button>
+        <div class="game-title-wrap">
+          <span class="game-module-pill">INTERAKTIV DOSKA</span>
+          <h2>🏆 Jamoaviy O‘yin</h2>
+        </div>
+        <button class="btn btn-secondary" id="btn-team-restart">🔄 Qayta boshlash</button>
+      </div>
+      <div id="team-game-container" class="game-stage-card"></div>
+    </section>
+  </main>
+
+  <!-- MODAL: User Profile Setup -->
+  <div class="modal-overlay hidden" id="modal-profile" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="btn-close-profile" aria-label="Yopish">✕</button>
+      <h2 id="profile-modal-title">🌟 O‘quvchi Profili</h2>
+      <p class="modal-subtitle">Ismingni yoz, sinfingni va o‘zingga yoqqan qahramonni tanla!</p>
+
+      <form id="profile-form" class="profile-form">
+        <div class="form-group">
+          <label for="input-name">Ismingiz:</label>
+          <input type="text" id="input-name" placeholder="Masalan: Azizbek yoki Madina" maxlength="24" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="input-grade">Sinfingiz:</label>
+            <select id="input-grade">
+              <option value="1">1-sinf</option>
+              <option value="2">2-sinf</option>
+              <option value="3" selected>3-sinf</option>
+              <option value="4">4-sinf</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="input-class-code">Sinf kodi (ixtiyoriy):</label>
+            <input type="text" id="input-class-code" placeholder="Masalan: 3-A" maxlength="10" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Qahramon (Avatar) tanlang:</label>
+          <div class="avatar-grid" id="avatar-grid"></div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Saqlash va O‘ynash 🚀</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: Badges & Achievements -->
+  <div class="modal-overlay hidden" id="modal-badges" role="dialog" aria-modal="true" aria-labelledby="badges-modal-title">
+    <div class="modal-card modal-wide">
+      <button class="modal-close" id="btn-close-badges" aria-label="Yopish">✕</button>
+      <h2 id="badges-modal-title">🏅 Mening Nishonlarim va Yutuqlarim</h2>
+      <p class="modal-subtitle">Har bir modulni muvaffaqiyatli yakunlab, oltin nishonlarni to‘pla!</p>
+      <div class="badges-grid" id="badges-grid"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: Teacher Panel -->
+  <div class="modal-overlay hidden" id="modal-teacher" role="dialog" aria-modal="true" aria-labelledby="teacher-modal-title">
+    <div class="modal-card modal-wide">
+      <button class="modal-close" id="btn-close-teacher" aria-label="Yopish">✕</button>
+      <h2 id="teacher-modal-title">👩‍🏫 O‘qituvchi Paneli</h2>
+      <p class="modal-subtitle">Sinf o‘quvchilarining natijalarini kuzating yoki interaktiv doskada jamoaviy o‘yin boshlang.</p>
+      <div id="teacher-panel-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status"></div>
+
+  <!-- Scripts (Modular Vanilla JS — Zero Build Step for Netlify) -->
+  <script src="js/sound.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/modules/mod1-time.js"></script>
+  <script src="js/modules/mod2-distance.js"></script>
+  <script src="js/modules/mod3-speed.js"></script>
+  <script src="js/modules/mod4-journey.js"></script>
+  <script src="js/teacher.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
