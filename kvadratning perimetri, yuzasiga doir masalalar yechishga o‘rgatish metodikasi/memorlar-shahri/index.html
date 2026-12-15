@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Me’morlar Shahri: Perimetr va Yuza</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <!-- Markazlashtirilgan optimallashtirilgan SVG Ikonkalar Spriti (100% oflayn, nol takrorlanish) -->
+  <svg id="svg-sprite" xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <!-- Interfeys (UI) -->
+    <symbol id="ico-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 10.5L12 3l9 7.5M5 9.5V20h14V9.5M9 20v-6h6v6"/>
+    </symbol>
+    <symbol id="ico-ruler" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21.3 8.7l-6-6a1 1 0 0 0-1.4 0L2.7 13.9a1 1 0 0 0 0 1.4l6 6a1 1 0 0 0 1.4 0l11.2-11.2a1 1 0 0 0 0-1.4zM12 5l2 2M9 8l2 2M6 11l2 2"/>
+    </symbol>
+    <symbol id="ico-hint" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>
+    </symbol>
+    <symbol id="ico-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+      <path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>
+    </symbol>
+    <symbol id="ico-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+      <path d="M23 9l-6 6M17 9l6 6"/>
+    </symbol>
+    <symbol id="ico-teacher" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 10v6M2 10l10-5 10 5-10 5zM6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/>
+    </symbol>
+    <symbol id="ico-print" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+      <rect x="6" y="14" width="12" height="8"/>
+    </symbol>
+    <symbol id="ico-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h14M12 5l7 7-7 7"/>
+    </symbol>
+    <!-- Yulduzlar, Qulf, Kubok, Medallar -->
+    <symbol id="ico-star" viewBox="0 0 24 24">
+      <polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2" fill="#F59E0B" stroke="#B45309" stroke-width="1.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="ico-star-empty" viewBox="0 0 24 24">
+      <polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="ico-trophy" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 4h12v5a6 6 0 0 1-12 0V4z" fill="#FEF3C7"/>
+      <path d="M6 6H3v2a3 3 0 0 0 3 3M18 6h3v2a3 3 0 0 1-3 3M12 15v5M8 20h8"/>
+    </symbol>
+    <symbol id="ico-lock" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="11" width="14" height="10" rx="2" fill="#E2E8F0"/>
+      <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+    </symbol>
+    <symbol id="ico-play" viewBox="0 0 24 24">
+      <polygon points="6 4 20 12 6 20 6 4" fill="#3B82F6"/>
+    </symbol>
+    <!-- Holat va Harakat ikonkalari -->
+    <symbol id="ico-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" fill="#22C55E"/>
+      <path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#FFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="ico-cross" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" fill="#EF4444"/>
+      <path d="M8.5 8.5l7 7M15.5 8.5l-7 7" fill="none" stroke="#FFF" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ico-warn" viewBox="0 0 24 24">
+      <path d="M12 2L2 20h20L12 2z" fill="#F59E0B" stroke="#B45309" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M12 9v5M12 17h.01" stroke="#FFF" stroke-width="2.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ico-detective" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="#EDE9FE"/>
+      <path d="M15.5 15.5L21 21"/>
+    </symbol>
+    <symbol id="ico-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/>
+      <path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/>
+    </symbol>
+    <symbol id="ico-bolt" viewBox="0 0 24 24">
+      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="#F59E0B" stroke="#B45309" stroke-width="1.5" stroke-linejoin="round"/>
+    </symbol>
+    <!-- Pedagogik zonalar (Perimetr P vs Yuza S rang-kodlash) -->
+    <symbol id="ico-perimeter" viewBox="0 0 48 48">
+      <rect x="7" y="10" width="34" height="28" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="4.5" stroke-dasharray="9 3"/>
+      <path d="M7 18h8v-8" fill="none" stroke="#B45309" stroke-width="1.5"/>
+      <text x="24" y="29" text-anchor="middle" font-size="15" font-weight="800" fill="#B45309">P</text>
+    </symbol>
+    <symbol id="ico-area" viewBox="0 0 48 48">
+      <rect x="7" y="10" width="17" height="14" fill="#10B981" stroke="#FFF" stroke-width="2"/>
+      <rect x="24" y="10" width="17" height="14" fill="#34D399" stroke="#FFF" stroke-width="2"/>
+      <rect x="7" y="24" width="17" height="14" fill="#34D399" stroke="#FFF" stroke-width="2"/>
+      <rect x="24" y="24" width="17" height="14" fill="#10B981" stroke="#FFF" stroke-width="2"/>
+      <text x="24" y="29" text-anchor="middle" font-size="15" font-weight="800" fill="#FFF">S</text>
+    </symbol>
+    <symbol id="ico-medal" viewBox="0 0 24 24">
+      <path d="M8 2h8l-2 7h-4L8 2z" fill="#3B82F6"/>
+      <circle cx="12" cy="15" r="6.5" fill="currentColor" stroke="#92400E" stroke-width="1.5"/>
+      <polygon points="12 11 13.2 13.6 16 14 14 16 14.5 18.8 12 17.4 9.5 18.8 10 16 8 14 10.8 13.6 12 11" fill="#FFF"/>
+    </symbol>
+  </svg>
+
+  <!-- Konfetti qatlami -->
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+  <!-- Yuqori navigatsiya paneli (Header) -->
+  <header id="app-header" class="app-header hidden">
+    <div class="header-left">
+      <button id="btn-home" class="icon-btn" title="Shahar xaritasi" aria-label="Xarita">
+        <svg class="ico ico-md"><use href="#ico-home"/></svg>
+        <span class="btn-label">Xarita</span>
+      </button>
+      <div class="player-pill" id="header-player-pill">
+        <span class="player-avatar-mini" id="header-avatar"></span>
+        <span class="player-name-mini" id="header-name">Me’mor</span>
+      </div>
+    </div>
+
+    <div class="header-center">
+      <div class="header-stars" title="Yig‘ilgan yulduzlar">
+        <svg class="ico ico-md"><use href="#ico-star"/></svg>
+        <span id="total-stars-count">0</span> / 24
+      </div>
+      <span id="teacher-badge" class="teacher-badge hidden">
+        <svg class="ico ico-sm"><use href="#ico-teacher"/></svg> O‘qituvchi rejimi
+      </span>
+    </div>
+
+    <div class="header-right">
+      <button id="btn-ruler" class="icon-btn" title="Formulalar va Chizg‘ich" aria-label="Chizg‘ich">
+        <svg class="ico ico-md"><use href="#ico-ruler"/></svg>
+        <span class="btn-label">Eslatma</span>
+      </button>
+
+      <button id="btn-hint" class="icon-btn hint-btn hidden" title="Yordam olish" aria-label="Yordam">
+        <svg class="ico ico-md"><use href="#ico-hint"/></svg>
+        <span class="btn-label">Yordam</span>
+      </button>
+
+      <button id="btn-sound" class="icon-btn active" title="Ovozni yoqish / o‘chirish" aria-label="Ovoz">
+        <svg id="icon-sound-on" class="ico ico-md"><use href="#ico-sound-on"/></svg>
+        <svg id="icon-sound-off" class="ico ico-md hidden"><use href="#ico-sound-off"/></svg>
+      </button>
+
+      <button id="btn-teacher" class="icon-btn" title="O‘qituvchi rejimi (Barcha bosqichlarni ochish)" aria-label="O‘qituvchi">
+        <svg class="ico ico-md"><use href="#ico-teacher"/></svg>
+        <span class="btn-label">O‘qituvchi</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Asosiy kontent -->
+  <main id="app-main" class="app-main">
+
+    <!-- ==================== 0-QADAM: KIRISH EKRANI ==================== -->
+    <section id="screen-welcome" class="screen active">
+      <div class="welcome-card card-3d">
+        <div class="welcome-hero">
+          <div class="mascot-box" id="mascot-welcome"></div>
+          <div class="welcome-titles">
+            <span class="badge-pill">3–4-sinf matematika o‘yin tizimi</span>
+            <h1>ME’MORLAR SHAHRI</h1>
+            <p class="subtitle">To‘g‘ri to‘rtburchak va kvadratning <strong class="text-p">Perimetri (P)</strong> hamda <strong class="text-s">Yuzasi (S)</strong> sirlari</p>
+          </div>
+        </div>
+
+        <!-- Qisqa vizual yo‘riqnoma -->
+        <div class="visual-guide-row">
+          <div class="guide-box guide-p">
+            <div class="guide-icon">
+              <svg class="ico ico-xl"><use href="#ico-perimeter"/></svg>
+            </div>
+            <div>
+              <h3>Perimetr (P) — Panjara</h3>
+              <p>Shaklning <strong>tashqi chegarasi</strong> uzunligi. Birligi: <code>sm</code>, <code>dm</code>, <code>m</code></p>
+            </div>
+          </div>
+
+          <div class="guide-box guide-s">
+            <div class="guide-icon">
+              <svg class="ico ico-xl"><use href="#ico-area"/></svg>
+            </div>
+            <div>
+              <h3>Yuza (S) — Plitkalar</h3>
+              <p>Shaklning <strong>ichki maydoni</strong>. Birligi: <code>sm²</code>, <code>dm²</code>, <code>m²</code></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ism va Avatar tanlash -->
+        <div class="welcome-form">
+          <div class="form-group">
+            <label for="input-player-name">Yosh me’mor, ismingiz nima?</label>
+            <input type="text" id="input-player-name" class="text-input" placeholder="Masalan: Alisher yoki Madina" maxlength="24" autocomplete="off">
+          </div>
+
+          <div class="form-group">
+            <label>Me’mor avataringizni tanlang:</label>
+            <div class="avatar-grid" id="avatar-selector"></div>
+          </div>
+
+          <div class="welcome-actions">
+            <button id="btn-start-game" class="btn-3d btn-primary btn-lg">
+              <span>Sayohatni boshlash!</span>
+              <svg class="ico ico-md"><use href="#ico-arrow-right"/></svg>
+            </button>
+            <button id="btn-reset-progress" class="btn-3d btn-ghost hidden" title="Barcha natijalarni tozalash">Yangi o‘yin boshlash</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SHAHAR XARITASI (MAP) ==================== -->
+    <section id="screen-map" class="screen">
+      <div class="map-header">
+        <div>
+          <h2>Me’morlar Shahri Xaritasi</h2>
+          <p id="map-greeting">Salom, yosh me’mor! Qurilish zonasini tanlang va vazifalarni bajaring.</p>
+        </div>
+      </div>
+
+      <div class="zones-grid" id="zones-grid">
+        <!-- JS orqali dinamik chiziladi -->
+      </div>
+    </section>
+
+    <!-- ==================== O‘YIN MAYDONI (STAGE WORKSPACE) ==================== -->
+    <section id="screen-stage" class="screen">
+      <div class="stage-topbar">
+        <button id="btn-back-map" class="btn-3d btn-ghost btn-sm">← Xaritaga qaytish</button>
+        <div class="stage-breadcrumb">
+          <span id="stage-zone-tag" class="zone-tag">1-Zona</span>
+          <h2 id="stage-title">Bosqich nomi</h2>
+        </div>
+        <div class="stage-substeps" id="stage-substeps"></div>
+      </div>
+
+      <!-- Usta Me’mor maslahat paneli -->
+      <div class="mascot-bar card-3d" id="stage-mascot-bar">
+        <div class="mascot-mini" id="stage-mascot-svg"></div>
+        <div class="mascot-speech">
+          <div class="mascot-name" id="stage-speaker-name">Usta Me’mor</div>
+          <p id="stage-instruction">Vazifa matni shu yerda chiqadi...</p>
+        </div>
+      </div>
+
+      <!-- Dinamik bosqich kontenti -->
+      <div id="stage-content" class="stage-content"></div>
+
+      <!-- Diagnostik teskari aloqa (Feedback banner) -->
+      <div id="feedback-banner" class="feedback-banner hidden" role="status" aria-live="polite">
+        <div class="feedback-icon" id="feedback-icon"></div>
+        <div class="feedback-body">
+          <strong id="feedback-title"></strong>
+          <p id="feedback-text"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4-ZONA: BOSH ME’MOR DIPLOMI ==================== -->
+    <section id="screen-diploma" class="screen">
+      <div class="diploma-controls no-print">
+        <button id="btn-diploma-back" class="btn-3d btn-ghost">← Xaritaga qaytish</button>
+        <button id="btn-print-diploma" class="btn-3d btn-primary">
+          <svg class="ico ico-md"><use href="#ico-print"/></svg>
+          <span>Diplomni chop etish</span>
+        </button>
+      </div>
+
+      <div class="diploma-paper" id="diploma-paper">
+        <div class="diploma-border-outer">
+          <div class="diploma-border-inner">
+            <div class="diploma-header-emblem">
+              <svg viewBox="0 0 80 80" width="76" height="76">
+                <circle cx="40" cy="40" r="36" fill="#FEF3C7" stroke="#F59E0B" stroke-width="4"/>
+                <polygon points="40 12 47.5 27.5 64.5 30 52 42 55 59 40 51 25 59 28 42 15.5 30 32.5 27.5 40 12" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="diploma-subtitle">“ME’MORLAR SHAHRI” TA’LIMIY O‘YIN TIZIMI</div>
+            <h1 class="diploma-title">FAXRIY DIPLOM</h1>
+            <p class="diploma-awarded-to">Ushbu diplom bilan taqdirlanadi:</p>
+            <div class="diploma-student-row">
+              <div class="diploma-avatar" id="diploma-avatar"></div>
+              <div class="diploma-student-name" id="diploma-student-name">Yosh Me’mor</div>
+            </div>
+            <p class="diploma-desc">
+              To‘g‘ri to‘rtburchak va kvadratning <strong>perimetri (P)</strong> hamda <strong>yuzasi (S)</strong>ga doir masalalarni muvaffaqiyatli yechgani, formulalarni mustaqil keltirib chiqargani va me’morchilik sinovlaridan a’lo o‘tgani uchun
+            </p>
+            <div class="diploma-rank-badge" id="diploma-rank-badge">🥇 OLTIN ME’MOR</div>
+
+            <div class="diploma-stats-grid" id="diploma-stats-grid">
+              <!-- JS orqali to‘ldiriladi -->
+            </div>
+
+            <div class="diploma-footer">
+              <div class="diploma-date">
+                <span>Sana:</span>
+                <strong id="diploma-date-val"></strong>
+              </div>
+              <div class="diploma-seal">
+                <div class="seal-circle">USTA<br>ME’MOR<br>★</div>
+              </div>
+              <div class="diploma-sign">
+                <span>Bosh hakam:</span>
+                <strong>Usta Me’mor</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODALLAR ==================== -->
+  <!-- Formulalar va Chizg‘ich Eslatma Modali -->
+  <div id="modal-ruler" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card card-3d">
+      <div class="modal-header">
+        <h3><svg class="ico ico-md" style="color:var(--primary)"><use href="#ico-ruler"/></svg> Me’mor eslatmasi: Formulalar va Birliklar</h3>
+        <button class="modal-close" data-close-modal="modal-ruler" aria-label="Yopish">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="ref-grid">
+          <div class="ref-card ref-p">
+            <h4>Perimetr (P) — Tashqi chegara</h4>
+            <p class="ref-formula">To‘g‘ri to‘rtburchak: <code>P = (a + b) × 2</code></p>
+            <p class="ref-formula">Kvadrat: <code>P = a × 4</code></p>
+            <p class="ref-formula">Teskari formula: <code>b = P : 2 − a</code></p>
+            <p class="ref-note">O‘lchov birliklari: <code>mm, sm, dm, m, km</code></p>
+          </div>
+          <div class="ref-card ref-s">
+            <h4>Yuza (S) — Ichki maydon</h4>
+            <p class="ref-formula">To‘g‘ri to‘rtburchak: <code>S = a × b</code></p>
+            <p class="ref-formula">Kvadrat: <code>S = a × a</code></p>
+            <p class="ref-formula">Teskari formula: <code>b = S : a</code></p>
+            <p class="ref-note">O‘lchov birliklari: <code>sm², dm², m²</code></p>
+          </div>
+        </div>
+        <div class="ref-units-bar">
+          <strong>Birliklarni aylantirish:</strong>
+          <span>1 dm = 10 sm</span> • <span>1 m = 10 dm = 100 sm</span> • <span>1 sm = 10 mm</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bosqich yakunlandi (Stage Completed) Modali -->
+  <div id="modal-complete" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card card-3d modal-complete-card">
+      <div class="complete-stars" id="complete-stars"></div>
+      <h2 id="complete-title">Barakalla!</h2>
+      <p id="complete-desc">Siz ushbu bosqichni muvaffaqiyatli yakunladingiz!</p>
+      <div class="complete-actions">
+        <button id="btn-complete-map" class="btn-3d btn-ghost">Xaritaga qaytish</button>
+        <button id="btn-complete-next" class="btn-3d btn-primary">Keyingi bosqich →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skriptlar (100% oflayn, modul bog‘liqligisiz file:// da ham ishlaydi) -->
+  <script src="js/audio.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/gridEngine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
